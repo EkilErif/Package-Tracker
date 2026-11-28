@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 28 Nov 2026 07:48 UTC  
-**Observation window:** 27 Nov 2026 07:48 UTC to 28 Nov 2026 07:48 UTC
+**Last successful check:** 28 Nov 2026 16:53 UTC  
+**Observation window:** 27 Nov 2026 16:53 UTC to 28 Nov 2026 16:53 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 24 | 9 | 3 | 14 | 0 |
+| 0 | 17 | 8 | 1 | 6 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -39,35 +39,25 @@ None detected in this window.
 | 28 Nov 00:02 | Thingamahoochie Software WinMerge 32-bit | windows | arm64, x64, x86 | 2.16.60.0 | 2.16.60.2 |
 | 28 Nov 00:02 | Thingamahoochie Software WinMerge 64-bit | windows | x64 | 2.16.60.0 | 2.16.60.2 |
 | 28 Nov 00:02 | Thingamahoochie Software WinMerge arm64 | windows | arm64 | 2.16.60.0 | 2.16.60.2 |
-| 27 Nov 13:51 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 26.47.21 | 26.48.12 |
-| 27 Nov 13:51 | appmakes Typora | macos | arm64, x64 | 1.14.15 | 1.14.16 |
-| 27 Nov 13:51 | Postman Postman | windows | arm64, x64, x86 | 12.38.5.0 | 12.38.6.0 |
-| 27 Nov 13:51 | appmakes Typora x64 (Active User) | windows | x64 | 1.14.17 | 1.14.18 |
-| 27 Nov 13:51 | appmakes Typora x64 (All Users) | windows | x64 | 1.14.17 | 1.14.18 |
-| 27 Nov 13:51 | appmakes Typora x86 (Active User) | windows | x86 | 1.14.17 | 1.14.18 |
-| 27 Nov 13:51 | appmakes Typora x86 (All Users) | windows | x86 | 1.14.17 | 1.14.18 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 28 Nov 16:53 | Antibody Software Limited WizTreeMac | macos | arm64, x64 | — | 1.1.0 |
+| 28 Nov 16:53 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | — | 3.15 |
+| 28 Nov 16:53 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | — | 4.34 |
 | 28 Nov 00:02 | Antibody Software Limited WizTreeMac | macos | arm64, x64 | — | 1.1.0 |
 | 28 Nov 00:02 | Blender Foundation Blender | macos | arm64 | — | 5.3.0 |
 | 28 Nov 00:02 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | — | 3.15 |
 | 28 Nov 00:02 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | — | 4.34 |
 | 28 Nov 00:02 | Beijing Sogou Technology Development Co., Ltd. Sogou Pinyin | windows | arm64, x64, x86 | — | 16.11.0.6387 |
-| 27 Nov 13:51 | Postman Postman (ARM) | macos | arm64 | — | 12.38.6 |
-| 27 Nov 13:51 | Postman Postman (ARM) | macos | arm64 | — | 12.38.6 |
-| 27 Nov 13:51 | Postman Postman | macos | x64 | — | 12.38.6 |
-| 27 Nov 13:51 | Postman Postman | macos | x64 | — | 12.38.6 |
 
 ## Definition changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
 | 28 Nov 00:02 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
-| 27 Nov 13:51 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
-| 27 Nov 13:51 | LiquidFiles LiquidFiles OutlookPlugin V3 - Admin | windows | arm64, x64, x86 | 3.0.57 | 3.0.57 |
 
 ## Removed packages
 
@@ -79,14 +69,6 @@ None detected in this window.
 | 28 Nov 07:48 | Thingamahoochie Software WinMerge 32-bit | windows | arm64, x64, x86 | 2.16.60.2 | — |
 | 28 Nov 07:48 | Thingamahoochie Software WinMerge 64-bit | windows | x64 | 2.16.60.2 | — |
 | 28 Nov 07:48 | Thingamahoochie Software WinMerge arm64 | windows | arm64 | 2.16.60.2 | — |
-| 27 Nov 13:51 | Antibody Software Limited WizTreeMac | macos | arm64, x64 | 1.1.0 | — |
-| 27 Nov 13:51 | Blender Foundation Blender | macos | arm64 | 5.3.0 | — |
-| 27 Nov 13:51 | Postman Postman (ARM) | macos | arm64 | 12.38.5 | — |
-| 27 Nov 13:51 | Postman Postman (ARM) | macos | arm64 | 12.38.5 | — |
-| 27 Nov 13:51 | Postman Postman | macos | x64 | 12.38.5 | — |
-| 27 Nov 13:51 | Postman Postman | macos | x64 | 12.38.5 | — |
-| 27 Nov 13:51 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | 3.15 | — |
-| 27 Nov 13:51 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | 4.34 | — |
 
 ## Renamed files
 
