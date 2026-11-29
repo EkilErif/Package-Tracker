@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 29 Nov 2026 13:23 UTC  
-**Observation window:** 28 Nov 2026 13:23 UTC to 29 Nov 2026 13:23 UTC
+**Last successful check:** 29 Nov 2026 22:40 UTC  
+**Observation window:** 28 Nov 2026 22:40 UTC to 29 Nov 2026 22:40 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 2 | 6 | 4 | 2 | 0 |
+| 0 | 10 | 3 | 4 | 2 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,14 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 29 Nov 22:40 | OSGeo QGIS Long Term Release | macos | arm64, x64 | 3.44.15 | 3.44.16 |
+| 29 Nov 22:40 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.42.5.0 | 2.42.6.0 |
+| 29 Nov 22:40 | Eclipse Adoptium Temurin 8 JDK with Hotspot 64-bit | windows | x64 | 8.0.512.9 | 8.0.514.1 |
+| 29 Nov 22:40 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | 8.0.512.9 | 8.0.514.1 |
+| 29 Nov 22:40 | OSGeo QGIS Long Term Release | windows | arm64, x64 | 3.44.15 | 3.44.16 |
+| 29 Nov 22:40 | PostgreSQL Global Development Group psqlODBC (x86) | windows | x64, x86 | 18.00.0007 | 18.00.0008 |
+| 29 Nov 22:40 | PostgreSQL Global Development Group psqlODBC_arm64 | windows | arm64 | 18.00.0007 | 18.00.0008 |
+| 29 Nov 22:40 | PostgreSQL Global Development Group psqlODBC_x64 | windows | x64 | 18.00.0007 | 18.00.0008 |
 | 29 Nov 13:23 | Parallels International GmbH Parallels Client (64-bit) | windows | x64 | 20.2.26020 | 22.0.28167 |
 | 29 Nov 01:15 | Parallels International GmbH Parallels Client (64-bit) | windows | x64 | 22.0.28167 | 20.2.26020 |
 
@@ -32,9 +40,6 @@ None detected in this window.
 | 29 Nov 13:23 | Thingamahoochie Software WinMerge 32-bit | windows | arm64, x64, x86 | — | 2.16.60.2 |
 | 29 Nov 13:23 | Thingamahoochie Software WinMerge 64-bit | windows | x64 | — | 2.16.60.2 |
 | 29 Nov 13:23 | Thingamahoochie Software WinMerge arm64 | windows | arm64 | — | 2.16.60.2 |
-| 28 Nov 16:53 | Antibody Software Limited WizTreeMac | macos | arm64, x64 | — | 1.1.0 |
-| 28 Nov 16:53 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | — | 3.15 |
-| 28 Nov 16:53 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | — | 4.34 |
 
 ## Definition changes
 
