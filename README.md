@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 30 Nov 2026 08:21 UTC  
-**Observation window:** 29 Nov 2026 08:21 UTC to 30 Nov 2026 08:21 UTC
+**Last successful check:** 01 Dec 2026 02:02 UTC  
+**Observation window:** 30 Nov 2026 02:02 UTC to 01 Dec 2026 02:02 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 12 | 3 | 2 | 6 | 0 |
+| 0 | 41 | 8 | 7 | 13 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,44 +22,90 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 01 Dec 02:02 | Cloudflare, Inc. Cloudflare One Client | macos | arm64, x64 | 2026.8.2115.0 | 2026.9.3927.0 |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (ARM) | macos | arm64 | 4.100.1 | 4.101.0 |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (Intel) | macos | x64 | 4.100.1 | 4.101.0 |
+| 01 Dec 02:02 | Grammarly Grammarly | macos | arm64, x64 | 1.213.0 | 1.214.0 |
+| 01 Dec 02:02 | LucidLink LucidLink | macos | arm64, x64 | 3.9.9151 | 3.9.9177 |
+| 01 Dec 02:02 | Miro Miro | macos | arm64 | 0.11.196 | 0.11.207 |
+| 01 Dec 02:02 | Notion Notion | macos | arm64, x64 | 7.44.1 | 7.46.0 |
+| 01 Dec 02:02 | Running with Crayons Ltd Alfred 6 | macos | arm64, x64 | 6.0.3 | 6.0.4 |
+| 01 Dec 02:02 | Viber Media S.a.r.l. Viber | macos | arm64, x64 | 1.0.0.110 | 1.0.0.117 |
+| 01 Dec 02:02 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 26.48.12 | 26.48.14 |
+| 01 Dec 02:02 | Zoom Zoom Rooms | macos | arm64, x64 | 7.2.5.14499 | 7.2.6.14749 |
+| 01 Dec 02:02 | Anysphere Cursor arm64 (Active User) | windows | arm64 | 3.32.10 | 3.32.24 |
+| 01 Dec 02:02 | Anysphere Cursor arm64 | windows | arm64 | 3.32.10 | 3.32.24 |
+| 01 Dec 02:02 | Anysphere Cursor x64 (Active User) | windows | x64 | 3.32.10 | 3.32.24 |
+| 01 Dec 02:02 | Anysphere Cursor x64 | windows | x64 | 3.32.10 | 3.32.24 |
+| 01 Dec 02:02 | Cloudflare, Inc. Cloudflare One Client | windows | arm64, x64 | 26.8.2115.0 | 26.9.3927.0 |
+| 01 Dec 02:02 | DBeaver Corp DBeaver Community (arm64) | windows | arm64 | 26.2.5.2 | 26.3.0 |
+| 01 Dec 02:02 | DBeaver Corp DBeaver Community (x64) | windows | x64 | 26.2.5.2 | 26.3.0 |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (arm64) | windows | arm64 | 4.100.1.0 | 4.101.0.0 |
+| 01 Dec 02:02 | Grammarly Grammarly (Active User) | windows | arm64, x64 | 1.2.316.2014 | 1.2.320.2019 |
+| 01 Dec 02:02 | LucidLink LucidLink | windows | x64 | 3.9.9151 | 3.9.9177 |
+| 01 Dec 02:02 | Microsoft OLE DB Driver 18 for SQL Server (x64) | windows | arm64, x64 | 18.7.6.0 | 18.7.7.0 |
+| 01 Dec 02:02 | Microsoft OLE DB Driver 18 for SQL Server (x86) | windows | x86 | 18.7.6.0 | 18.7.7.0 |
+| 01 Dec 02:02 | Microsoft OLE DB Driver 19 for SQL Server (x86) | windows | x86 | 19.4.3.0 | 19.4.4.0 |
+| 01 Dec 02:02 | Miro Miro | windows | x64 | 0.11.196 | 0.11.207 |
+| 01 Dec 02:02 | Node.js Foundation Node.js 24 (arm64) | windows | arm64 | 24.22.3 | 24.23.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js 24 (x64) | windows | x64 | 24.22.3 | 24.23.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js 26 (arm64) | windows | arm64 | 26.13.1 | 26.14.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js 26 (x64) | windows | x64 | 26.13.1 | 26.14.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js Current arm64 | windows | arm64 | 26.13.1 | 26.14.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js Current x64 | windows | x64 | 26.13.1 | 26.14.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js LTS arm64 | windows | arm64 | 26.13.1 | 26.14.0 |
+| 01 Dec 02:02 | Node.js Foundation Node.js LTS x64 | windows | x64 | 26.13.1 | 26.14.0 |
+| 01 Dec 02:02 | Notion Notion arm64 (Active User) | windows | arm64 | 7.44.1.0 | 7.46.0.0 |
+| 01 Dec 02:02 | Notion Notion x64 (Active User) | windows | x64 | 7.44.1.0 | 7.46.0.0 |
+| 01 Dec 02:02 | Postman Postman | windows | arm64, x64, x86 | 12.38.6.0 | 12.39.1.0 |
+| 01 Dec 02:02 | Python Software Foundation Jython | windows | x64 | 2.7.4 | 2.7.5 |
+| 01 Dec 02:02 | Zoom Zoom Rooms (64-bit) | windows | x64 | 7.2.5.8613 | 7.2.6.8765 |
 | 30 Nov 08:21 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.42.6.0 | 2.42.7.0 |
 | 30 Nov 08:21 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1409 | 9.2.1434 |
 | 30 Nov 08:21 | Vim Project Vim (x64) | windows | x64 | 9.2.1409 | 9.2.1434 |
-| 29 Nov 22:40 | OSGeo QGIS Long Term Release | macos | arm64, x64 | 3.44.15 | 3.44.16 |
-| 29 Nov 22:40 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.42.5.0 | 2.42.6.0 |
-| 29 Nov 22:40 | Eclipse Adoptium Temurin 8 JDK with Hotspot 64-bit | windows | x64 | 8.0.512.9 | 8.0.514.1 |
-| 29 Nov 22:40 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | 8.0.512.9 | 8.0.514.1 |
-| 29 Nov 22:40 | OSGeo QGIS Long Term Release | windows | arm64, x64 | 3.44.15 | 3.44.16 |
-| 29 Nov 22:40 | PostgreSQL Global Development Group psqlODBC (x86) | windows | x64, x86 | 18.00.0007 | 18.00.0008 |
-| 29 Nov 22:40 | PostgreSQL Global Development Group psqlODBC_arm64 | windows | arm64 | 18.00.0007 | 18.00.0008 |
-| 29 Nov 22:40 | PostgreSQL Global Development Group psqlODBC_x64 | windows | x64 | 18.00.0007 | 18.00.0008 |
-| 29 Nov 13:23 | Parallels International GmbH Parallels Client (64-bit) | windows | x64 | 20.2.26020 | 22.0.28167 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
-| 29 Nov 13:23 | Thingamahoochie Software WinMerge 32-bit | windows | arm64, x64, x86 | — | 2.16.60.2 |
-| 29 Nov 13:23 | Thingamahoochie Software WinMerge 64-bit | windows | x64 | — | 2.16.60.2 |
-| 29 Nov 13:23 | Thingamahoochie Software WinMerge arm64 | windows | arm64 | — | 2.16.60.2 |
+| 01 Dec 02:02 | Postman Postman (ARM) | macos | arm64 | — | 12.39.1 |
+| 01 Dec 02:02 | Postman Postman (ARM) | macos | arm64 | — | 12.39.1 |
+| 01 Dec 02:02 | Postman Postman | macos | x64 | — | 12.39.1 |
+| 01 Dec 02:02 | Postman Postman | macos | x64 | — | 12.39.1 |
+| 01 Dec 02:02 | AutoHotkey Foundation LLC AutoHotkey (Active User) | windows | x64 | — | 2.0.33 |
+| 01 Dec 02:02 | AutoHotkey Foundation LLC AutoHotkey (All Users) | windows | x64 | — | 2.0.33 |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (x64) | windows | x64 | — | 4.101.0.0 |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (x64) | windows | x64 | — | 4.101.0.0 |
 
 ## Definition changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
-| 29 Nov 13:23 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 29 Nov 13:23 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
+| 01 Dec 02:02 | Adobe Acrobat (64-bit) | windows | arm64, x64 | 26.003.22110 | 26.003.22110 |
+| 01 Dec 02:02 | Adobe Acrobat (Reduced Mode) | windows | arm64, x64 | 26.003.22110 | 26.003.22110 |
+| 01 Dec 02:02 | Adobe Acrobat DC (en-us) | windows | x64, x86 | 26.003.22110 | 26.003.22110 |
+| 01 Dec 02:02 | Adobe Acrobat Reader DC (MUI) (64-bit) | windows | arm64, x64 | 26.003.22110 | 26.003.22110 |
+| 01 Dec 02:02 | Adobe Acrobat Reader DC (MUI) | windows | x64, x86 | 26.003.22110 | 26.003.22110 |
+| 01 Dec 02:02 | Adobe Acrobat Reader DC (en-us) (64-bit) | windows | arm64, x64 | 26.003.22110 | 26.003.22110 |
+| 01 Dec 02:02 | Adobe Acrobat Reader DC (en-us) | windows | x64, x86 | 26.003.22110 | 26.003.22110 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 01 Dec 02:02 | Anysphere Cursor arm64 | macos | arm64 | 3.32.10 | — |
+| 01 Dec 02:02 | Anysphere Cursor x64 | macos | x64 | 3.32.10 | — |
+| 01 Dec 02:02 | Postman Postman (ARM) | macos | arm64 | 12.38.6 | — |
+| 01 Dec 02:02 | Postman Postman (ARM) | macos | arm64 | 12.38.6 | — |
+| 01 Dec 02:02 | Postman Postman | macos | x64 | 12.38.6 | — |
+| 01 Dec 02:02 | Postman Postman | macos | x64 | 12.38.6 | — |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (x64) | windows | x64 | 4.100.1.0 | — |
+| 01 Dec 02:02 | Docker Inc. Docker Desktop (x64) | windows | x64 | 4.100.1.0 | — |
+| 01 Dec 02:02 | Thingamahoochie Software WinMerge arm64 | windows | arm64 | 2.16.60.2 | — |
 | 30 Nov 08:21 | Dell Dell Command Update (ARM) | windows | arm64 | 5.7.1 | — |
 | 30 Nov 08:21 | Dell Dell Command Update | windows | x64 | 5.7.2 | — |
 | 30 Nov 08:21 | Dell Dell Command Update for Windows Universal (ARM) | windows | arm64 | 5.7.1 | — |
 | 30 Nov 08:21 | Dell Dell Command Update for Windows Universal | windows | x64 | 5.7.2 | — |
-| 29 Nov 13:23 | AutoHotkey Foundation LLC AutoHotkey (Active User) | windows | x64 | 2.0.32 | — |
-| 29 Nov 13:23 | AutoHotkey Foundation LLC AutoHotkey (All Users) | windows | x64 | 2.0.32 | — |
 
 ## Renamed files
 
