@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 04 Dec 2026 13:53 UTC  
-**Observation window:** 03 Dec 2026 13:53 UTC to 04 Dec 2026 13:53 UTC
+**Last successful check:** 04 Dec 2026 23:14 UTC  
+**Observation window:** 03 Dec 2026 23:14 UTC to 04 Dec 2026 23:14 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 45 | 20 | 10 | 24 | 0 |
+| 0 | 55 | 22 | 10 | 25 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,16 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 04 Dec 23:14 | Anthropic PBC Claude | macos | arm64, x64 | 18.35363.0 | 18.35363.2 |
+| 04 Dec 23:14 | Corporation for Digital Scholarship Zotero | macos | arm64, x64 | 10.0.9 | 10.0.10 |
+| 04 Dec 23:14 | Google LLC Google Gemini | macos | arm64 | 1.150.3.1601 | 1.153.4.1690 |
+| 04 Dec 23:14 | JetBrains DataGrip (ARM) | macos | arm64 | 2026.3.0.1 | 2026.3.1 |
+| 04 Dec 23:14 | JetBrains DataGrip | macos | x64 | 2026.3.0.1 | 2026.3.1 |
+| 04 Dec 23:14 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.43.2.0 | 2.43.3.0 |
+| 04 Dec 23:14 | Anthropic PBC Claude arm64 | windows | arm64 | 18.35363.0.0 | 18.35363.2.0 |
+| 04 Dec 23:14 | Anthropic PBC Claude x64 | windows | x64 | 18.35363.0.0 | 18.35363.2.0 |
+| 04 Dec 23:14 | JetBrains DataGrip | windows | x64 | 2026.3.0 | 2026.3.1 |
+| 04 Dec 23:14 | TechSmith Snagit 2025 | windows | arm64, x64 | 2025.4.3 | 2025.5.0 |
 | 04 Dec 13:53 | RingCentral RingCentral (ARM) | macos | arm64 | 26.4.1012.1904 | 26.4.2012.1977 |
 | 04 Dec 13:53 | RingCentral RingCentral (Intel) | macos | x64 | 26.4.1012.1904 | 26.4.2012.1977 |
 | 04 Dec 13:53 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 26.48.19 | 26.48.23 |
@@ -72,6 +82,8 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 04 Dec 23:14 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | — | 3.15 |
+| 04 Dec 23:14 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | — | 4.34 |
 | 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | — | 12.39.6 |
 | 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | — | 12.39.6 |
 | 04 Dec 13:53 | Postman Postman | macos | x64 | — | 12.39.6 |
@@ -112,6 +124,7 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 04 Dec 23:14 | TechSmith Snagit 2024 | windows | arm64, x64 | 2024.3.8 | — |
 | 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | 12.39.5 | — |
 | 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | 12.39.5 | — |
 | 04 Dec 13:53 | Postman Postman | macos | x64 | 12.39.5 | — |
