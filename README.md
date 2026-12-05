@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 05 Dec 2026 07:44 UTC  
-**Observation window:** 04 Dec 2026 07:44 UTC to 05 Dec 2026 07:44 UTC
+**Last successful check:** 05 Dec 2026 17:13 UTC  
+**Observation window:** 04 Dec 2026 17:13 UTC to 05 Dec 2026 17:13 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 29 | 7 | 8 | 9 | 0 |
+| 0 | 22 | 2 | 0 | 1 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -44,13 +44,6 @@ None detected in this window.
 | 04 Dec 23:14 | Anthropic PBC Claude x64 | windows | x64 | 18.35363.0.0 | 18.35363.2.0 |
 | 04 Dec 23:14 | JetBrains DataGrip | windows | x64 | 2026.3.0 | 2026.3.1 |
 | 04 Dec 23:14 | TechSmith Snagit 2025 | windows | arm64, x64 | 2025.4.3 | 2025.5.0 |
-| 04 Dec 13:53 | RingCentral RingCentral (ARM) | macos | arm64 | 26.4.1012.1904 | 26.4.2012.1977 |
-| 04 Dec 13:53 | RingCentral RingCentral (Intel) | macos | x64 | 26.4.1012.1904 | 26.4.2012.1977 |
-| 04 Dec 13:53 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 26.48.19 | 26.48.23 |
-| 04 Dec 13:53 | Postman Postman | windows | arm64, x64, x86 | 12.39.5.0 | 12.39.6.0 |
-| 04 Dec 13:53 | RingCentral RingCentral | windows | x64 | 26.4.1012.1904 | 26.4.2012.1977 |
-| 04 Dec 13:53 | Tencent Technology (Shenzhen) Company Limited WeCom | windows | arm64, x64, x86 | 5.0.16.6015 | 5.0.16.6016 |
-| 04 Dec 13:53 | Ubiquiti WiFiman Desktop (arm64) | windows | arm64 | 1.1.3 | 1.3.0 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -58,38 +51,16 @@ None detected in this window.
 |---|---|---|---|---|---|
 | 04 Dec 23:14 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | — | 3.15 |
 | 04 Dec 23:14 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | — | 4.34 |
-| 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | — | 12.39.6 |
-| 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | — | 12.39.6 |
-| 04 Dec 13:53 | Postman Postman | macos | x64 | — | 12.39.6 |
-| 04 Dec 13:53 | Postman Postman | macos | x64 | — | 12.39.6 |
-| 04 Dec 13:53 | Citrix Systems, Inc. Citrix Workspace | windows | x86 | — | 26.7.1.4 |
 
 ## Definition changes
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 04 Dec 13:53 | Microsoft Edge WebView2 arm64 | windows | arm64 | 158.0.4370.61 | 158.0.4370.61 |
-| 04 Dec 13:53 | Microsoft Edge WebView2 arm64 | windows | arm64 | 158.0.4370.61 | 158.0.4370.61 |
-| 04 Dec 13:53 | Microsoft Edge WebView2 x64 | windows | x64 | 158.0.4370.61 | 158.0.4370.61 |
-| 04 Dec 13:53 | Microsoft Edge WebView2 x64 | windows | x64 | 158.0.4370.61 | 158.0.4370.61 |
-| 04 Dec 13:53 | Microsoft Edge WebView2 x86 | windows | x86 | 158.0.4370.61 | 158.0.4370.61 |
-| 04 Dec 13:53 | Microsoft Edge WebView2 x86 | windows | x86 | 158.0.4370.61 | 158.0.4370.61 |
-| 04 Dec 13:53 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 04 Dec 13:53 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
+None detected in this window.
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
 | 04 Dec 23:14 | TechSmith Snagit 2024 | windows | arm64, x64 | 2024.3.8 | — |
-| 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | 12.39.5 | — |
-| 04 Dec 13:53 | Postman Postman (ARM) | macos | arm64 | 12.39.5 | — |
-| 04 Dec 13:53 | Postman Postman | macos | x64 | 12.39.5 | — |
-| 04 Dec 13:53 | Postman Postman | macos | x64 | 12.39.5 | — |
-| 04 Dec 13:53 | Zoom Zoom Gov (ARM) | macos | arm64 | 7.2.5.90525 | — |
-| 04 Dec 13:53 | Zoom Zoom Gov | macos | x64 | 7.2.5.90525 | — |
-| 04 Dec 13:53 | Antibody Software Limited WizFile | windows | arm64, x64, x86 | 3.15 | — |
-| 04 Dec 13:53 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | 4.34 | — |
 
 ## Renamed files
 
