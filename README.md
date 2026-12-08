@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 07 Dec 2026 21:53 UTC  
-**Observation window:** 06 Dec 2026 21:53 UTC to 07 Dec 2026 21:53 UTC
+**Last successful check:** 08 Dec 2026 10:55 UTC  
+**Observation window:** 07 Dec 2026 10:55 UTC to 08 Dec 2026 10:55 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 31 | 12 | 33 | 9 | 0 |
+| 0 | 47 | 12 | 32 | 9 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,26 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 08 Dec 10:55 | Blender Foundation Blender | macos | arm64 | 5.3.0 | 5.3.1 |
+| 08 Dec 10:55 | JetBrains GoLand (ARM) | macos | arm64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | JetBrains GoLand | macos | x64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | JetBrains WebStorm (ARM) | macos | arm64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | JetBrains WebStorm | macos | x64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | Moonchild Productions Pale Moon | macos | arm64 | 35.0.3 | 35.1.0 |
+| 08 Dec 10:55 | Adobe After Effects CC -- AUDIT ONLY | windows | arm64, x64, x86 | 27.0 | 27.0.1 |
+| 08 Dec 10:55 | JetBrains GoLand | windows | x64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | JetBrains WebStorm | windows | x64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | JetBrains WebStorm arm64 | windows | arm64 | 2026.3.0.1 | 2026.3.1 |
+| 08 Dec 10:55 | Microsoft Microsoft Azure CLI (32-bit) | windows | x64, x86 | 2.94.0 | 2.94.1 |
+| 08 Dec 10:55 | Microsoft Microsoft Azure CLI (64-bit) | windows | arm64, x64 | 2.94.0 | 2.94.1 |
+| 08 Dec 10:55 | Microsoft Teams (DoD) | windows | x64 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
+| 08 Dec 10:55 | Microsoft Teams x86 (DoD) | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
+| 08 Dec 10:55 | Microsoft Teams x86 (GCC) | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
+| 08 Dec 10:55 | Microsoft Teams x86 (GCC High) | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
+| 08 Dec 10:55 | Microsoft Teams x86 | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
+| 08 Dec 10:55 | Moonchild Productions Pale Moon (x64) | windows | x64 | 35.0.3 | 35.1.0 |
+| 08 Dec 10:55 | Moonchild Productions Pale Moon (x86) | windows | x86 | 35.0.3 | 35.1.0 |
+| 08 Dec 10:55 | Postman Postman | windows | arm64, x64, x86 | 12.40.0.0 | 12.40.1.0 |
 | 07 Dec 21:53 | Docker Inc. Docker Desktop (ARM) | macos | arm64 | 4.101.0 | 4.102.0 |
 | 07 Dec 21:53 | Docker Inc. Docker Desktop (Intel) | macos | x64 | 4.101.0 | 4.102.0 |
 | 07 Dec 21:53 | Genesys Inc. Genesys Cloud | macos | arm64, x64 | 2.57.67 | 2.58.68 |
@@ -49,15 +69,15 @@ None detected in this window.
 | 07 Dec 21:53 | TeamViewer TeamViewer x64 | windows | arm64, x64 | 15.84.6.0 | 15.84.7.0 |
 | 07 Dec 21:53 | TeamViewer TeamViewer x86 | windows | arm64, x64, x86 | 15.84.6.0 | 15.84.7.0 |
 | 07 Dec 21:53 | WithSecure Elements Agent | windows | arm64, x64, x86 | 26.4.612.0 | 26.5.780.0 |
-| 07 Dec 08:09 | Adobe Premiere Pro CC -- AUDIT ONLY | windows | arm64, x64, x86 | 27.0 | 27.0.1 |
-| 07 Dec 08:09 | Postman Postman | windows | arm64, x64, x86 | 12.39.6.0 | 12.40.0.0 |
-| 07 Dec 08:09 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1434 | 9.2.1479 |
-| 07 Dec 08:09 | Vim Project Vim (x64) | windows | x64 | 9.2.1434 | 9.2.1479 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | — | 12.40.1 |
+| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | — | 12.40.1 |
+| 08 Dec 10:55 | Postman Postman | macos | x64 | — | 12.40.1 |
+| 08 Dec 10:55 | Postman Postman | macos | x64 | — | 12.40.1 |
 | 07 Dec 21:53 | Twocanoes Software XCreds | macos | arm64, x64 | — | 5.10 |
 | 07 Dec 21:53 | Zoom Zoom Gov (ARM) | macos | arm64 | — | 7.2.5.90525 |
 | 07 Dec 21:53 | Zoom Zoom Gov | macos | x64 | — | 7.2.5.90525 |
@@ -66,10 +86,6 @@ None detected in this window.
 | 07 Dec 21:53 | Eclipse Foundation Eclipse IDE for Java Developers (arm64) | windows | arm64 | — | 2026.12 |
 | 07 Dec 21:53 | Eclipse Foundation Eclipse IDE for Java Developers (x64) | windows | x64 | — | 2026.12 |
 | 07 Dec 21:53 | TechSmith Snagit 2024 | windows | arm64, x64 | — | 2024.4.0 |
-| 07 Dec 08:09 | Postman Postman (ARM) | macos | arm64 | — | 12.40.0 |
-| 07 Dec 08:09 | Postman Postman (ARM) | macos | arm64 | — | 12.40.0 |
-| 07 Dec 08:09 | Postman Postman | macos | x64 | — | 12.40.0 |
-| 07 Dec 08:09 | Postman Postman | macos | x64 | — | 12.40.0 |
 
 ## Definition changes
 
@@ -107,21 +123,20 @@ None detected in this window.
 | 07 Dec 21:53 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.17932.21140 | 16.0.17932.21140 |
 | 07 Dec 21:53 | Microsoft Project (Planner and Plan 3/5) | windows | arm64, x64, x86 | 16.0 | 16.0 |
 | 07 Dec 21:53 | Microsoft Visio (Plan 2) | windows | arm64, x64, x86 | 16.0 | 16.0 |
-| 07 Dec 08:09 | Omnissa Horizon Client | windows | x64 | 8.20.1.0 | 8.20.1.0 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | 12.40.0 | — |
+| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | 12.40.0 | — |
+| 08 Dec 10:55 | Postman Postman | macos | x64 | 12.40.0 | — |
+| 08 Dec 10:55 | Postman Postman | macos | x64 | 12.40.0 | — |
 | 07 Dec 21:53 | Balena Ltd. balenaEtcher (ARM) | macos | arm64 | 2.1.9 | — |
 | 07 Dec 21:53 | Balena Ltd. balenaEtcher (Intel) | macos | x64 | 2.1.10 | — |
 | 07 Dec 21:53 | Balena Ltd. balenaEtcher | windows | x64, x86 | 2.1.9.0 | — |
 | 07 Dec 21:53 | Docker Inc. Docker Desktop (x64) | windows | x64 | 4.101.0.0 | — |
 | 07 Dec 21:53 | Docker Inc. Docker Desktop (x64) | windows | x64 | 4.101.0.0 | — |
-| 07 Dec 08:09 | Postman Postman (ARM) | macos | arm64 | 12.39.6 | — |
-| 07 Dec 08:09 | Postman Postman (ARM) | macos | arm64 | 12.39.6 | — |
-| 07 Dec 08:09 | Postman Postman | macos | x64 | 12.39.6 | — |
-| 07 Dec 08:09 | Postman Postman | macos | x64 | 12.39.6 | — |
 
 ## Renamed files
 
