@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 08 Dec 2026 23:33 UTC  
-**Observation window:** 07 Dec 2026 23:33 UTC to 08 Dec 2026 23:33 UTC
+**Last successful check:** 09 Dec 2026 11:21 UTC  
+**Observation window:** 08 Dec 2026 11:21 UTC to 09 Dec 2026 11:21 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 272 | 6 | 0 | 9 | 0 |
+| 0 | 294 | 7 | 1 | 9 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,48 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 09 Dec 11:21 | Adobe Acrobat DC | macos | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat Reader DC (en-us) | macos | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat Reader | macos | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat | macos | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Anysphere Grok Build arm64 | macos | arm64 | 3.33.34 | 3.33.38 |
+| 09 Dec 11:21 | Anysphere Grok Build x64 | macos | x64 | 3.33.34 | 3.33.38 |
+| 09 Dec 11:21 | Cisco Webex (ARM) | macos | arm64 | 46.11.0.36194 | 46.12.0.36362 |
+| 09 Dec 11:21 | Cisco Webex | macos | x64 | 46.11.0.36194 | 46.12.0.36362 |
+| 09 Dec 11:21 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1201.41126 | 26.1204.51411 |
+| 09 Dec 11:21 | Adobe Acrobat (64-bit) | windows | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat (Reduced Mode) | windows | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat DC (en-us) | windows | x64, x86 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat Reader DC (MUI) (64-bit) | windows | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat Reader DC (MUI) | windows | x64, x86 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat Reader DC (en-us) (64-bit) | windows | arm64, x64 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe Acrobat Reader DC (en-us) | windows | x64, x86 | 26.003.22182 | 26.003.22210 |
+| 09 Dec 11:21 | Adobe InDesign CC -- AUDIT ONLY | windows | arm64, x64, x86 | 22.0 | 22.0.1 |
+| 09 Dec 11:21 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.33.34 | 3.33.38 |
+| 09 Dec 11:21 | Anysphere Grok Build arm64 | windows | arm64 | 3.33.34 | 3.33.38 |
+| 09 Dec 11:21 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.33.34 | 3.33.38 |
+| 09 Dec 11:21 | Anysphere Grok Build x64 | windows | x64 | 3.33.34 | 3.33.38 |
+| 09 Dec 11:21 | Cisco Webex (Active User) (x64) | windows | arm64, x64 | 46.11.0.36194 | 46.12.0.36362 |
+| 09 Dec 11:21 | Cisco Webex (All Users) (x64) | windows | arm64, x64 | 46.11.0.36194 | 46.12.0.36362 |
+| 09 Dec 11:21 | Grammarly Grammarly (Active User) | windows | arm64, x64 | 1.2.322.2021 | 1.2.323.2022 |
+| 09 Dec 11:21 | Microsoft Visual C++ Redistributable (Arm64) | windows | arm64 | 14.52.37029.0 | 14.52.37025.0 |
+| 09 Dec 11:21 | Microsoft Visual C++ Redistributable (x64) | windows | x64 | 14.52.37029.0 | 14.52.37025.0 |
+| 09 Dec 11:21 | Microsoft Visual C++ Redistributable (x86) | windows | arm64, x64, x86 | 14.52.37029.0 | 14.52.37025.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 22 (arm64) | windows | arm64 | 22.23.5 | 22.24.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 22 (x64) | windows | x64 | 22.23.5 | 22.24.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 22 (x86) | windows | x64, x86 | 22.23.5 | 22.24.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 24 (arm64) | windows | arm64 | 24.23.0 | 24.24.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 24 (x64) | windows | x64 | 24.23.0 | 24.24.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 26 (arm64) | windows | arm64 | 26.14.0 | 26.15.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js 26 (x64) | windows | x64 | 26.14.0 | 26.15.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js Current arm64 | windows | arm64 | 26.14.0 | 26.15.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js Current x64 | windows | x64 | 26.14.0 | 26.15.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js LTS arm64 | windows | arm64 | 26.14.0 | 26.15.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js LTS x64 | windows | x64 | 26.14.0 | 26.15.0 |
+| 09 Dec 11:21 | Node.js Foundation Node.js LTS x86 | windows | x64, x86 | 22.23.5 | 22.24.0 |
+| 09 Dec 11:21 | Piriform Software CCleaner Standard | windows | arm64, x64, x86 | 7.14.1609.2066 | 7.15.1626.2097 |
+| 09 Dec 11:21 | Postman Postman | windows | arm64, x64, x86 | 12.40.1.0 | 12.40.2.0 |
+| 09 Dec 11:21 | Viber Media S.a.r.l. Viber (Active User) | windows | arm64, x64 | 29.7.0.0 | 29.9.0.0 |
 | 08 Dec 23:33 | Anthropic PBC Claude | macos | arm64, x64 | 18.35363.2 | 18.57950.1 |
 | 08 Dec 23:33 | Anysphere Grok Build arm64 | macos | arm64 | 3.33.23 | 3.33.34 |
 | 08 Dec 23:33 | Anysphere Grok Build x64 | macos | x64 | 3.33.23 | 3.33.34 |
@@ -274,55 +316,38 @@ None detected in this window.
 | 08 Dec 23:33 | Python Software Foundation Python 3.14 (x86) | windows | x64, x86 | 3.14.10150.0 | 3.14.11150.0 |
 | 08 Dec 23:33 | dotPDN LLC Paint.NET (arm64) | windows | arm64 | 5.2 | 5.2.1 |
 | 08 Dec 23:33 | dotPDN LLC Paint.NET (x64) | windows | x64 | 5.2 | 5.2.1 |
-| 08 Dec 10:55 | Blender Foundation Blender | macos | arm64 | 5.3.0 | 5.3.1 |
-| 08 Dec 10:55 | JetBrains GoLand (ARM) | macos | arm64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | JetBrains GoLand | macos | x64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | JetBrains WebStorm (ARM) | macos | arm64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | JetBrains WebStorm | macos | x64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | Moonchild Productions Pale Moon | macos | arm64 | 35.0.3 | 35.1.0 |
-| 08 Dec 10:55 | Adobe After Effects CC -- AUDIT ONLY | windows | arm64, x64, x86 | 27.0 | 27.0.1 |
-| 08 Dec 10:55 | JetBrains GoLand | windows | x64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | JetBrains WebStorm | windows | x64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | JetBrains WebStorm arm64 | windows | arm64 | 2026.3.0.1 | 2026.3.1 |
-| 08 Dec 10:55 | Microsoft Microsoft Azure CLI (32-bit) | windows | x64, x86 | 2.94.0 | 2.94.1 |
-| 08 Dec 10:55 | Microsoft Microsoft Azure CLI (64-bit) | windows | arm64, x64 | 2.94.0 | 2.94.1 |
-| 08 Dec 10:55 | Microsoft Teams (DoD) | windows | x64 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
-| 08 Dec 10:55 | Microsoft Teams x86 (DoD) | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
-| 08 Dec 10:55 | Microsoft Teams x86 (GCC) | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
-| 08 Dec 10:55 | Microsoft Teams x86 (GCC High) | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
-| 08 Dec 10:55 | Microsoft Teams x86 | windows | x86 | 26304.1207.5384.858 | 26304.1215.5447.8183 |
-| 08 Dec 10:55 | Moonchild Productions Pale Moon (x64) | windows | x64 | 35.0.3 | 35.1.0 |
-| 08 Dec 10:55 | Moonchild Productions Pale Moon (x86) | windows | x86 | 35.0.3 | 35.1.0 |
-| 08 Dec 10:55 | Postman Postman | windows | arm64, x64, x86 | 12.40.0.0 | 12.40.1.0 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 09 Dec 11:21 | Postman Postman (ARM) | macos | arm64 | — | 12.40.2 |
+| 09 Dec 11:21 | Postman Postman (ARM) | macos | arm64 | — | 12.40.2 |
+| 09 Dec 11:21 | Postman Postman | macos | x64 | — | 12.40.2 |
+| 09 Dec 11:21 | Postman Postman | macos | x64 | — | 12.40.2 |
+| 09 Dec 11:21 | FreeCAD FreeCAD | windows | x64 | — | 26.3.0 |
 | 08 Dec 23:33 | Google Chrome x64 | windows | x64 | — | 159.0.8154.59 |
 | 08 Dec 23:33 | Google Chrome x64 | windows | x64 | — | 159.0.8154.59 |
-| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | — | 12.40.1 |
-| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | — | 12.40.1 |
-| 08 Dec 10:55 | Postman Postman | macos | x64 | — | 12.40.1 |
-| 08 Dec 10:55 | Postman Postman | macos | x64 | — | 12.40.1 |
 
 ## Definition changes
 
-None detected in this window.
+| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
+|---|---|---|---|---|---|
+| 09 Dec 11:21 | Microsoft SQL Server Management Studio 22 | windows | arm64, x64 | 22.13.0 | 22.13.0 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 09 Dec 11:21 | Postman Postman (ARM) | macos | arm64 | 12.40.1 | — |
+| 09 Dec 11:21 | Postman Postman (ARM) | macos | arm64 | 12.40.1 | — |
+| 09 Dec 11:21 | Postman Postman | macos | x64 | 12.40.1 | — |
+| 09 Dec 11:21 | Postman Postman | macos | x64 | 12.40.1 | — |
 | 08 Dec 23:33 | Microsoft PowerShell | macos | arm64 | 7.7.0 | — |
 | 08 Dec 23:33 | Google Chrome x64 | windows | x64 | 158.0.8127.108 | — |
 | 08 Dec 23:33 | Google Chrome x64 | windows | x64 | 158.0.8127.108 | — |
 | 08 Dec 23:33 | Microsoft Latest Cumulative Update for Windows 11 Version 23H2 for arm64-based Systems | windows | arm64 | 22631.7714 | — |
 | 08 Dec 23:33 | Microsoft Latest Cumulative Update for Windows 11 Version 23H2 for x64-based Systems | windows | x64 | 22631.7714 | — |
-| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | 12.40.0 | — |
-| 08 Dec 10:55 | Postman Postman (ARM) | macos | arm64 | 12.40.0 | — |
-| 08 Dec 10:55 | Postman Postman | macos | x64 | 12.40.0 | — |
-| 08 Dec 10:55 | Postman Postman | macos | x64 | 12.40.0 | — |
 
 ## Renamed files
 
