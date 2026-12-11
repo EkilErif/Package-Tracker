@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 10 Dec 2026 19:41 UTC  
-**Observation window:** 09 Dec 2026 19:41 UTC to 10 Dec 2026 19:41 UTC
+**Last successful check:** 11 Dec 2026 10:14 UTC  
+**Observation window:** 10 Dec 2026 10:14 UTC to 11 Dec 2026 10:14 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 3 | 68 | 6 | 5 | 15 | 0 |
+| 3 | 63 | 19 | 5 | 20 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -26,6 +26,29 @@ First seen in the recorded gallery history, by vendor, product name and platform
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 11 Dec 10:14 | Microsoft Edge (DPKG) | linux | x64 | 158.0.4370.61 | 159.0.4402.55 |
+| 11 Dec 10:14 | Anthropic PBC Claude | macos | arm64, x64 | 19.9903.0 | 19.9903.1 |
+| 11 Dec 10:14 | Anysphere Grok Build x64 | macos | x64 | 3.33.38 | 3.34.8 |
+| 11 Dec 10:14 | Bitwarden, Inc. Bitwarden Desktop | macos | arm64, x64 | 2026.11.0 | 2026.11.1 |
+| 11 Dec 10:14 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1204.51411 | 26.1209.21633 |
+| 11 Dec 10:14 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.37.0 | 8.38.0 |
+| 11 Dec 10:14 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.43.6.0 | 2.43.7.0 |
+| 11 Dec 10:14 | Anthropic PBC Claude arm64 | windows | arm64 | 19.9903.0.0 | 19.9903.1.0 |
+| 11 Dec 10:14 | Anthropic PBC Claude x64 | windows | x64 | 19.9903.0.0 | 19.9903.1.0 |
+| 11 Dec 10:14 | Anysphere Grok Build arm64 | windows | arm64 | 3.33.38 | 3.34.8 |
+| 11 Dec 10:14 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.33.38 | 3.34.8 |
+| 11 Dec 10:14 | Anysphere Grok Build x64 | windows | x64 | 3.33.38 | 3.34.8 |
+| 11 Dec 10:14 | AutoHotkey Foundation LLC AutoHotkey (Active User) | windows | x64 | 2.0.33 | 2.0.34 |
+| 11 Dec 10:14 | AutoHotkey Foundation LLC AutoHotkey (All Users) | windows | x64 | 2.0.33 | 2.0.34 |
+| 11 Dec 10:14 | Bitwarden, Inc. Bitwarden Desktop (arm64) | windows | arm64 | 2026.11.0 | 2026.11.1 |
+| 11 Dec 10:14 | Bitwarden, Inc. Bitwarden Desktop (x64) | windows | x64 | 2026.11.0 | 2026.11.1 |
+| 11 Dec 10:14 | GitHub GitHub CLI (arm64) | windows | arm64 | 2.106.1 | 2.107.0 |
+| 11 Dec 10:14 | GitHub GitHub CLI (x64) | windows | x64 | 2.106.1 | 2.107.0 |
+| 11 Dec 10:14 | Microsoft Edge arm64 | windows | arm64 | 158.0.4370.61 | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge x64 | windows | x64 | 158.0.4370.61 | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge x86 | windows | x86 | 158.0.4370.61 | 159.0.4402.55 |
+| 11 Dec 10:14 | Postman Postman | windows | arm64, x64, x86 | 12.40.3.0 | 12.40.4.0 |
+| 11 Dec 10:14 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.37.0 | 8.38.0 |
 | 10 Dec 19:41 | Anthropic PBC Claude | macos | arm64, x64 | 18.57950.2 | 19.9903.0 |
 | 10 Dec 19:41 | Asana, Inc. Asana | macos | arm64, x64 | 2.12.0 | 2.12.1 |
 | 10 Dec 19:41 | Discord, Inc Discord | macos | arm64, x64 | 0.0.426 | 0.0.427 |
@@ -66,39 +89,24 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 10 Dec 19:41 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.55 | 8.3.4191.57 |
 | 10 Dec 19:41 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.55 | 8.3.4191.57 |
 | 10 Dec 19:41 | pgAdmin pgAdmin 4 | windows | arm64, x64 | 9.19 | 9.20 |
-| 10 Dec 03:00 | Anthropic PBC Claude | macos | arm64, x64 | 18.57950.1 | 18.57950.2 |
-| 10 Dec 03:00 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.100.62 | 1.101.63 |
-| 10 Dec 03:00 | Devolutions Inc. Remote Desktop Manager | macos | arm64, x64 | 2026.3.3.1 | 2027.1.0.3 |
-| 10 Dec 03:00 | Discord, Inc Discord | macos | arm64, x64 | 0.0.425 | 0.0.426 |
-| 10 Dec 03:00 | Evernote Corporation Evernote | macos | arm64, x64 | 11.46.5 | 11.46.6 |
-| 10 Dec 03:00 | Grammarly Grammarly | macos | arm64, x64 | 1.216.0 | 1.217.0 |
-| 10 Dec 03:00 | Microsoft Visual Studio Code | macos | arm64, x64 | 1.149.1 | 1.150.0 |
-| 10 Dec 03:00 | Ubiquiti WiFiman Desktop (arm64) | macos | arm64 | 1.1.3 | 1.3.0 |
-| 10 Dec 03:00 | Vivaldi Technologies Vivaldi | macos | arm64, x64 | 8.3.4191.52 | 8.3.4191.55 |
-| 10 Dec 03:00 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 26.48.23 | 26.49.16 |
-| 10 Dec 03:00 | WithSecure Elements Agent | macos | arm64, x64 | 3.0.56303 | 3.0.56356 |
-| 10 Dec 03:00 | Adobe Audition CC -- AUDIT ONLY | windows | arm64, x64, x86 | 27.0 | 27.0.1 |
-| 10 Dec 03:00 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.43.5.0 | 2.43.6.0 |
-| 10 Dec 03:00 | Anthropic PBC Claude arm64 | windows | arm64 | 18.57950.1.0 | 18.57950.2.0 |
-| 10 Dec 03:00 | Anthropic PBC Claude x64 | windows | x64 | 18.57950.1.0 | 18.57950.2.0 |
-| 10 Dec 03:00 | Brave Software, Inc Brave Browser (Active User) (arm64) | windows | arm64 | 1.100.62 | 1.101.63 |
-| 10 Dec 03:00 | Brave Software, Inc Brave Browser (Active User) (x64) | windows | x64 | 1.100.62 | 1.101.63 |
-| 10 Dec 03:00 | Brave Software, Inc Brave Browser (Active User) (x86) | windows | x86 | 1.100.62 | 1.101.63 |
-| 10 Dec 03:00 | Evernote Corporation Evernote (Active User) | windows | arm64, x64, x86 | 11.46.5.37908 | 11.46.6.58469 |
-| 10 Dec 03:00 | Evernote Corporation Evernote (All Users) | windows | arm64, x64, x86 | 11.46.5.37908 | 11.46.6.58469 |
-| 10 Dec 03:00 | Microsoft Visual Studio Code (x64 en-us) | windows | x64 | 1.149.1 | 1.150.0 |
-| 10 Dec 03:00 | PostgreSQL Global Development Group psqlODBC (x86) | windows | x64, x86 | 18.00.0008 | 18.00.0009 |
-| 10 Dec 03:00 | PostgreSQL Global Development Group psqlODBC_arm64 | windows | arm64 | 18.00.0008 | 18.00.0009 |
-| 10 Dec 03:00 | PostgreSQL Global Development Group psqlODBC_x64 | windows | x64 | 18.00.0008 | 18.00.0009 |
-| 10 Dec 03:00 | ScreenMeet ScreenMeet Remote Support | windows | arm64, x64 | 3.139.32.0 | 3.142.14.0 |
-| 10 Dec 03:00 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.52 | 8.3.4191.55 |
-| 10 Dec 03:00 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.52 | 8.3.4191.55 |
-| 10 Dec 03:00 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.52 | 8.3.4191.55 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | — | 12.40.4 |
+| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | — | 12.40.4 |
+| 11 Dec 10:14 | Postman Postman | macos | x64 | — | 12.40.4 |
+| 11 Dec 10:14 | Postman Postman | macos | x64 | — | 12.40.4 |
+| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.55 |
+| 11 Dec 10:14 | Tencent Technology (Shenzhen) Company Limited WeCom | windows | arm64, x64, x86 | — | 5.0.16.6016 |
 | 10 Dec 19:41 | Microsoft PowerShell | macos | arm64 | — | 7.7.1 |
 | 10 Dec 19:41 | Postman Postman (ARM) | macos | arm64 | — | 12.40.3 |
 | 10 Dec 19:41 | Postman Postman (ARM) | macos | arm64 | — | 12.40.3 |
@@ -120,21 +128,26 @@ First seen in the recorded gallery history, by vendor, product name and platform
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 11 Dec 10:14 | Anysphere Grok Build arm64 | macos | arm64 | 3.33.38 | — |
+| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | 12.40.3 | — |
+| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | 12.40.3 | — |
+| 11 Dec 10:14 | Postman Postman | macos | x64 | 12.40.3 | — |
+| 11 Dec 10:14 | Postman Postman | macos | x64 | 12.40.3 | — |
+| 11 Dec 10:14 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.33.38 | — |
+| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | 158.0.4370.61 | — |
+| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | 158.0.4370.61 | — |
 | 10 Dec 19:41 | Postman Postman (ARM) | macos | arm64 | 12.40.2 | — |
 | 10 Dec 19:41 | Postman Postman (ARM) | macos | arm64 | 12.40.2 | — |
 | 10 Dec 19:41 | Postman Postman | macos | x64 | 12.40.2 | — |
 | 10 Dec 19:41 | Postman Postman | macos | x64 | 12.40.2 | — |
 | 10 Dec 19:41 | RealVNC RealVNC Server | windows | arm64, x64 | 7.19.1.15 | — |
 | 10 Dec 19:41 | Tencent Technology (Shenzhen) Company Limited WeCom | windows | arm64, x64, x86 | 5.0.16.6016 | — |
-| 10 Dec 03:00 | DB Browser for SQLite Team DB Browser for SQLite x64 | windows | x64 | 3.13.1 | — |
-| 10 Dec 03:00 | DB Browser for SQLite Team DB Browser for SQLite x86 | windows | x86 | 3.13.1 | — |
-| 10 Dec 03:00 | Devolutions Inc. Remote Desktop Manager | windows | x64 | 2026.3.19.0 | — |
-| 10 Dec 03:00 | Docker Inc. Docker Desktop (x64) | windows | x64 | 4.102.0.0 | — |
-| 10 Dec 03:00 | Google Chrome x64 | windows | x64 | 159.0.8154.59 | — |
-| 10 Dec 03:00 | Google Chrome x86 | windows | x64, x86 | 159.0.8154.59 | — |
-| 10 Dec 03:00 | Google Drive File Stream | windows | x64 | 134.0.1.0 | — |
-| 10 Dec 03:00 | Igor Pavlov 7-Zip (x64) | windows | arm64, x64 | 26.06.00.0 | — |
-| 10 Dec 03:00 | Igor Pavlov 7-Zip (x86) | windows | arm64, x64, x86 | 26.06.00.0 | — |
 
 ## Renamed files
 
