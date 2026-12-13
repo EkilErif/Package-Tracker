@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 12 Dec 2026 05:53 UTC  
-**Observation window:** 11 Dec 2026 05:53 UTC to 12 Dec 2026 05:53 UTC
+**Last successful check:** 13 Dec 2026 00:07 UTC  
+**Observation window:** 12 Dec 2026 00:07 UTC to 13 Dec 2026 00:07 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 44 | 16 | 10 | 14 | 0 |
+| 0 | 25 | 3 | 10 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,10 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 13 Dec 00:07 | George Nachman iTerm2 | macos | arm64, x64 | 3.7.9 | 3.7.10 |
+| 13 Dec 00:07 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1209.22210 | 26.1209.32027 |
+| 13 Dec 00:07 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1209.2770.0 | 26.1209.4107.0 |
+| 13 Dec 00:07 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1209.2770.0 | 26.1209.4107.0 |
 | 12 Dec 05:53 | Anysphere Grok Build x64 | macos | x64 | 3.34.8 | 3.34.14 |
 | 12 Dec 05:53 | Devolutions Inc. Remote Desktop Manager | macos | arm64, x64 | 2027.1.0.3 | 2027.1.0.4 |
 | 12 Dec 05:53 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1209.21633 | 26.1209.22210 |
@@ -43,29 +47,6 @@ None detected in this window.
 | 12 Dec 05:53 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1201.5006.0 | 26.1209.2770.0 |
 | 12 Dec 05:53 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1201.5006.0 | 26.1209.2770.0 |
 | 12 Dec 05:53 | Royal Apps GmbH Royal TS | windows | x64 | 7.4.51113.0 | 26.0.1000.0 |
-| 11 Dec 10:14 | Microsoft Edge (DPKG) | linux | x64 | 158.0.4370.61 | 159.0.4402.55 |
-| 11 Dec 10:14 | Anthropic PBC Claude | macos | arm64, x64 | 19.9903.0 | 19.9903.1 |
-| 11 Dec 10:14 | Anysphere Grok Build x64 | macos | x64 | 3.33.38 | 3.34.8 |
-| 11 Dec 10:14 | Bitwarden, Inc. Bitwarden Desktop | macos | arm64, x64 | 2026.11.0 | 2026.11.1 |
-| 11 Dec 10:14 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1204.51411 | 26.1209.21633 |
-| 11 Dec 10:14 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.37.0 | 8.38.0 |
-| 11 Dec 10:14 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.43.6.0 | 2.43.7.0 |
-| 11 Dec 10:14 | Anthropic PBC Claude arm64 | windows | arm64 | 19.9903.0.0 | 19.9903.1.0 |
-| 11 Dec 10:14 | Anthropic PBC Claude x64 | windows | x64 | 19.9903.0.0 | 19.9903.1.0 |
-| 11 Dec 10:14 | Anysphere Grok Build arm64 | windows | arm64 | 3.33.38 | 3.34.8 |
-| 11 Dec 10:14 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.33.38 | 3.34.8 |
-| 11 Dec 10:14 | Anysphere Grok Build x64 | windows | x64 | 3.33.38 | 3.34.8 |
-| 11 Dec 10:14 | AutoHotkey Foundation LLC AutoHotkey (Active User) | windows | x64 | 2.0.33 | 2.0.34 |
-| 11 Dec 10:14 | AutoHotkey Foundation LLC AutoHotkey (All Users) | windows | x64 | 2.0.33 | 2.0.34 |
-| 11 Dec 10:14 | Bitwarden, Inc. Bitwarden Desktop (arm64) | windows | arm64 | 2026.11.0 | 2026.11.1 |
-| 11 Dec 10:14 | Bitwarden, Inc. Bitwarden Desktop (x64) | windows | x64 | 2026.11.0 | 2026.11.1 |
-| 11 Dec 10:14 | GitHub GitHub CLI (arm64) | windows | arm64 | 2.106.1 | 2.107.0 |
-| 11 Dec 10:14 | GitHub GitHub CLI (x64) | windows | x64 | 2.106.1 | 2.107.0 |
-| 11 Dec 10:14 | Microsoft Edge arm64 | windows | arm64 | 158.0.4370.61 | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge x64 | windows | x64 | 158.0.4370.61 | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge x86 | windows | x86 | 158.0.4370.61 | 159.0.4402.55 |
-| 11 Dec 10:14 | Postman Postman | windows | arm64, x64, x86 | 12.40.3.0 | 12.40.4.0 |
-| 11 Dec 10:14 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.37.0 | 8.38.0 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -74,19 +55,6 @@ None detected in this window.
 | 12 Dec 05:53 | Anysphere Grok Build arm64 | macos | arm64 | — | 3.34.14 |
 | 12 Dec 05:53 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | — | 3.34.14 |
 | 12 Dec 05:53 | RealVNC RealVNC Server | windows | arm64, x64 | — | 7.20.0.14 |
-| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | — | 12.40.4 |
-| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | — | 12.40.4 |
-| 11 Dec 10:14 | Postman Postman | macos | x64 | — | 12.40.4 |
-| 11 Dec 10:14 | Postman Postman | macos | x64 | — | 12.40.4 |
-| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.55 |
-| 11 Dec 10:14 | Tencent Technology (Shenzhen) Company Limited WeCom | windows | arm64, x64, x86 | — | 5.0.16.6016 |
 
 ## Definition changes
 
@@ -105,22 +73,7 @@ None detected in this window.
 
 ## Removed packages
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 11 Dec 10:14 | Anysphere Grok Build arm64 | macos | arm64 | 3.33.38 | — |
-| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Microsoft Edge | macos | arm64, x64 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | 12.40.3 | — |
-| 11 Dec 10:14 | Postman Postman (ARM) | macos | arm64 | 12.40.3 | — |
-| 11 Dec 10:14 | Postman Postman | macos | x64 | 12.40.3 | — |
-| 11 Dec 10:14 | Postman Postman | macos | x64 | 12.40.3 | — |
-| 11 Dec 10:14 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.33.38 | — |
-| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Microsoft Edge WebView2 arm64 | windows | arm64 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x64 | windows | x64 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | 158.0.4370.61 | — |
-| 11 Dec 10:14 | Microsoft Edge WebView2 x86 | windows | x86 | 158.0.4370.61 | — |
+None detected in this window.
 
 ## Renamed files
 
