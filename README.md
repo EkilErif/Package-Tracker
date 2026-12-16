@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 16 Dec 2026 03:44 UTC  
-**Observation window:** 15 Dec 2026 03:44 UTC to 16 Dec 2026 03:44 UTC
+**Last successful check:** 16 Dec 2026 15:23 UTC  
+**Observation window:** 15 Dec 2026 15:23 UTC to 16 Dec 2026 15:23 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 182 | 4 | 2 | 4 | 0 |
+| 0 | 144 | 8 | 0 | 11 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,17 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 16 Dec 15:23 | Knollsoft Rectangle | macos | arm64, x64 | 2.0.5 | 2.0.6 |
+| 16 Dec 15:23 | Miro Miro | macos | arm64 | 0.11.213 | 0.11.215 |
+| 16 Dec 15:23 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1212.41233 | 26.1212.42035 |
+| 16 Dec 15:23 | RingCentral RingCentral (ARM) | macos | arm64 | 26.4.2012.1977 | 26.4.3012.2035 |
+| 16 Dec 15:23 | RingCentral RingCentral (Intel) | macos | x64 | 26.4.2012.1977 | 26.4.3012.2035 |
+| 16 Dec 15:23 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 27.1.14 | 27.1.19 |
+| 16 Dec 15:23 | Antibody Software Limited WizTree | windows | arm64, x64, x86 | 4.34 | 4.35 |
+| 16 Dec 15:23 | Grammarly Grammarly (Active User) | windows | arm64, x64 | 1.2.324.2023 | 1.2.325.2024 |
+| 16 Dec 15:23 | Miro Miro | windows | x64 | 0.11.213 | 0.11.215 |
+| 16 Dec 15:23 | Postman Postman | windows | arm64, x64, x86 | 12.41.1.0 | 12.41.2.0 |
+| 16 Dec 15:23 | RingCentral RingCentral | windows | x64 | 26.4.2012.1977 | 26.4.3012.2035 |
 | 16 Dec 03:44 | 3T Software Labs Ltd Studio 3T (Arm) | macos | arm64 | 2026.16.0 | 2026.17.0 |
 | 16 Dec 03:44 | 3T Software Labs Ltd Studio 3T (Intel) | macos | x64 | 2026.16.0 | 2026.17.0 |
 | 16 Dec 03:44 | AgileBits 1Password 8 | macos | arm64, x64 | 8.12.48 | 8.12.50 |
@@ -155,60 +166,15 @@ None detected in this window.
 | 16 Dec 03:44 | draw.io Ltd. draw.io (MSI) | windows | arm64, x64 | 32.8.0 | 32.8.8 |
 | 16 Dec 03:44 | draw.io Ltd. draw.io (arm64) | windows | arm64 | 32.8.0 | 32.8.8 |
 | 16 Dec 03:44 | draw.io Ltd. draw.io (x64) | windows | x64 | 32.8.0 | 32.8.8 |
-| 15 Dec 05:06 | Anysphere Grok Build arm64 | macos | arm64 | 3.34.14 | 3.34.23 |
-| 15 Dec 05:06 | Anysphere Grok Build x64 | macos | x64 | 3.34.14 | 3.34.23 |
-| 15 Dec 05:06 | Google Drive | macos | arm64, x64 | 134.0.1.0 | 135.0.1.0 |
-| 15 Dec 05:06 | Grammarly Grammarly | macos | arm64, x64 | 1.217.0 | 1.218.0 |
-| 15 Dec 05:06 | JetBrains JetBrains Toolbox (ARM) | macos | arm64 | 3.10.0.90010 | 3.10.1.90348 |
-| 15 Dec 05:06 | JetBrains JetBrains Toolbox | macos | x64 | 3.10.0.90010 | 3.10.1.90348 |
-| 15 Dec 05:06 | LucidLink LucidLink | macos | arm64, x64 | 3.9.9191 | 3.9.9200 |
-| 15 Dec 05:06 | Notion Notion | macos | arm64, x64 | 7.46.1 | 7.48.0 |
-| 15 Dec 05:06 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1209.41427 | 26.1212.21740 |
-| 15 Dec 05:06 | Ubiquiti WiFiman Desktop (arm64) | macos | arm64 | 1.3.0 | 1.3.3 |
-| 15 Dec 05:06 | WhatsApp LLC WhatsApp | macos | arm64, x64 | 26.49.22 | 27.1.14 |
-| 15 Dec 05:06 | Yubico Authenticator | macos | arm64, x64 | 7.5.0 | 7.5.2 |
-| 15 Dec 05:06 | Zoom Zoom Rooms | macos | arm64, x64 | 7.2.6.14749 | 7.2.7.14907 |
-| 15 Dec 05:06 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.43.7.0 | 2.44.0.0 |
-| 15 Dec 05:06 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.34.14 | 3.34.23 |
-| 15 Dec 05:06 | Anysphere Grok Build arm64 | windows | arm64 | 3.34.14 | 3.34.23 |
-| 15 Dec 05:06 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.34.14 | 3.34.23 |
-| 15 Dec 05:06 | Anysphere Grok Build x64 | windows | x64 | 3.34.14 | 3.34.23 |
-| 15 Dec 05:06 | Asana, Inc. Asana x64 (Active User) | windows | x64 | 2.11.1 | 2.12.1 |
-| 15 Dec 05:06 | Codec Guide K-Lite Mega Codec Pack | windows | arm64, x64 | 20.2.8 | 20.2.9 |
-| 15 Dec 05:06 | Google Drive File Stream | windows | x64 | 134.0.1.0 | 135.0.1.0 |
-| 15 Dec 05:06 | Grammarly Grammarly (Active User) | windows | arm64, x64 | 1.2.323.2022 | 1.2.324.2023 |
-| 15 Dec 05:06 | JetBrains JetBrains Toolbox (arm64) | windows | arm64 | 3.10.0.90010 | 3.10.1.90348 |
-| 15 Dec 05:06 | JetBrains JetBrains Toolbox | windows | x64 | 3.10.0.90010 | 3.10.1.90348 |
-| 15 Dec 05:06 | LucidLink LucidLink | windows | x64 | 3.9.9191 | 3.9.9200 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Current Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20206 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20206 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Current Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20206 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20206 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20204 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20204 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20204 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20204 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) - Pre-Cache | windows | arm64, x64 | 16.0.17932.21216 | 16.0.17932.21222 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.17932.21216 | 16.0.17932.21222 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) - Pre-Cache | windows | x64, x86 | 16.0.17932.21216 | 16.0.17932.21222 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.17932.21216 | 16.0.17932.21222 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20202 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20202 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20202 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20202 | 16.0.20625.20232 |
-| 15 Dec 05:06 | Microsoft Power BI Desktop (x64) | windows | arm64, x64 | 2.160.1233.0 | 2.161.732.0 |
-| 15 Dec 05:06 | Notion Notion arm64 (Active User) | windows | arm64 | 7.46.1.0 | 7.48.0.0 |
-| 15 Dec 05:06 | Notion Notion x64 (Active User) | windows | x64 | 7.46.1.0 | 7.48.0.0 |
-| 15 Dec 05:06 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1209.5187.0 | 26.1212.2500.0 |
-| 15 Dec 05:06 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1209.5187.0 | 26.1212.2500.0 |
-| 15 Dec 05:06 | Viber Media S.a.r.l. Viber (Active User) | windows | arm64, x64 | 29.9.1.0 | 29.9.2.0 |
-| 15 Dec 05:06 | Zoom Zoom Rooms (64-bit) | windows | x64 | 7.2.6.8765 | 7.2.7.8877 |
-| 15 Dec 05:06 | win.rar GmbH WinRAR 64-bit | windows | x64 | 7.23.0 | 7.30.0 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | — | 12.41.2 |
+| 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | — | 12.41.2 |
+| 16 Dec 15:23 | Postman Postman | macos | x64 | — | 12.41.2 |
+| 16 Dec 15:23 | Postman Postman | macos | x64 | — | 12.41.2 |
 | 16 Dec 03:44 | Postman Postman (ARM) | macos | arm64 | — | 12.41.1 |
 | 16 Dec 03:44 | Postman Postman (ARM) | macos | arm64 | — | 12.41.1 |
 | 16 Dec 03:44 | Postman Postman | macos | x64 | — | 12.41.1 |
@@ -216,15 +182,19 @@ None detected in this window.
 
 ## Definition changes
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 15 Dec 05:06 | Microsoft Visual C++ Redistributable (Arm64) | windows | arm64 | 14.52.37025.0 | 14.52.37025.0 |
-| 15 Dec 05:06 | Microsoft Visual C++ Redistributable (x64) | windows | x64 | 14.52.37025.0 | 14.52.37025.0 |
+None detected in this window.
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | 12.41.1 | — |
+| 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | 12.41.1 | — |
+| 16 Dec 15:23 | Postman Postman | macos | x64 | 12.41.1 | — |
+| 16 Dec 15:23 | Postman Postman | macos | x64 | 12.41.1 | — |
+| 16 Dec 15:23 | Dell Dell Command Update (ARM) | windows | arm64 | 5.7.1 | — |
+| 16 Dec 15:23 | Dell Dell Command Update | windows | x64 | 5.7.2 | — |
+| 16 Dec 15:23 | Dell Dell Command Update for Windows Universal | windows | x64 | 5.7.2 | — |
 | 16 Dec 03:44 | Postman Postman (ARM) | macos | arm64 | 12.41.0 | — |
 | 16 Dec 03:44 | Postman Postman (ARM) | macos | arm64 | 12.41.0 | — |
 | 16 Dec 03:44 | Postman Postman | macos | x64 | 12.41.0 | — |
