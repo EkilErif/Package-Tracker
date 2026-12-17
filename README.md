@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 17 Dec 2026 05:51 UTC  
-**Observation window:** 16 Dec 2026 05:51 UTC to 17 Dec 2026 05:51 UTC
+**Last successful check:** 17 Dec 2026 15:04 UTC  
+**Observation window:** 16 Dec 2026 15:04 UTC to 17 Dec 2026 15:04 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 41 | 4 | 2 | 8 | 0 |
+| 26 | 60 | 8 | 11 | 15 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -16,12 +16,58 @@ Refreshed every successful four-hour check, including checks with no new changes
 
 First seen in the recorded gallery history, by vendor, product name and platform. Versions and architecture changes alone do not qualify. History starts at the initial monitoring baseline; this does not establish when Tanium first published a product.
 
-None detected in this window.
+| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
+|---|---|---|---|---|---|
+| 17 Dec 15:04 | Airtame ApS Airtame | macos | x64 | — | 4.16.1 |
+| 17 Dec 15:04 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | — | 8.11.12 |
+| 17 Dec 15:04 | GMetrix LLC GMetrix SMSe | macos | arm64, x64 | — | 7.1.17 |
+| 17 Dec 15:04 | Lark Technologies Pte. Ltd. Lark | macos | arm64 | — | 8.11.11 |
+| 17 Dec 15:04 | MongoDB, Inc. MongoDB Compass | macos | arm64 | — | 1.54.1 |
+| 17 Dec 15:04 | Tailscale Inc. Tailscale | macos | arm64, x64 | — | 1.106.7 |
+| 17 Dec 15:04 | Zen OSS Team Zen Browser | macos | arm64, x64 | — | 1.26 |
+| 17 Dec 15:04 | Airtame ApS Airtame | windows | x64, x86 | — | 4.16.1 |
+| 17 Dec 15:04 | Amazon Corretto 11 (x64) | windows | x64 | — | 11.0.33.1 |
+| 17 Dec 15:04 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | — | 2.1.351 |
+| 17 Dec 15:04 | Anthropic PBC Claude CLI (x64) | windows | x64 | — | 2.1.351 |
+| 17 Dec 15:04 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | — | 8.11.12 |
+| 17 Dec 15:04 | Corporation for Digital Scholarship Zotero (arm64) | windows | arm64 | — | 10.0.11 |
+| 17 Dec 15:04 | Corporation for Digital Scholarship Zotero (x64) | windows | x64 | — | 10.0.11 |
+| 17 Dec 15:04 | GMetrix LLC GMetrix SMSe | windows | x64 | — | 7.1.17.0 |
+| 17 Dec 15:04 | Lark Technologies Pte. Ltd. Lark (Active User) | windows | x64 | — | 8.11.11 |
+| 17 Dec 15:04 | Learnpulse Screenpresso | windows | arm64, x64 | — | 2.4.7.0 |
+| 17 Dec 15:04 | MongoDB, Inc. MongoDB Compass | windows | x64 | — | 1.54.1.0 |
+| 17 Dec 15:04 | Oracle JDK 27 (x64) | windows | x64 | — | 27.0.1.1 |
+| 17 Dec 15:04 | Tailscale Inc. Tailscale (arm64) | windows | arm64 | — | 1.106.6 |
+| 17 Dec 15:04 | Tailscale Inc. Tailscale (x64) | windows | x64 | — | 1.106.6 |
+| 17 Dec 15:04 | TortoiseGit TortoiseGit (arm64) | windows | arm64 | — | 2.19.3.0 |
+| 17 Dec 15:04 | TortoiseGit TortoiseGit (x64) | windows | x64 | — | 2.19.3.0 |
+| 17 Dec 15:04 | TortoiseGit TortoiseGit (x86) | windows | x86 | — | 2.19.3.0 |
+| 17 Dec 15:04 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | — | 1.26 |
+| 17 Dec 15:04 | Zen OSS Team Zen Browser (x64) | windows | x64 | — | 1.26 |
 
 ## Version changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 17 Dec 15:04 | Aircall Aircall Workspace (ARM) | macos | arm64 | 1.19.10 | 1.19.22 |
+| 17 Dec 15:04 | Aircall Aircall Workspace (Intel) | macos | x64 | 1.19.10 | 1.19.22 |
+| 17 Dec 15:04 | Aircall Aircall Workspace | windows | arm64, x64 | 1.19.10.87350 | 1.19.22.93891 |
+| 17 Dec 15:04 | Microsoft Power Automate for desktop | windows | x64 | 2.74.215.26322 | 2.75.152.26342 |
+| 17 Dec 15:04 | Node.js Foundation Node.js 26 (arm64) | windows | arm64 | 26.15.0 | 26.15.1 |
+| 17 Dec 15:04 | Node.js Foundation Node.js 26 (x64) | windows | x64 | 26.15.0 | 26.15.1 |
+| 17 Dec 15:04 | Node.js Foundation Node.js Current arm64 | windows | arm64 | 26.15.0 | 26.15.1 |
+| 17 Dec 15:04 | Node.js Foundation Node.js Current x64 | windows | x64 | 26.15.0 | 26.15.1 |
+| 17 Dec 15:04 | Node.js Foundation Node.js LTS arm64 | windows | arm64 | 26.15.0 | 26.15.1 |
+| 17 Dec 15:04 | Node.js Foundation Node.js LTS x64 | windows | x64 | 26.15.0 | 26.15.1 |
+| 17 Dec 15:04 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1212.4238.0 | 26.1212.5555.0 |
+| 17 Dec 15:04 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1212.4238.0 | 26.1212.5555.0 |
+| 17 Dec 15:04 | OpenVPN Technologies OpenVPN Connect 3 (x64) | windows | x64 | 3.9.0 | 3.9.1 |
+| 17 Dec 15:04 | OpenVPN Technologies OpenVPN Connect 3 (x86) | windows | x64, x86 | 3.9.0 | 3.9.1 |
+| 17 Dec 15:04 | Postman Postman | windows | arm64, x64, x86 | 12.41.2.0 | 12.41.3.0 |
+| 17 Dec 15:04 | RealVNC RealVNC Connect | windows | arm64, x64 | 8.6.2.18 | 8.7.0.16 |
+| 17 Dec 15:04 | RealVNC RealVNC Viewer | windows | arm64, x64 | 8.6.2.18 | 8.7.0.16 |
+| 17 Dec 15:04 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1479 | 9.2.1536 |
+| 17 Dec 15:04 | Vim Project Vim (x64) | windows | x64 | 9.2.1479 | 9.2.1536 |
 | 17 Dec 05:51 | The Wireshark developer community Wireshark 64-bit | windows | x64 | 5.0.0 | 5.0.1 |
 | 17 Dec 05:51 | The Wireshark developer community Wireshark arm64 | windows | arm64 | 5.0.0 | 5.0.1 |
 | 16 Dec 23:02 | Anysphere Grok Build arm64 | macos | arm64 | 3.34.23 | 3.35.4 |
@@ -68,6 +114,10 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | — | 12.41.3 |
+| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | — | 12.41.3 |
+| 17 Dec 15:04 | Postman Postman | macos | x64 | — | 12.41.3 |
+| 17 Dec 15:04 | Postman Postman | macos | x64 | — | 12.41.3 |
 | 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | — | 12.41.2 |
 | 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | — | 12.41.2 |
 | 16 Dec 15:23 | Postman Postman | macos | x64 | — | 12.41.2 |
@@ -77,6 +127,15 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 17 Dec 15:04 | Royal Apps Royal TS | macos | arm64, x64 | 26.0.1001 | 26.0.1001 |
+| 17 Dec 15:04 | Amazon Corretto 17 (x64) | windows | x64 | 17.0.21.1 | 17.0.21.1 |
+| 17 Dec 15:04 | Amazon Corretto 21 (x64) | windows | x64 | 21.0.13.1 | 21.0.13.1 |
+| 17 Dec 15:04 | Amazon Corretto 25 (x64) | windows | x64 | 25.0.5.1 | 25.0.5.1 |
+| 17 Dec 15:04 | Google Chrome ARM64 | windows | arm64 | 159.0.8154.108 | 159.0.8154.108 |
+| 17 Dec 15:04 | Google Chrome x64 | windows | x64 | 159.0.8154.108 | 159.0.8154.108 |
+| 17 Dec 15:04 | Google Chrome x86 | windows | arm64, x64, x86 | 159.0.8154.108 | 159.0.8154.108 |
+| 17 Dec 15:04 | Oracle JDK 25 (x64) | windows | x64 | 25.0.5.1 | 25.0.5.1 |
+| 17 Dec 15:04 | Piriform Software CCleaner Standard | windows | arm64, x64, x86 | 7.15.1626.2097 | 7.15.1626.2097 |
 | 17 Dec 05:51 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
 | 16 Dec 23:02 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
 
@@ -84,6 +143,13 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | 12.41.2 | — |
+| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | 12.41.2 | — |
+| 17 Dec 15:04 | Postman Postman | macos | x64 | 12.41.2 | — |
+| 17 Dec 15:04 | Postman Postman | macos | x64 | 12.41.2 | — |
+| 17 Dec 15:04 | Scooter Software Beyond Compare 5 | macos | arm64, x64 | 5.2.8.33052 | — |
+| 17 Dec 15:04 | Cisco ThousandEyes Endpoint Agent | windows | x64 | 2.69.0 | — |
+| 17 Dec 15:04 | Scooter Software Beyond Compare 5 | windows | arm64, x64, x86 | 5.2.8.33052 | — |
 | 16 Dec 23:02 | Twocanoes Software XCreds | macos | arm64, x64 | 5.10 | — |
 | 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | 12.41.1 | — |
 | 16 Dec 15:23 | Postman Postman (ARM) | macos | arm64 | 12.41.1 | — |
