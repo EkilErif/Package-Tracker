@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 18 Dec 2026 15:00 UTC  
-**Observation window:** 17 Dec 2026 15:00 UTC to 18 Dec 2026 15:00 UTC
+**Last successful check:** 18 Dec 2026 20:31 UTC  
+**Observation window:** 17 Dec 2026 20:31 UTC to 18 Dec 2026 20:31 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 26 | 135 | 17 | 33 | 19 | 0 |
+| 0 | 144 | 21 | 24 | 21 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -16,39 +16,40 @@ Refreshed every successful four-hour check, including checks with no new changes
 
 First seen in the recorded gallery history, by vendor, product name and platform. Versions and architecture changes alone do not qualify. History starts at the initial monitoring baseline; this does not establish when Tanium first published a product.
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 17 Dec 15:04 | Airtame ApS Airtame | macos | x64 | — | 4.16.1 |
-| 17 Dec 15:04 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | — | 8.11.12 |
-| 17 Dec 15:04 | GMetrix LLC GMetrix SMSe | macos | arm64, x64 | — | 7.1.17 |
-| 17 Dec 15:04 | Lark Technologies Pte. Ltd. Lark | macos | arm64 | — | 8.11.11 |
-| 17 Dec 15:04 | MongoDB, Inc. MongoDB Compass | macos | arm64 | — | 1.54.1 |
-| 17 Dec 15:04 | Tailscale Inc. Tailscale | macos | arm64, x64 | — | 1.106.7 |
-| 17 Dec 15:04 | Zen OSS Team Zen Browser | macos | arm64, x64 | — | 1.26 |
-| 17 Dec 15:04 | Airtame ApS Airtame | windows | x64, x86 | — | 4.16.1 |
-| 17 Dec 15:04 | Amazon Corretto 11 (x64) | windows | x64 | — | 11.0.33.1 |
-| 17 Dec 15:04 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | — | 2.1.351 |
-| 17 Dec 15:04 | Anthropic PBC Claude CLI (x64) | windows | x64 | — | 2.1.351 |
-| 17 Dec 15:04 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | — | 8.11.12 |
-| 17 Dec 15:04 | Corporation for Digital Scholarship Zotero (arm64) | windows | arm64 | — | 10.0.11 |
-| 17 Dec 15:04 | Corporation for Digital Scholarship Zotero (x64) | windows | x64 | — | 10.0.11 |
-| 17 Dec 15:04 | GMetrix LLC GMetrix SMSe | windows | x64 | — | 7.1.17.0 |
-| 17 Dec 15:04 | Lark Technologies Pte. Ltd. Lark (Active User) | windows | x64 | — | 8.11.11 |
-| 17 Dec 15:04 | Learnpulse Screenpresso | windows | arm64, x64 | — | 2.4.7.0 |
-| 17 Dec 15:04 | MongoDB, Inc. MongoDB Compass | windows | x64 | — | 1.54.1.0 |
-| 17 Dec 15:04 | Oracle JDK 27 (x64) | windows | x64 | — | 27.0.1.1 |
-| 17 Dec 15:04 | Tailscale Inc. Tailscale (arm64) | windows | arm64 | — | 1.106.6 |
-| 17 Dec 15:04 | Tailscale Inc. Tailscale (x64) | windows | x64 | — | 1.106.6 |
-| 17 Dec 15:04 | TortoiseGit TortoiseGit (arm64) | windows | arm64 | — | 2.19.3.0 |
-| 17 Dec 15:04 | TortoiseGit TortoiseGit (x64) | windows | x64 | — | 2.19.3.0 |
-| 17 Dec 15:04 | TortoiseGit TortoiseGit (x86) | windows | x86 | — | 2.19.3.0 |
-| 17 Dec 15:04 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | — | 1.26 |
-| 17 Dec 15:04 | Zen OSS Team Zen Browser (x64) | windows | x64 | — | 1.26 |
+None detected in this window.
 
 ## Version changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 20:31 | Microsoft Edge (DPKG) | linux | x64 | 159.0.4402.70 | 159.0.4402.72 |
+| 18 Dec 20:31 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.1 | 19.39161.4 |
+| 18 Dec 20:31 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.4 | 3.35.11 |
+| 18 Dec 20:31 | Anysphere Grok Build x64 | macos | x64 | 3.35.4 | 3.35.11 |
+| 18 Dec 20:31 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.101.66 | 1.101.67 |
+| 18 Dec 20:31 | Google LLC Google Gemini | macos | arm64 | 1.156.8.1774 | 1.159.4.1815 |
+| 18 Dec 20:31 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1215.22330 | 26.1215.40051 |
+| 18 Dec 20:31 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.39.1 | 8.39.2 |
+| 18 Dec 20:31 | Vivaldi Technologies Vivaldi | macos | arm64, x64 | 8.3.4191.59 | 8.3.4191.64 |
+| 18 Dec 20:31 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.1.0 | 19.39161.4.0 |
+| 18 Dec 20:31 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.1.0 | 19.39161.4.0 |
+| 18 Dec 20:31 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.35.4 | 3.35.11 |
+| 18 Dec 20:31 | Anysphere Grok Build arm64 | windows | arm64 | 3.35.4 | 3.35.11 |
+| 18 Dec 20:31 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.4 | 3.35.11 |
+| 18 Dec 20:31 | Anysphere Grok Build x64 | windows | x64 | 3.35.4 | 3.35.11 |
+| 18 Dec 20:31 | Author Software Inc. NVM for Windows (Active User) (arm64) | windows | arm64 | 2.0.1 | 2.1.0 |
+| 18 Dec 20:31 | Author Software Inc. NVM for Windows (Active User) (x64) | windows | x64 | 2.0.1 | 2.1.0 |
+| 18 Dec 20:31 | Brave Software, Inc Brave Browser (Active User) (arm64) | windows | arm64 | 1.101.66 | 1.101.67 |
+| 18 Dec 20:31 | Brave Software, Inc Brave Browser (Active User) (x64) | windows | x64 | 1.101.66 | 1.101.67 |
+| 18 Dec 20:31 | Brave Software, Inc Brave Browser (Active User) (x86) | windows | x86 | 1.101.66 | 1.101.67 |
+| 18 Dec 20:31 | GMetrix LLC GMetrix SMSe | windows | x64 | 7.1.17.0 | 7.1.18.0 |
+| 18 Dec 20:31 | Microsoft Edge arm64 | windows | arm64 | 159.0.4402.70 | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge x64 | windows | x64 | 159.0.4402.70 | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge x86 | windows | x86 | 159.0.4402.70 | 159.0.4402.72 |
+| 18 Dec 20:31 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.39.1 | 8.39.2 |
+| 18 Dec 20:31 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.59 | 8.3.4191.64 |
+| 18 Dec 20:31 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.59 | 8.3.4191.64 |
+| 18 Dec 20:31 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.59 | 8.3.4191.64 |
 | 18 Dec 15:00 | Dropbox Desktop Client | macos | arm64, x64 | 283.4.6223 | 283.4.6250 |
 | 18 Dec 15:00 | Zen OSS Team Zen Browser | macos | arm64, x64 | 1.26 | 1.27 |
 | 18 Dec 15:00 | Dropbox Desktop Client (Active User) (arm64) | windows | arm64 | 283.4.6223 | 283.4.6250 |
@@ -165,30 +166,19 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 20:33 | Microsoft Teams x64 | windows | x64 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
 | 17 Dec 20:33 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.38.0 | 8.39.0 |
 | 17 Dec 20:33 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.6.0 | 9.7.0 |
-| 17 Dec 15:04 | Aircall Aircall Workspace (ARM) | macos | arm64 | 1.19.10 | 1.19.22 |
-| 17 Dec 15:04 | Aircall Aircall Workspace (Intel) | macos | x64 | 1.19.10 | 1.19.22 |
-| 17 Dec 15:04 | Aircall Aircall Workspace | windows | arm64, x64 | 1.19.10.87350 | 1.19.22.93891 |
-| 17 Dec 15:04 | Microsoft Power Automate for desktop | windows | x64 | 2.74.215.26322 | 2.75.152.26342 |
-| 17 Dec 15:04 | Node.js Foundation Node.js 26 (arm64) | windows | arm64 | 26.15.0 | 26.15.1 |
-| 17 Dec 15:04 | Node.js Foundation Node.js 26 (x64) | windows | x64 | 26.15.0 | 26.15.1 |
-| 17 Dec 15:04 | Node.js Foundation Node.js Current arm64 | windows | arm64 | 26.15.0 | 26.15.1 |
-| 17 Dec 15:04 | Node.js Foundation Node.js Current x64 | windows | x64 | 26.15.0 | 26.15.1 |
-| 17 Dec 15:04 | Node.js Foundation Node.js LTS arm64 | windows | arm64 | 26.15.0 | 26.15.1 |
-| 17 Dec 15:04 | Node.js Foundation Node.js LTS x64 | windows | x64 | 26.15.0 | 26.15.1 |
-| 17 Dec 15:04 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1212.4238.0 | 26.1212.5555.0 |
-| 17 Dec 15:04 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1212.4238.0 | 26.1212.5555.0 |
-| 17 Dec 15:04 | OpenVPN Technologies OpenVPN Connect 3 (x64) | windows | x64 | 3.9.0 | 3.9.1 |
-| 17 Dec 15:04 | OpenVPN Technologies OpenVPN Connect 3 (x86) | windows | x64, x86 | 3.9.0 | 3.9.1 |
-| 17 Dec 15:04 | Postman Postman | windows | arm64, x64, x86 | 12.41.2.0 | 12.41.3.0 |
-| 17 Dec 15:04 | RealVNC RealVNC Connect | windows | arm64, x64 | 8.6.2.18 | 8.7.0.16 |
-| 17 Dec 15:04 | RealVNC RealVNC Viewer | windows | arm64, x64 | 8.6.2.18 | 8.7.0.16 |
-| 17 Dec 15:04 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1479 | 9.2.1536 |
-| 17 Dec 15:04 | Vim Project Vim (x64) | windows | x64 | 9.2.1479 | 9.2.1536 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.72 |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.72 |
 | 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.70 |
 | 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.70 |
 | 18 Dec 05:22 | Twocanoes Software XCreds | macos | arm64, x64 | — | 5.11 |
@@ -202,10 +192,6 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 20:33 | Scooter Software Beyond Compare 5 | macos | arm64, x64 | — | 5.2.8.33052 |
 | 17 Dec 20:33 | Cisco ThousandEyes Endpoint Agent | windows | x64 | — | 2.69.0 |
 | 17 Dec 20:33 | Scooter Software Beyond Compare 5 | windows | arm64, x64, x86 | — | 5.2.8.33052 |
-| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | — | 12.41.3 |
-| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | — | 12.41.3 |
-| 17 Dec 15:04 | Postman Postman | macos | x64 | — | 12.41.3 |
-| 17 Dec 15:04 | Postman Postman | macos | x64 | — | 12.41.3 |
 
 ## Definition changes
 
@@ -235,20 +221,20 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 20:33 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | 8.0.514.1 | 8.0.514.1 |
 | 17 Dec 20:33 | Genesys Inc. Genesys Cloud | windows | arm64, x64, x86 | 2.58.945.0 | 2.58.945.0 |
 | 17 Dec 20:33 | VideoLAN VLC media player (x64) | windows | x64 | 3.0.24 | 3.0.24 |
-| 17 Dec 15:04 | Royal Apps Royal TS | macos | arm64, x64 | 26.0.1001 | 26.0.1001 |
-| 17 Dec 15:04 | Amazon Corretto 17 (x64) | windows | x64 | 17.0.21.1 | 17.0.21.1 |
-| 17 Dec 15:04 | Amazon Corretto 21 (x64) | windows | x64 | 21.0.13.1 | 21.0.13.1 |
-| 17 Dec 15:04 | Amazon Corretto 25 (x64) | windows | x64 | 25.0.5.1 | 25.0.5.1 |
-| 17 Dec 15:04 | Google Chrome ARM64 | windows | arm64 | 159.0.8154.108 | 159.0.8154.108 |
-| 17 Dec 15:04 | Google Chrome x64 | windows | x64 | 159.0.8154.108 | 159.0.8154.108 |
-| 17 Dec 15:04 | Google Chrome x86 | windows | arm64, x64, x86 | 159.0.8154.108 | 159.0.8154.108 |
-| 17 Dec 15:04 | Oracle JDK 25 (x64) | windows | x64 | 25.0.5.1 | 25.0.5.1 |
-| 17 Dec 15:04 | Piriform Software CCleaner Standard | windows | arm64, x64, x86 | 7.15.1626.2097 | 7.15.1626.2097 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 20:31 | GMetrix LLC GMetrix SMSe | macos | arm64, x64 | 7.1.17 | — |
+| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.70 | — |
+| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.70 | — |
 | 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.55 | — |
 | 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.55 | — |
 | 18 Dec 05:22 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.55 | — |
@@ -261,13 +247,6 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20232 | — |
 | 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20232 | — |
 | 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20232 | — |
-| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | 12.41.2 | — |
-| 17 Dec 15:04 | Postman Postman (ARM) | macos | arm64 | 12.41.2 | — |
-| 17 Dec 15:04 | Postman Postman | macos | x64 | 12.41.2 | — |
-| 17 Dec 15:04 | Postman Postman | macos | x64 | 12.41.2 | — |
-| 17 Dec 15:04 | Scooter Software Beyond Compare 5 | macos | arm64, x64 | 5.2.8.33052 | — |
-| 17 Dec 15:04 | Cisco ThousandEyes Endpoint Agent | windows | x64 | 2.69.0 | — |
-| 17 Dec 15:04 | Scooter Software Beyond Compare 5 | windows | arm64, x64, x86 | 5.2.8.33052 | — |
 
 ## Renamed files
 
