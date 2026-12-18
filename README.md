@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 18 Dec 2026 05:22 UTC  
-**Observation window:** 17 Dec 2026 05:22 UTC to 18 Dec 2026 05:22 UTC
+**Last successful check:** 18 Dec 2026 15:00 UTC  
+**Observation window:** 17 Dec 2026 15:00 UTC to 18 Dec 2026 15:00 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 26 | 125 | 17 | 34 | 19 | 0 |
+| 26 | 135 | 17 | 33 | 19 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -49,6 +49,18 @@ First seen in the recorded gallery history, by vendor, product name and platform
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 15:00 | Dropbox Desktop Client | macos | arm64, x64 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Zen OSS Team Zen Browser | macos | arm64, x64 | 1.26 | 1.27 |
+| 18 Dec 15:00 | Dropbox Desktop Client (Active User) (arm64) | windows | arm64 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Dropbox Desktop Client (Active User) (x64) | windows | x64 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Dropbox Desktop Client (Active User) (x86) | windows | x86 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Dropbox Desktop Client (arm64) | windows | arm64 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Dropbox Desktop Client (x64) | windows | x64 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Dropbox Desktop Client (x86) | windows | x86 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | Dropbox Desktop Client | windows | x64, x86 | 283.4.6223 | 283.4.6250 |
+| 18 Dec 15:00 | TeamViewer TeamViewer x64 | windows | arm64, x64 | 15.85.3.0 | 15.84.8.0 |
+| 18 Dec 15:00 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | 1.26 | 1.27 |
+| 18 Dec 15:00 | Zen OSS Team Zen Browser (x64) | windows | x64 | 1.26 | 1.27 |
 | 18 Dec 05:22 | Microsoft Edge (DPKG) | linux | x64 | 159.0.4402.55 | 159.0.4402.70 |
 | 18 Dec 05:22 | Bitwarden, Inc. Bitwarden Desktop | macos | arm64, x64 | 2026.11.1 | 2026.11.2 |
 | 18 Dec 05:22 | Google Chrome | macos | arm64, x64 | 159.0.8154.108 | 159.0.8154.113 |
@@ -172,8 +184,6 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 15:04 | RealVNC RealVNC Viewer | windows | arm64, x64 | 8.6.2.18 | 8.7.0.16 |
 | 17 Dec 15:04 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1479 | 9.2.1536 |
 | 17 Dec 15:04 | Vim Project Vim (x64) | windows | x64 | 9.2.1479 | 9.2.1536 |
-| 17 Dec 05:51 | The Wireshark developer community Wireshark 64-bit | windows | x64 | 5.0.0 | 5.0.1 |
-| 17 Dec 05:51 | The Wireshark developer community Wireshark arm64 | windows | arm64 | 5.0.0 | 5.0.1 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -234,7 +244,6 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 15:04 | Google Chrome x86 | windows | arm64, x64, x86 | 159.0.8154.108 | 159.0.8154.108 |
 | 17 Dec 15:04 | Oracle JDK 25 (x64) | windows | x64 | 25.0.5.1 | 25.0.5.1 |
 | 17 Dec 15:04 | Piriform Software CCleaner Standard | windows | arm64, x64, x86 | 7.15.1626.2097 | 7.15.1626.2097 |
-| 17 Dec 05:51 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
 
 ## Removed packages
 
