@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 17 Dec 2026 20:33 UTC  
-**Observation window:** 16 Dec 2026 20:33 UTC to 17 Dec 2026 20:33 UTC
+**Last successful check:** 18 Dec 2026 05:22 UTC  
+**Observation window:** 17 Dec 2026 05:22 UTC to 18 Dec 2026 05:22 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 26 | 68 | 8 | 35 | 12 | 0 |
+| 26 | 125 | 17 | 34 | 19 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -49,6 +49,91 @@ First seen in the recorded gallery history, by vendor, product name and platform
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 05:22 | Microsoft Edge (DPKG) | linux | x64 | 159.0.4402.55 | 159.0.4402.70 |
+| 18 Dec 05:22 | Bitwarden, Inc. Bitwarden Desktop | macos | arm64, x64 | 2026.11.1 | 2026.11.2 |
+| 18 Dec 05:22 | Google Chrome | macos | arm64, x64 | 159.0.8154.108 | 159.0.8154.113 |
+| 18 Dec 05:22 | JetBrains DataGrip (ARM) | macos | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains DataGrip | macos | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains GoLand (ARM) | macos | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains GoLand | macos | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains IntelliJ IDEA Ultimate Edition (ARM) | macos | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains IntelliJ IDEA Ultimate Edition | macos | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains PyCharm (ARM) | macos | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains PyCharm | macos | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains WebStorm (ARM) | macos | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains WebStorm | macos | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | Microsoft Office 2019 | macos | arm64, x64 | 16.115.3 | 16.118 |
+| 18 Dec 05:22 | Microsoft Office 2019 with Teams | macos | arm64, x64 | 16.115.3 | 16.118 |
+| 18 Dec 05:22 | Microsoft Teams | macos | arm64, x64 | 26304.1206.5384.1209 | 26334.2006.5488.1498 |
+| 18 Dec 05:22 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.39.0 | 8.39.1 |
+| 18 Dec 05:22 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.2.0 | 2.44.3.0 |
+| 18 Dec 05:22 | Bitwarden, Inc. Bitwarden Desktop (arm64) | windows | arm64 | 2026.11.1 | 2026.11.2 |
+| 18 Dec 05:22 | Bitwarden, Inc. Bitwarden Desktop (x64) | windows | x64 | 2026.11.1 | 2026.11.2 |
+| 18 Dec 05:22 | Codec Guide K-Lite Mega Codec Pack | windows | arm64, x64 | 20.2.9 | 20.3.0 |
+| 18 Dec 05:22 | Genesys Inc. Genesys Cloud | windows | arm64, x64, x86 | 2.58.945.0 | 2.58.946.0 |
+| 18 Dec 05:22 | Google Chrome ARM64 | windows | arm64 | 159.0.8154.108 | 159.0.8154.113 |
+| 18 Dec 05:22 | Google Chrome x64 | windows | x64 | 159.0.8154.108 | 159.0.8154.113 |
+| 18 Dec 05:22 | Google Chrome x86 | windows | arm64, x64, x86 | 159.0.8154.108 | 159.0.8154.113 |
+| 18 Dec 05:22 | JetBrains DataGrip | windows | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains GoLand | windows | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains IntelliJ IDEA Ultimate Edition | windows | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains IntelliJ IDEA arm64 | windows | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains PyCharm Professional Edition | windows | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains PyCharm arm64 | windows | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains WebStorm | windows | x64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | JetBrains WebStorm arm64 | windows | arm64 | 2026.3.1 | 2026.3.2 |
+| 18 Dec 05:22 | Microsoft Edge arm64 | windows | arm64 | 159.0.4402.55 | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge x64 | windows | x64 | 159.0.4402.55 | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge x86 | windows | x86 | 159.0.4402.55 | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 - Phase1 - Direct-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase3 - Upgrade | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase2 - Re-Scan | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase3 - Upgrade | windows | x64 | 1.1.0.0 | 1.1.1 |
+| 18 Dec 05:22 | Microsoft Teams x86 (DoD) | windows | x86 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
+| 18 Dec 05:22 | Microsoft Teams x86 (GCC) | windows | x86 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
+| 18 Dec 05:22 | Microsoft Teams x86 (GCC High) | windows | x86 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
+| 18 Dec 05:22 | Microsoft Teams x86 | windows | x86 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
+| 18 Dec 05:22 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1212.5555.0 | 26.1215.2850.0 |
+| 18 Dec 05:22 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1212.5555.0 | 26.1215.2850.0 |
+| 18 Dec 05:22 | Perforce Helix Core Apps | windows | arm64, x64 | 242.63.3 | 242.64.1 |
+| 18 Dec 05:22 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.39.0 | 8.39.1 |
+| 18 Dec 05:22 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1536 | 9.2.1541 |
+| 18 Dec 05:22 | Vim Project Vim (x64) | windows | x64 | 9.2.1536 | 9.2.1541 |
 | 17 Dec 20:33 | Anthropic PBC Claude | macos | arm64, x64 | 19.28495.1 | 19.39161.1 |
 | 17 Dec 20:33 | Figma, Inc. Figma | macos | arm64 | 126.12.8 | 126.13.7 |
 | 17 Dec 20:33 | IDM Computer Solutions UltraEdit | macos | arm64, x64 | 25.0.0.11 | 20261026.1 |
@@ -89,39 +174,20 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 15:04 | Vim Project Vim (x64) | windows | x64 | 9.2.1479 | 9.2.1536 |
 | 17 Dec 05:51 | The Wireshark developer community Wireshark 64-bit | windows | x64 | 5.0.0 | 5.0.1 |
 | 17 Dec 05:51 | The Wireshark developer community Wireshark arm64 | windows | arm64 | 5.0.0 | 5.0.1 |
-| 16 Dec 23:02 | Anysphere Grok Build arm64 | macos | arm64 | 3.34.23 | 3.35.4 |
-| 16 Dec 23:02 | Anysphere Grok Build x64 | macos | x64 | 3.34.23 | 3.35.4 |
-| 16 Dec 23:02 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.101.63 | 1.101.66 |
-| 16 Dec 23:02 | Corporation for Digital Scholarship Zotero | macos | arm64, x64 | 10.0.10 | 10.0.11 |
-| 16 Dec 23:02 | Discord, Inc Discord | macos | arm64, x64 | 0.0.427 | 0.0.428 |
-| 16 Dec 23:02 | Grammarly Grammarly | macos | arm64, x64 | 1.218.0 | 1.219.1 |
-| 16 Dec 23:02 | Palo Alto Networks, Inc. Prisma Access Browser | macos | arm64 | 159.21.6.59 | 159.21.8.108 |
-| 16 Dec 23:02 | Posit Software, PBC RStudio Desktop Pro | macos | arm64, x64 | 2026.11.1+204.pro2 | 2026.12.0+298.pro14 |
-| 16 Dec 23:02 | Posit Software, PBC RStudio | macos | arm64, x64 | 2026.11.1+204 | 2026.12.0+298 |
-| 16 Dec 23:02 | Vivaldi Technologies Vivaldi | macos | arm64, x64 | 8.3.4191.57 | 8.3.4191.59 |
-| 16 Dec 23:02 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.1.0 | 2.44.2.0 |
-| 16 Dec 23:02 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.34.23 | 3.35.4 |
-| 16 Dec 23:02 | Anysphere Grok Build arm64 | windows | arm64 | 3.34.23 | 3.35.4 |
-| 16 Dec 23:02 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.34.23 | 3.35.4 |
-| 16 Dec 23:02 | Anysphere Grok Build x64 | windows | x64 | 3.34.23 | 3.35.4 |
-| 16 Dec 23:02 | Brave Software, Inc Brave Browser (Active User) (arm64) | windows | arm64 | 1.101.63 | 1.101.66 |
-| 16 Dec 23:02 | Brave Software, Inc Brave Browser (Active User) (x64) | windows | x64 | 1.101.63 | 1.101.66 |
-| 16 Dec 23:02 | Brave Software, Inc Brave Browser (Active User) (x86) | windows | x86 | 1.101.63 | 1.101.66 |
-| 16 Dec 23:02 | Devolutions Inc. Remote Desktop Manager | windows | x64 | 2027.1.6.0 | 2027.1.7.0 |
-| 16 Dec 23:02 | GitHub GitHub CLI (arm64) | windows | arm64 | 2.107.0 | 2.108.0 |
-| 16 Dec 23:02 | GitHub GitHub CLI (x64) | windows | x64 | 2.107.0 | 2.108.0 |
-| 16 Dec 23:02 | Microsoft SQL Server Management Studio 22 | windows | arm64, x64 | 22.13.0 | 22.13.2 |
-| 16 Dec 23:02 | Palo Alto Networks, Inc. Prisma Access Browser | windows | arm64, x64 | 159.21.6.59 | 159.21.8.108 |
-| 16 Dec 23:02 | Posit Software, PBC RStudio Desktop Pro | windows | x64 | 2026.11.1+204.pro2 | 2026.12.0+298.pro14 |
-| 16 Dec 23:02 | Posit Software, PBC RStudio | windows | x64 | 2026.11.1+204 | 2026.12.0+298 |
-| 16 Dec 23:02 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.57 | 8.3.4191.59 |
-| 16 Dec 23:02 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.57 | 8.3.4191.59 |
-| 16 Dec 23:02 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.57 | 8.3.4191.59 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Twocanoes Software XCreds | macos | arm64, x64 | — | 5.11 |
+| 18 Dec 05:22 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.70 |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.70 |
 | 17 Dec 20:33 | DB Browser for SQLite Team DB Browser for SQLite | macos | arm64, x64 | — | 3.13.1 |
 | 17 Dec 20:33 | Scooter Software Beyond Compare 5 | macos | arm64, x64 | — | 5.2.8.33052 |
 | 17 Dec 20:33 | Cisco ThousandEyes Endpoint Agent | windows | x64 | — | 2.69.0 |
@@ -169,12 +235,19 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 15:04 | Oracle JDK 25 (x64) | windows | x64 | 25.0.5.1 | 25.0.5.1 |
 | 17 Dec 15:04 | Piriform Software CCleaner Standard | windows | arm64, x64, x86 | 7.15.1626.2097 | 7.15.1626.2097 |
 | 17 Dec 05:51 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
-| 16 Dec 23:02 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.55 | — |
+| 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.55 | — |
 | 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20232 | — |
 | 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20232 | — |
 | 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20232 | — |
@@ -186,7 +259,6 @@ First seen in the recorded gallery history, by vendor, product name and platform
 | 17 Dec 15:04 | Scooter Software Beyond Compare 5 | macos | arm64, x64 | 5.2.8.33052 | — |
 | 17 Dec 15:04 | Cisco ThousandEyes Endpoint Agent | windows | x64 | 2.69.0 | — |
 | 17 Dec 15:04 | Scooter Software Beyond Compare 5 | windows | arm64, x64, x86 | 5.2.8.33052 | — |
-| 16 Dec 23:02 | Twocanoes Software XCreds | macos | arm64, x64 | 5.10 | — |
 
 ## Renamed files
 
