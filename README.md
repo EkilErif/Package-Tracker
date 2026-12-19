@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 18 Dec 2026 20:31 UTC  
-**Observation window:** 17 Dec 2026 20:31 UTC to 18 Dec 2026 20:31 UTC
+**Last successful check:** 19 Dec 2026 05:11 UTC  
+**Observation window:** 18 Dec 2026 05:11 UTC to 19 Dec 2026 05:11 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 144 | 21 | 24 | 21 | 0 |
+| 0 | 195 | 17 | 0 | 17 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,76 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 19 Dec 05:11 | Splunk Universal Forwarder (x64 DPKG) | linux | x64 | 10.6.2.5 | 10.9.0.3 |
+| 19 Dec 05:11 | Splunk Universal Forwarder (x64 RPM) | linux | x64 | 10.6.2.5 | 10.9.0.3 |
+| 19 Dec 05:11 | Discord, Inc Discord | macos | arm64, x64 | 0.0.428 | 0.0.429 |
+| 19 Dec 05:11 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.39.2 | 8.39.3 |
+| 19 Dec 05:11 | Tableau Desktop 2025 | macos | arm64, x64 | 2025.3.13 | 2025.3.14 |
+| 19 Dec 05:11 | Tableau Desktop 2026 | macos | arm64, x64 | 2026.3.2 | 2026.3.3 |
+| 19 Dec 05:11 | Tableau Reader 2026 | macos | arm64, x64 | 2026.3.2 | 2026.3.3 |
+| 19 Dec 05:11 | Amazon Web Services, Inc. Amazon Redshift ODBC Driver (x64) | windows | x64 | 2.3.1.0 | 2.3.2.0 |
+| 19 Dec 05:11 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.3.0 | 2.44.5.0 |
+| 19 Dec 05:11 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.352 | 2.1.353 |
+| 19 Dec 05:11 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.352 | 2.1.353 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 - Phase1 - Direct-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase3 - Upgrade | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase2 - Re-Scan | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase3 - Upgrade | windows | x64 | 1.1.1 | 1.1.2 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Current Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Current Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-1) - Pre-Cache | windows | arm64, x64 | 16.0.20527.20288 | 16.0.20527.20296 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-1) | windows | arm64, x64 | 16.0.20527.20288 | 16.0.20527.20296 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) (N-1) - Pre-Cache | windows | x64, x86 | 16.0.20527.20288 | 16.0.20527.20296 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) (N-1) | windows | x64, x86 | 16.0.20527.20288 | 16.0.20527.20296 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20232 | 16.0.20625.20254 |
+| 19 Dec 05:11 | Microsoft Visual Studio Code (x64 en-us) | windows | x64 | 1.151.0 | 1.151.1 |
+| 19 Dec 05:11 | Microsoft Windows Terminal | windows | arm64, x64, x86 | 1.25.3131.0 | 1.25.3521.0 |
+| 19 Dec 05:11 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.39.2 | 8.39.3 |
+| 19 Dec 05:11 | Splunk Universal Forwarder x64 | windows | arm64, x64 | 10.6.2.5 | 10.9.0.3 |
+| 19 Dec 05:11 | Tableau Desktop 2025 | windows | x64 | 2025.3.13 | 2025.3.14 |
+| 19 Dec 05:11 | Tableau Desktop 2026 | windows | x64 | 2026.3.2 | 2026.3.3 |
+| 19 Dec 05:11 | Tableau Reader 2026 x64 | windows | x64 | 2026.3.2 | 2026.3.3 |
+| 19 Dec 05:11 | Tableau Tableau Public | windows | x64 | 2026.3.2 | 2026.3.3 |
 | 18 Dec 20:31 | Microsoft Edge (DPKG) | linux | x64 | 159.0.4402.70 | 159.0.4402.72 |
 | 18 Dec 20:31 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.1 | 19.39161.4 |
 | 18 Dec 20:31 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.4 | 3.35.11 |
@@ -147,25 +217,6 @@ None detected in this window.
 | 18 Dec 05:22 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.39.0 | 8.39.1 |
 | 18 Dec 05:22 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1536 | 9.2.1541 |
 | 18 Dec 05:22 | Vim Project Vim (x64) | windows | x64 | 9.2.1536 | 9.2.1541 |
-| 17 Dec 20:33 | Anthropic PBC Claude | macos | arm64, x64 | 19.28495.1 | 19.39161.1 |
-| 17 Dec 20:33 | Figma, Inc. Figma | macos | arm64 | 126.12.8 | 126.13.7 |
-| 17 Dec 20:33 | IDM Computer Solutions UltraEdit | macos | arm64, x64 | 25.0.0.11 | 20261026.1 |
-| 17 Dec 20:33 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1212.42035 | 26.1215.22330 |
-| 17 Dec 20:33 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.38.0 | 8.39.0 |
-| 17 Dec 20:33 | iterate GmbH Cyberduck | macos | arm64, x64 | 9.6.0 | 9.7.0 |
-| 17 Dec 20:33 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.351 | 2.1.352 |
-| 17 Dec 20:33 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.351 | 2.1.352 |
-| 17 Dec 20:33 | Anthropic PBC Claude arm64 | windows | arm64 | 19.28495.1.0 | 19.39161.1.0 |
-| 17 Dec 20:33 | Anthropic PBC Claude x64 | windows | x64 | 19.28495.1.0 | 19.39161.1.0 |
-| 17 Dec 20:33 | Figma, Inc. Figma (Active User) | windows | arm64, x64 | 126.12.8 | 126.13.7 |
-| 17 Dec 20:33 | Figma, Inc. Figma | windows | arm64, x64 | 126.12.8 | 126.13.7 |
-| 17 Dec 20:33 | Microsoft Power BI Desktop (x64) | windows | arm64, x64 | 2.161.732.0 | 2.161.851.0 |
-| 17 Dec 20:33 | Microsoft Teams (DoD) | windows | x64 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
-| 17 Dec 20:33 | Microsoft Teams x64 (GCC) | windows | x64 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
-| 17 Dec 20:33 | Microsoft Teams x64 (GCC High) | windows | x64 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
-| 17 Dec 20:33 | Microsoft Teams x64 | windows | x64 | 26304.1215.5447.8183 | 26334.1703.5459.7547 |
-| 17 Dec 20:33 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.38.0 | 8.39.0 |
-| 17 Dec 20:33 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.6.0 | 9.7.0 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -188,39 +239,10 @@ None detected in this window.
 | 18 Dec 05:22 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.70 |
 | 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.70 |
 | 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.70 |
-| 17 Dec 20:33 | DB Browser for SQLite Team DB Browser for SQLite | macos | arm64, x64 | — | 3.13.1 |
-| 17 Dec 20:33 | Scooter Software Beyond Compare 5 | macos | arm64, x64 | — | 5.2.8.33052 |
-| 17 Dec 20:33 | Cisco ThousandEyes Endpoint Agent | windows | x64 | — | 2.69.0 |
-| 17 Dec 20:33 | Scooter Software Beyond Compare 5 | windows | arm64, x64, x86 | — | 5.2.8.33052 |
 
 ## Definition changes
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 17 Dec 20:33 | software-package-maintenance.json | — | — | — | — |
-| 17 Dec 20:33 | ScreenMeet ScreenMeet Remote Support | macos | arm64, x64 | 3.141 | 3.141 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 11 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 11.0.29.7 | 11.0.29.7 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 11 JDK with Hotspot 64-bit | windows | x64 | 11.0.33.10001 | 11.0.33.10001 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 11 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 11.0.29.7 | 11.0.29.7 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 11 JRE with Hotspot 64-bit | windows | x64 | 11.0.33.10001 | 11.0.33.10001 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 16 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 16.0.2.7 | 16.0.2.7 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 16 JDK with Hotspot 64-bit | windows | x64 | 16.0.2.7 | 16.0.2.7 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 17 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 17.0.17.10 | 17.0.17.10 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 17 JDK with Hotspot 64-bit | windows | x64 | 17.0.21.10002 | 17.0.21.10002 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 17 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 17.0.17.10 | 17.0.17.10 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 17 JRE with Hotspot 64-bit | windows | x64 | 17.0.21.10002 | 17.0.21.10002 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 21 JDK with Hotspot 64-bit | windows | x64 | 21.0.13.10002 | 21.0.13.10002 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 21 JDK with Hotspot arm64 | windows | arm64 | 21.0.12.101 | 21.0.12.101 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 21 JRE with Hotspot 64-bit | windows | x64 | 21.0.13.10002 | 21.0.13.10002 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 21 JRE with Hotspot arm64 | windows | arm64 | 21.0.12.101 | 21.0.12.101 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 25 JDK with Hotspot 64-bit | windows | x64 | 25.0.5.10002 | 25.0.5.10002 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 25 JRE with Hotspot 64-bit | windows | x64 | 25.0.5.10002 | 25.0.5.10002 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 8 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 8.0.472.8 | 8.0.472.8 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 8 JDK with Hotspot 64-bit | windows | x64 | 8.0.514.1 | 8.0.514.1 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 8 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 8.0.472.8 | 8.0.472.8 |
-| 17 Dec 20:33 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | 8.0.514.1 | 8.0.514.1 |
-| 17 Dec 20:33 | Genesys Inc. Genesys Cloud | windows | arm64, x64, x86 | 2.58.945.0 | 2.58.945.0 |
-| 17 Dec 20:33 | VideoLAN VLC media player (x64) | windows | x64 | 3.0.24 | 3.0.24 |
+None detected in this window.
 
 ## Removed packages
 
@@ -243,10 +265,6 @@ None detected in this window.
 | 18 Dec 05:22 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.55 | — |
 | 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.55 | — |
 | 18 Dec 05:22 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.55 | — |
-| 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20232 | — |
-| 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20232 | — |
-| 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20232 | — |
-| 17 Dec 20:33 | Microsoft Office Click-to-Run Semi-Annual Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20232 | — |
 
 ## Renamed files
 
