@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 19 Dec 2026 14:10 UTC  
-**Observation window:** 18 Dec 2026 14:10 UTC to 19 Dec 2026 14:10 UTC
+**Last successful check:** 19 Dec 2026 19:50 UTC  
+**Observation window:** 18 Dec 2026 19:50 UTC to 19 Dec 2026 19:50 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 121 | 8 | 0 | 9 | 0 |
+| 0 | 109 | 8 | 0 | 9 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -131,18 +131,6 @@ None detected in this window.
 | 18 Dec 20:31 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.59 | 8.3.4191.64 |
 | 18 Dec 20:31 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.59 | 8.3.4191.64 |
 | 18 Dec 20:31 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.59 | 8.3.4191.64 |
-| 18 Dec 15:00 | Dropbox Desktop Client | macos | arm64, x64 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Zen OSS Team Zen Browser | macos | arm64, x64 | 1.26 | 1.27 |
-| 18 Dec 15:00 | Dropbox Desktop Client (Active User) (arm64) | windows | arm64 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Dropbox Desktop Client (Active User) (x64) | windows | x64 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Dropbox Desktop Client (Active User) (x86) | windows | x86 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Dropbox Desktop Client (arm64) | windows | arm64 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Dropbox Desktop Client (x64) | windows | x64 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Dropbox Desktop Client (x86) | windows | x86 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | Dropbox Desktop Client | windows | x64, x86 | 283.4.6223 | 283.4.6250 |
-| 18 Dec 15:00 | TeamViewer TeamViewer x64 | windows | arm64, x64 | 15.85.3.0 | 15.84.8.0 |
-| 18 Dec 15:00 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | 1.26 | 1.27 |
-| 18 Dec 15:00 | Zen OSS Team Zen Browser (x64) | windows | x64 | 1.26 | 1.27 |
 
 ## Other additions (previously seen products or supporting files)
 
