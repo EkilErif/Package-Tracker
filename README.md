@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 19 Dec 2026 19:50 UTC  
-**Observation window:** 18 Dec 2026 19:50 UTC to 19 Dec 2026 19:50 UTC
+**Last successful check:** 19 Dec 2026 23:01 UTC  
+**Observation window:** 18 Dec 2026 23:01 UTC to 19 Dec 2026 23:01 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 109 | 8 | 0 | 9 | 0 |
+| 0 | 81 | 0 | 0 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -103,47 +103,10 @@ None detected in this window.
 | 19 Dec 05:11 | Tableau Desktop 2026 | windows | x64 | 2026.3.2 | 2026.3.3 |
 | 19 Dec 05:11 | Tableau Reader 2026 x64 | windows | x64 | 2026.3.2 | 2026.3.3 |
 | 19 Dec 05:11 | Tableau Tableau Public | windows | x64 | 2026.3.2 | 2026.3.3 |
-| 18 Dec 20:31 | Microsoft Edge (DPKG) | linux | x64 | 159.0.4402.70 | 159.0.4402.72 |
-| 18 Dec 20:31 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.1 | 19.39161.4 |
-| 18 Dec 20:31 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.4 | 3.35.11 |
-| 18 Dec 20:31 | Anysphere Grok Build x64 | macos | x64 | 3.35.4 | 3.35.11 |
-| 18 Dec 20:31 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.101.66 | 1.101.67 |
-| 18 Dec 20:31 | Google LLC Google Gemini | macos | arm64 | 1.156.8.1774 | 1.159.4.1815 |
-| 18 Dec 20:31 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1215.22330 | 26.1215.40051 |
-| 18 Dec 20:31 | Signal Messenger, LLC Signal | macos | arm64, x64 | 8.39.1 | 8.39.2 |
-| 18 Dec 20:31 | Vivaldi Technologies Vivaldi | macos | arm64, x64 | 8.3.4191.59 | 8.3.4191.64 |
-| 18 Dec 20:31 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.1.0 | 19.39161.4.0 |
-| 18 Dec 20:31 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.1.0 | 19.39161.4.0 |
-| 18 Dec 20:31 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.35.4 | 3.35.11 |
-| 18 Dec 20:31 | Anysphere Grok Build arm64 | windows | arm64 | 3.35.4 | 3.35.11 |
-| 18 Dec 20:31 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.4 | 3.35.11 |
-| 18 Dec 20:31 | Anysphere Grok Build x64 | windows | x64 | 3.35.4 | 3.35.11 |
-| 18 Dec 20:31 | Author Software Inc. NVM for Windows (Active User) (arm64) | windows | arm64 | 2.0.1 | 2.1.0 |
-| 18 Dec 20:31 | Author Software Inc. NVM for Windows (Active User) (x64) | windows | x64 | 2.0.1 | 2.1.0 |
-| 18 Dec 20:31 | Brave Software, Inc Brave Browser (Active User) (arm64) | windows | arm64 | 1.101.66 | 1.101.67 |
-| 18 Dec 20:31 | Brave Software, Inc Brave Browser (Active User) (x64) | windows | x64 | 1.101.66 | 1.101.67 |
-| 18 Dec 20:31 | Brave Software, Inc Brave Browser (Active User) (x86) | windows | x86 | 1.101.66 | 1.101.67 |
-| 18 Dec 20:31 | GMetrix LLC GMetrix SMSe | windows | x64 | 7.1.17.0 | 7.1.18.0 |
-| 18 Dec 20:31 | Microsoft Edge arm64 | windows | arm64 | 159.0.4402.70 | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge x64 | windows | x64 | 159.0.4402.70 | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge x86 | windows | x86 | 159.0.4402.70 | 159.0.4402.72 |
-| 18 Dec 20:31 | Signal Messenger, LLC Signal (Active User) | windows | x64 | 8.39.1 | 8.39.2 |
-| 18 Dec 20:31 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.59 | 8.3.4191.64 |
-| 18 Dec 20:31 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.59 | 8.3.4191.64 |
-| 18 Dec 20:31 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.59 | 8.3.4191.64 |
 
 ## Other additions (previously seen products or supporting files)
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.72 |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.72 |
+None detected in this window.
 
 ## Definition changes
 
@@ -151,17 +114,7 @@ None detected in this window.
 
 ## Removed packages
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 18 Dec 20:31 | GMetrix LLC GMetrix SMSe | macos | arm64, x64 | 7.1.17 | — |
-| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge | macos | arm64, x64 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.70 | — |
-| 18 Dec 20:31 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.70 | — |
+None detected in this window.
 
 ## Renamed files
 
