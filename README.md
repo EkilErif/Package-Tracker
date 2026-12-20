@@ -1,7 +1,7 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 19 Dec 2026 23:01 UTC  
-**Observation window:** 18 Dec 2026 23:01 UTC to 19 Dec 2026 23:01 UTC
+**Last successful check:** 20 Dec 2026 04:59 UTC  
+**Observation window:** 19 Dec 2026 04:59 UTC to 20 Dec 2026 04:59 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
