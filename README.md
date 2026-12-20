@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 20 Dec 2026 14:32 UTC  
-**Observation window:** 19 Dec 2026 14:32 UTC to 20 Dec 2026 14:32 UTC
+**Last successful check:** 20 Dec 2026 20:04 UTC  
+**Observation window:** 19 Dec 2026 20:04 UTC to 20 Dec 2026 20:04 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 2 | 0 | 0 | 0 | 0 |
+| 0 | 5 | 0 | 1 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,9 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 20 Dec 20:04 | DBeaver Corp DBeaver Community (arm64) | windows | arm64 | 26.3.0 | 26.3.1 |
+| 20 Dec 20:04 | DBeaver Corp DBeaver Community (x64) | windows | x64 | 26.3.0 | 26.3.1 |
+| 20 Dec 20:04 | HandBrake HandBrake | windows | x64 | 1.11.2 | 1.12.0 |
 | 20 Dec 14:32 | Palo Alto Networks, Inc. Prisma Access Browser | macos | arm64 | 159.21.8.108 | 159.21.9.113 |
 | 20 Dec 14:32 | Palo Alto Networks, Inc. Prisma Access Browser | windows | arm64, x64 | 159.21.8.108 | 159.21.9.113 |
 
@@ -31,7 +34,9 @@ None detected in this window.
 
 ## Definition changes
 
-None detected in this window.
+| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
+|---|---|---|---|---|---|
+| 20 Dec 20:04 | Zscaler Inc. Client Connector (64 bit) | windows | x64 | 5.0.0.1320 | 5.0.0.1320 |
 
 ## Removed packages
 
