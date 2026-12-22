@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 22 Dec 2026 02:09 UTC  
-**Observation window:** 21 Dec 2026 02:09 UTC to 22 Dec 2026 02:09 UTC
+**Last successful check:** 22 Dec 2026 11:36 UTC  
+**Observation window:** 21 Dec 2026 11:36 UTC to 22 Dec 2026 11:36 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 112 | 13 | 13 | 10 | 0 |
+| 0 | 125 | 13 | 14 | 16 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,19 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 11:36 | Aircall Aircall Workspace (ARM) | macos | arm64 | 1.19.22 | 1.19.23 |
+| 22 Dec 11:36 | Aircall Aircall Workspace (Intel) | macos | x64 | 1.19.22 | 1.19.23 |
+| 22 Dec 11:36 | Moonchild Productions Pale Moon | macos | arm64 | 35.1.0 | 35.1.1 |
+| 22 Dec 11:36 | Aircall Aircall Workspace | windows | arm64, x64 | 1.19.22.93891 | 1.19.23.94521 |
+| 22 Dec 11:36 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.354 | 2.1.355 |
+| 22 Dec 11:36 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.354 | 2.1.355 |
+| 22 Dec 11:36 | Evernote Corporation Evernote (Active User) | windows | arm64, x64, x86 | 11.46.6.58469 | 11.48.3.55384 |
+| 22 Dec 11:36 | Evernote Corporation Evernote (All Users) | windows | arm64, x64, x86 | 11.46.6.58469 | 11.48.3.55384 |
+| 22 Dec 11:36 | Microsoft PowerToys (arm64) | windows | arm64 | 0.102.3290 | 0.103.3551 |
+| 22 Dec 11:36 | Microsoft PowerToys (x64) | windows | x64 | 0.102.3290 | 0.103.3551 |
+| 22 Dec 11:36 | Moonchild Productions Pale Moon (x64) | windows | x64 | 35.1.0 | 35.1.1 |
+| 22 Dec 11:36 | Moonchild Productions Pale Moon (x86) | windows | x86 | 35.1.0 | 35.1.1 |
+| 22 Dec 11:36 | Postman Postman | windows | arm64, x64, x86 | 12.42.1.0 | 12.42.2.0 |
 | 22 Dec 02:08 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.4 | 19.39161.7 |
 | 22 Dec 02:08 | Corporation for Digital Scholarship Zotero | macos | arm64, x64 | 10.0.11 | 11.0 |
 | 22 Dec 02:08 | Google LLC Google Gemini | macos | arm64 | 1.159.4.1815 | 1.159.5.1849 |
@@ -157,6 +170,7 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 11:36 | software-package-maintenance.json | — | — | — | — |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20262 | 16.0.20625.20262 |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20262 | 16.0.20625.20262 |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-1) | windows | arm64, x64 | 16.0.20527.20296 | 16.0.20527.20296 |
@@ -175,6 +189,12 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 11:36 | Evernote Corporation Evernote | macos | arm64, x64 | 11.46.6 | — |
+| 22 Dec 11:36 | Postman Postman (ARM) | macos | arm64 | 12.42.1 | — |
+| 22 Dec 11:36 | Postman Postman (ARM) | macos | arm64 | 12.42.1 | — |
+| 22 Dec 11:36 | Postman Postman | macos | x64 | 12.42.1 | — |
+| 22 Dec 11:36 | Postman Postman | macos | x64 | 12.42.1 | — |
+| 22 Dec 11:36 | Foxit Software Inc PDF Reader | windows | arm64, x64, x86 | 2026.2.2.39862 | — |
 | 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.72 | — |
 | 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.72 | — |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.72 | — |
