@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 22 Dec 2026 11:36 UTC  
-**Observation window:** 21 Dec 2026 11:36 UTC to 22 Dec 2026 11:36 UTC
+**Last successful check:** 22 Dec 2026 19:19 UTC  
+**Observation window:** 21 Dec 2026 19:19 UTC to 22 Dec 2026 19:19 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 125 | 13 | 14 | 16 | 0 |
+| 0 | 73 | 10 | 13 | 12 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,38 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 19:19 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.7 | 19.56994.1 |
+| 22 Dec 19:19 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.11.12 | 8.12.7 |
+| 22 Dec 19:19 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.101.67 | 1.101.68 |
+| 22 Dec 19:19 | Lark Technologies Pte. Ltd. Lark | macos | arm64 | 8.11.11 | 8.12.7 |
+| 22 Dec 19:19 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1215.61830 | 26.1218.42203 |
+| 22 Dec 19:19 | TeamViewer Host | macos | arm64, x64 | 15.85.3 | 15.85.6 |
+| 22 Dec 19:19 | TeamViewer TeamViewer | macos | arm64, x64 | 15.85.3 | 15.85.6 |
+| 22 Dec 19:19 | The Document Foundation LibreOffice (ARM) | macos | arm64 | 26.8.3.1 | 26.8.4.1 |
+| 22 Dec 19:19 | The Document Foundation LibreOffice (Intel) | macos | x64 | 26.8.3.1 | 26.8.4.1 |
+| 22 Dec 19:19 | Zoom Zoom | macos | arm64, x64 | 7.2.5.90525 | 7.3.0.93366 |
+| 22 Dec 19:19 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.355 | 2.1.356 |
+| 22 Dec 19:19 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.355 | 2.1.356 |
+| 22 Dec 19:19 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.7.0 | 19.56994.1.0 |
+| 22 Dec 19:19 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.7.0 | 19.56994.1.0 |
+| 22 Dec 19:19 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | 8.11.12 | 8.12.7 |
+| 22 Dec 19:19 | Brave Software, Inc Brave Browser (Active User) (arm64) | windows | arm64 | 1.101.67 | 1.101.68 |
+| 22 Dec 19:19 | Brave Software, Inc Brave Browser (Active User) (x64) | windows | x64 | 1.101.67 | 1.101.68 |
+| 22 Dec 19:19 | Brave Software, Inc Brave Browser (Active User) (x86) | windows | x86 | 1.101.67 | 1.101.68 |
+| 22 Dec 19:19 | Lark Technologies Pte. Ltd. Lark (Active User) | windows | x64 | 8.11.11 | 8.12.7 |
+| 22 Dec 19:19 | Microsoft Teams (DoD) | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 22 Dec 19:19 | Microsoft Teams x64 (GCC) | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 22 Dec 19:19 | Microsoft Teams x64 (GCC High) | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 22 Dec 19:19 | Microsoft Teams x64 | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 22 Dec 19:19 | Microsoft Windows Terminal | windows | arm64, x64, x86 | 1.25.3521.0 | 1.25.3551.0 |
+| 22 Dec 19:19 | TeamViewer Host x64 | windows | arm64, x64 | 15.85.3.0 | 15.85.6.0 |
+| 22 Dec 19:19 | TeamViewer Host x86 | windows | arm64, x64, x86 | 15.85.3.0 | 15.85.6.0 |
+| 22 Dec 19:19 | TeamViewer TeamViewer x64 | windows | arm64, x64 | 15.84.8.0 | 15.85.6.0 |
+| 22 Dec 19:19 | TeamViewer TeamViewer x86 | windows | arm64, x64, x86 | 15.85.3.0 | 15.85.6.0 |
+| 22 Dec 19:19 | The Document Foundation LibreOffice (arm64) | windows | arm64 | 26.8.3.1 | 26.8.4.1 |
+| 22 Dec 19:19 | The Document Foundation LibreOffice (x64) | windows | x64 | 26.8.3.1 | 26.8.4.1 |
+| 22 Dec 19:19 | Zoom Zoom (64-bit) | windows | x64 | 7.2.5.51704 | 7.3.0.55624 |
+| 22 Dec 19:19 | Zoom Zoom Workplace (ARM) | windows | arm64 | 7.2.5.51704 | 7.3.0.55624 |
 | 22 Dec 11:36 | Aircall Aircall Workspace (ARM) | macos | arm64 | 1.19.22 | 1.19.23 |
 | 22 Dec 11:36 | Aircall Aircall Workspace (Intel) | macos | x64 | 1.19.22 | 1.19.23 |
 | 22 Dec 11:36 | Moonchild Productions Pale Moon | macos | arm64 | 35.1.0 | 35.1.1 |
@@ -63,108 +95,21 @@ None detected in this window.
 | 22 Dec 02:08 | Posit Software, PBC RStudio Desktop Pro | windows | x64 | 2026.12.0+298.pro14 | 2026.12.1+304.pro1 |
 | 22 Dec 02:08 | Posit Software, PBC RStudio | windows | x64 | 2026.12.0+298 | 2026.12.1+304 |
 | 22 Dec 02:08 | Ubiquiti WiFiman Desktop (x64) | windows | x64 | 1.3.0 | 1.3.3 |
-| 21 Dec 17:54 | Many Tricks Moom | macos | arm64, x64 | 4.6.1 | 4.6.2 |
-| 21 Dec 17:54 | Mozilla Firefox | macos | arm64, x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1215.41732 | 26.1215.61830 |
-| 21 Dec 17:54 | OpenVPN Technologies OpenVPN Connect (ARM) | macos | arm64 | 3.9.1 | 3.9.2 |
-| 21 Dec 17:54 | OpenVPN Technologies OpenVPN Connect | macos | x64 | 3.9.1 | 3.9.2 |
-| 21 Dec 17:54 | Microsoft Office Click-to-Run Current Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 21 Dec 17:54 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 21 Dec 17:54 | Microsoft Office Click-to-Run Current Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 21 Dec 17:54 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 cs) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 da) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 de) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 el) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 en-CA) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 en-GB) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 en-US) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 es-AR) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 es-CL) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 es-ES) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 es-MX) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 fr) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 he) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 hu) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 it) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 ja) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 nl) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 pl) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 pt-BR) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 pt-PT) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 ro) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 sv-SE) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 tr) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (AArch64 zh-CN) | windows | arm64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 cs) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 da) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 de) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 el) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 en-CA) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 en-GB) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 en-US) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 es-AR) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 es-CL) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 es-ES) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 es-MX) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 fr) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 he) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 hu) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 it) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 ja) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 nl) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 pl) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 pt-BR) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 pt-PT) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 ro) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 sv-SE) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 tr) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x64 zh-CN) | windows | x64 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 cs) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 da) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 de) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 el) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 en-CA) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 en-GB) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 en-US) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 es-AR) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 es-CL) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 es-ES) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 es-MX) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 fr) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 he) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 hu) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 it) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 ja) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 nl) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 pl) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 pt-BR) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 pt-PT) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 ro) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 sv-SE) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 tr) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Mozilla Firefox (x86 zh-CN) | windows | arm64, x64, x86 | 162.0.1 | 162.0.2 |
-| 21 Dec 17:54 | Postman Postman | windows | arm64, x64, x86 | 12.41.3.0 | 12.42.1.0 |
-| 21 Dec 17:54 | Ubiquiti WiFiman Desktop (arm64) | windows | arm64 | 1.3.0 | 1.3.3 |
-| 21 Dec 17:54 | Zoom Outlook Plugin | windows | arm64, x64, x86 | 7.2.0 | 7.3.0 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 19:19 | Postman Postman (ARM) | macos | arm64 | — | 12.42.2 |
+| 22 Dec 19:19 | Postman Postman (ARM) | macos | arm64 | — | 12.42.2 |
+| 22 Dec 19:19 | Postman Postman | macos | x64 | — | 12.42.2 |
+| 22 Dec 19:19 | Postman Postman | macos | x64 | — | 12.42.2 |
 | 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.78 |
 | 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.78 |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.78 |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.78 |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.78 |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.78 |
-| 21 Dec 17:54 | GMetrix LLC GMetrix SMSe | macos | arm64, x64 | — | 7.1.18 |
-| 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | — | 12.42.1 |
-| 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | — | 12.42.1 |
-| 21 Dec 17:54 | Postman Postman | macos | x64 | — | 12.42.1 |
-| 21 Dec 17:54 | Postman Postman | macos | x64 | — | 12.42.1 |
-| 21 Dec 17:54 | iterate GmbH Cyberduck | macos | arm64, x64 | — | 9.7.0 |
-| 21 Dec 17:54 | iterate GmbH Cyberduck | windows | arm64, x64 | — | 9.7.0 |
 
 ## Definition changes
 
@@ -183,7 +128,6 @@ None detected in this window.
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2021 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.14334.21116 | 16.0.14334.21116 |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.17932.21222 | 16.0.17932.21222 |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.17932.21222 | 16.0.17932.21222 |
-| 21 Dec 17:54 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
 
 ## Removed packages
 
@@ -201,10 +145,6 @@ None detected in this window.
 | 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.72 | — |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.72 | — |
 | 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.72 | — |
-| 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | 12.41.3 | — |
-| 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | 12.41.3 | — |
-| 21 Dec 17:54 | Postman Postman | macos | x64 | 12.41.3 | — |
-| 21 Dec 17:54 | Postman Postman | macos | x64 | 12.41.3 | — |
 
 ## Renamed files
 
