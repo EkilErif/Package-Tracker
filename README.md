@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 21 Dec 2026 17:55 UTC  
-**Observation window:** 20 Dec 2026 17:55 UTC to 21 Dec 2026 17:55 UTC
+**Last successful check:** 22 Dec 2026 02:09 UTC  
+**Observation window:** 21 Dec 2026 02:09 UTC to 22 Dec 2026 02:09 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 91 | 7 | 4 | 6 | 0 |
+| 0 | 112 | 13 | 13 | 10 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,34 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 02:08 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.4 | 19.39161.7 |
+| 22 Dec 02:08 | Corporation for Digital Scholarship Zotero | macos | arm64, x64 | 10.0.11 | 11.0 |
+| 22 Dec 02:08 | Google LLC Google Gemini | macos | arm64 | 1.159.4.1815 | 1.159.5.1849 |
+| 22 Dec 02:08 | Keeper Security, Inc. Keeper Password Manager | macos | arm64, x64 | 18.6.6 | 18.7.0 |
+| 22 Dec 02:08 | Posit Software, PBC RStudio Desktop Pro | macos | arm64, x64 | 2026.12.0+298.pro14 | 2026.12.1+304.pro1 |
+| 22 Dec 02:08 | Posit Software, PBC RStudio | macos | arm64, x64 | 2026.12.0+298 | 2026.12.1+304 |
+| 22 Dec 02:08 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.5.0 | 2.44.6.0 |
+| 22 Dec 02:08 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.353 | 2.1.354 |
+| 22 Dec 02:08 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.353 | 2.1.354 |
+| 22 Dec 02:08 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.4.0 | 19.39161.7.0 |
+| 22 Dec 02:08 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.4.0 | 19.39161.7.0 |
+| 22 Dec 02:08 | Bluebeam, Inc. Bluebeam Revu x64 21 | windows | arm64, x64 | 21.11.0 | 21.12.1 |
+| 22 Dec 02:08 | Corporation for Digital Scholarship Zotero (arm64) | windows | arm64 | 10.0.11 | 11.0 |
+| 22 Dec 02:08 | Corporation for Digital Scholarship Zotero (x64) | windows | x64 | 10.0.11 | 11.0 |
+| 22 Dec 02:08 | Devolutions Inc. Remote Desktop Manager | windows | x64 | 2027.1.7.0 | 2027.1.8.0 |
+| 22 Dec 02:08 | Keeper Security, Inc. Keeper Password Manager (32-bit) | windows | arm64, x64 | 18.6.6.0 | 18.7.0.0 |
+| 22 Dec 02:08 | Keeper Security, Inc. Keeper Password Manager (64-bit) | windows | arm64, x64 | 18.6.6.0 | 18.7.0.0 |
+| 22 Dec 02:08 | Learnpulse Screenpresso | windows | arm64, x64 | 2.4.7.0 | 2.4.10.0 |
+| 22 Dec 02:08 | Microsoft Edge arm64 | windows | arm64 | 159.0.4402.72 | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge x64 | windows | x64 | 159.0.4402.72 | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge x86 | windows | x86 | 159.0.4402.72 | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20254 | 16.0.20625.20262 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20254 | 16.0.20625.20262 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20254 | 16.0.20625.20262 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20254 | 16.0.20625.20262 |
+| 22 Dec 02:08 | Posit Software, PBC RStudio Desktop Pro | windows | x64 | 2026.12.0+298.pro14 | 2026.12.1+304.pro1 |
+| 22 Dec 02:08 | Posit Software, PBC RStudio | windows | x64 | 2026.12.0+298 | 2026.12.1+304 |
+| 22 Dec 02:08 | Ubiquiti WiFiman Desktop (x64) | windows | x64 | 1.3.0 | 1.3.3 |
 | 21 Dec 17:54 | Many Tricks Moom | macos | arm64, x64 | 4.6.1 | 4.6.2 |
 | 21 Dec 17:54 | Mozilla Firefox | macos | arm64, x64 | 162.0.1 | 162.0.2 |
 | 21 Dec 17:54 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1215.41732 | 26.1215.61830 |
@@ -106,18 +134,17 @@ None detected in this window.
 | 21 Dec 17:54 | Postman Postman | windows | arm64, x64, x86 | 12.41.3.0 | 12.42.1.0 |
 | 21 Dec 17:54 | Ubiquiti WiFiman Desktop (arm64) | windows | arm64 | 1.3.0 | 1.3.3 |
 | 21 Dec 17:54 | Zoom Outlook Plugin | windows | arm64, x64, x86 | 7.2.0 | 7.3.0 |
-| 20 Dec 23:34 | HandBrake HandBrake | macos | arm64, x64 | 1.11.2 | 1.12.0 |
-| 20 Dec 23:34 | draw.io Ltd. draw.io (MSI) | windows | arm64, x64 | 32.8.8 | 33.0.6 |
-| 20 Dec 23:34 | draw.io Ltd. draw.io (arm64) | windows | arm64 | 32.8.8 | 33.0.6 |
-| 20 Dec 23:34 | draw.io Ltd. draw.io (x64) | windows | x64 | 32.8.8 | 33.0.6 |
-| 20 Dec 20:04 | DBeaver Corp DBeaver Community (arm64) | windows | arm64 | 26.3.0 | 26.3.1 |
-| 20 Dec 20:04 | DBeaver Corp DBeaver Community (x64) | windows | x64 | 26.3.0 | 26.3.1 |
-| 20 Dec 20:04 | HandBrake HandBrake | windows | x64 | 1.11.2 | 1.12.0 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.78 |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.78 |
 | 21 Dec 17:54 | GMetrix LLC GMetrix SMSe | macos | arm64, x64 | — | 7.1.18 |
 | 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | — | 12.42.1 |
 | 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | — | 12.42.1 |
@@ -130,21 +157,34 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20262 | 16.0.20625.20262 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20262 | 16.0.20625.20262 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-1) | windows | arm64, x64 | 16.0.20527.20296 | 16.0.20527.20296 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-2) | windows | arm64, x64 | 16.0.20430.20348 | 16.0.20430.20348 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) (N-1) | windows | x64, x86 | 16.0.20527.20296 | 16.0.20527.20296 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) (N-2) | windows | x64, x86 | 16.0.20430.20348 | 16.0.20430.20348 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2019 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.10417.20251 | 16.0.10417.20251 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2019 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.10417.20251 | 16.0.10417.20251 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2021 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.14334.21116 | 16.0.14334.21116 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2021 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.14334.21116 | 16.0.14334.21116 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.17932.21222 | 16.0.17932.21222 |
+| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.17932.21222 | 16.0.17932.21222 |
 | 21 Dec 17:54 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
-| 20 Dec 23:34 | HandBrake HandBrake | windows | x64 | 1.12.0 | 1.12.0 |
-| 20 Dec 23:34 | Zscaler Inc. Client Connector (64 bit) | windows | x64 | 5.0.0.1320 | 5.0.0.1320 |
-| 20 Dec 20:04 | Zscaler Inc. Client Connector (64 bit) | windows | x64 | 5.0.0.1320 | 5.0.0.1320 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.72 | — |
+| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.72 | — |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.72 | — |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.72 | — |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.72 | — |
+| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.72 | — |
 | 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | 12.41.3 | — |
 | 21 Dec 17:54 | Postman Postman (ARM) | macos | arm64 | 12.41.3 | — |
 | 21 Dec 17:54 | Postman Postman | macos | x64 | 12.41.3 | — |
 | 21 Dec 17:54 | Postman Postman | macos | x64 | 12.41.3 | — |
-| 20 Dec 23:34 | iterate GmbH Cyberduck | macos | arm64, x64 | 9.7.0 | — |
-| 20 Dec 23:34 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.7.0 | — |
 
 ## Renamed files
 
