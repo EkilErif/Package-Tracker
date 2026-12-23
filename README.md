@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 23 Dec 2026 11:28 UTC  
-**Observation window:** 22 Dec 2026 11:28 UTC to 23 Dec 2026 11:28 UTC
+**Last successful check:** 23 Dec 2026 18:59 UTC  
+**Observation window:** 22 Dec 2026 18:59 UTC to 23 Dec 2026 18:59 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 102 | 8 | 5 | 10 | 0 |
+| 0 | 97 | 8 | 4 | 6 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,14 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 18:59 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.19 | 3.36.4 |
+| 23 Dec 18:59 | Anysphere Grok Build x64 | macos | x64 | 3.35.19 | 3.36.4 |
+| 23 Dec 18:59 | MongoDB, Inc. MongoDB Compass | macos | arm64 | 1.54.1 | 1.55.0 |
+| 23 Dec 18:59 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.35.19 | 3.36.4 |
+| 23 Dec 18:59 | Anysphere Grok Build arm64 | windows | arm64 | 3.35.19 | 3.36.4 |
+| 23 Dec 18:59 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.19 | 3.36.4 |
+| 23 Dec 18:59 | Anysphere Grok Build x64 | windows | x64 | 3.35.19 | 3.36.4 |
+| 23 Dec 18:59 | MongoDB, Inc. MongoDB Compass | windows | x64 | 1.54.1.0 | 1.55.0.0 |
 | 23 Dec 11:28 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.42203 | 26.1218.51550 |
 | 23 Dec 11:28 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.356 | 2.1.357 |
 | 23 Dec 11:28 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.356 | 2.1.357 |
@@ -111,19 +119,6 @@ None detected in this window.
 | 22 Dec 19:19 | The Document Foundation LibreOffice (x64) | windows | x64 | 26.8.3.1 | 26.8.4.1 |
 | 22 Dec 19:19 | Zoom Zoom (64-bit) | windows | x64 | 7.2.5.51704 | 7.3.0.55624 |
 | 22 Dec 19:19 | Zoom Zoom Workplace (ARM) | windows | arm64 | 7.2.5.51704 | 7.3.0.55624 |
-| 22 Dec 11:36 | Aircall Aircall Workspace (ARM) | macos | arm64 | 1.19.22 | 1.19.23 |
-| 22 Dec 11:36 | Aircall Aircall Workspace (Intel) | macos | x64 | 1.19.22 | 1.19.23 |
-| 22 Dec 11:36 | Moonchild Productions Pale Moon | macos | arm64 | 35.1.0 | 35.1.1 |
-| 22 Dec 11:36 | Aircall Aircall Workspace | windows | arm64, x64 | 1.19.22.93891 | 1.19.23.94521 |
-| 22 Dec 11:36 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.354 | 2.1.355 |
-| 22 Dec 11:36 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.354 | 2.1.355 |
-| 22 Dec 11:36 | Evernote Corporation Evernote (Active User) | windows | arm64, x64, x86 | 11.46.6.58469 | 11.48.3.55384 |
-| 22 Dec 11:36 | Evernote Corporation Evernote (All Users) | windows | arm64, x64, x86 | 11.46.6.58469 | 11.48.3.55384 |
-| 22 Dec 11:36 | Microsoft PowerToys (arm64) | windows | arm64 | 0.102.3290 | 0.103.3551 |
-| 22 Dec 11:36 | Microsoft PowerToys (x64) | windows | x64 | 0.102.3290 | 0.103.3551 |
-| 22 Dec 11:36 | Moonchild Productions Pale Moon (x64) | windows | x64 | 35.1.0 | 35.1.1 |
-| 22 Dec 11:36 | Moonchild Productions Pale Moon (x86) | windows | x86 | 35.1.0 | 35.1.1 |
-| 22 Dec 11:36 | Postman Postman | windows | arm64, x64, x86 | 12.42.1.0 | 12.42.2.0 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -146,22 +141,17 @@ None detected in this window.
 | 23 Dec 11:28 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 23 Dec 00:29 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 23 Dec 00:29 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 22 Dec 11:36 | software-package-maintenance.json | — | — | — | — |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 18:59 | iterate GmbH Cyberduck | macos | arm64, x64 | 9.7.0 | — |
+| 23 Dec 18:59 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.7.0 | — |
 | 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
 | 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
 | 23 Dec 11:28 | Postman Postman | macos | x64 | 12.42.2 | — |
 | 23 Dec 11:28 | Postman Postman | macos | x64 | 12.42.2 | — |
-| 22 Dec 11:36 | Evernote Corporation Evernote | macos | arm64, x64 | 11.46.6 | — |
-| 22 Dec 11:36 | Postman Postman (ARM) | macos | arm64 | 12.42.1 | — |
-| 22 Dec 11:36 | Postman Postman (ARM) | macos | arm64 | 12.42.1 | — |
-| 22 Dec 11:36 | Postman Postman | macos | x64 | 12.42.1 | — |
-| 22 Dec 11:36 | Postman Postman | macos | x64 | 12.42.1 | — |
-| 22 Dec 11:36 | Foxit Software Inc PDF Reader | windows | arm64, x64, x86 | 2026.2.2.39862 | — |
 
 ## Renamed files
 
