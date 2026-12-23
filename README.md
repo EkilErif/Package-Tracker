@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 23 Dec 2026 00:29 UTC  
-**Observation window:** 22 Dec 2026 00:29 UTC to 23 Dec 2026 00:29 UTC
+**Last successful check:** 23 Dec 2026 11:28 UTC  
+**Observation window:** 22 Dec 2026 11:28 UTC to 23 Dec 2026 11:28 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 85 | 10 | 15 | 12 | 0 |
+| 0 | 102 | 8 | 5 | 10 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,51 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 11:28 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.42203 | 26.1218.51550 |
+| 23 Dec 11:28 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.356 | 2.1.357 |
+| 23 Dec 11:28 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.356 | 2.1.357 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase3 - Upgrade | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
+| 23 Dec 11:28 | Postman Postman | windows | arm64, x64, x86 | 12.42.2.0 | 12.42.3.0 |
+| 23 Dec 11:28 | Viber Media S.a.r.l. Viber (Active User) | windows | arm64, x64 | 29.9.2.0 | 29.11.0.0 |
+| 23 Dec 11:28 | Zscaler Inc. Client Connector (64 bit) | windows | x64 | 5.0.0.1320 | 5.0.0.1405 |
 | 23 Dec 00:29 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.11 | 3.35.19 |
 | 23 Dec 00:29 | Anysphere Grok Build x64 | macos | x64 | 3.35.11 | 3.35.19 |
 | 23 Dec 00:29 | Knollsoft Rectangle | macos | arm64, x64 | 2.0.6 | 2.0.7 |
@@ -79,86 +124,44 @@ None detected in this window.
 | 22 Dec 11:36 | Moonchild Productions Pale Moon (x64) | windows | x64 | 35.1.0 | 35.1.1 |
 | 22 Dec 11:36 | Moonchild Productions Pale Moon (x86) | windows | x86 | 35.1.0 | 35.1.1 |
 | 22 Dec 11:36 | Postman Postman | windows | arm64, x64, x86 | 12.42.1.0 | 12.42.2.0 |
-| 22 Dec 02:08 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.4 | 19.39161.7 |
-| 22 Dec 02:08 | Corporation for Digital Scholarship Zotero | macos | arm64, x64 | 10.0.11 | 11.0 |
-| 22 Dec 02:08 | Google LLC Google Gemini | macos | arm64 | 1.159.4.1815 | 1.159.5.1849 |
-| 22 Dec 02:08 | Keeper Security, Inc. Keeper Password Manager | macos | arm64, x64 | 18.6.6 | 18.7.0 |
-| 22 Dec 02:08 | Posit Software, PBC RStudio Desktop Pro | macos | arm64, x64 | 2026.12.0+298.pro14 | 2026.12.1+304.pro1 |
-| 22 Dec 02:08 | Posit Software, PBC RStudio | macos | arm64, x64 | 2026.12.0+298 | 2026.12.1+304 |
-| 22 Dec 02:08 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.5.0 | 2.44.6.0 |
-| 22 Dec 02:08 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.353 | 2.1.354 |
-| 22 Dec 02:08 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.353 | 2.1.354 |
-| 22 Dec 02:08 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.4.0 | 19.39161.7.0 |
-| 22 Dec 02:08 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.4.0 | 19.39161.7.0 |
-| 22 Dec 02:08 | Bluebeam, Inc. Bluebeam Revu x64 21 | windows | arm64, x64 | 21.11.0 | 21.12.1 |
-| 22 Dec 02:08 | Corporation for Digital Scholarship Zotero (arm64) | windows | arm64 | 10.0.11 | 11.0 |
-| 22 Dec 02:08 | Corporation for Digital Scholarship Zotero (x64) | windows | x64 | 10.0.11 | 11.0 |
-| 22 Dec 02:08 | Devolutions Inc. Remote Desktop Manager | windows | x64 | 2027.1.7.0 | 2027.1.8.0 |
-| 22 Dec 02:08 | Keeper Security, Inc. Keeper Password Manager (32-bit) | windows | arm64, x64 | 18.6.6.0 | 18.7.0.0 |
-| 22 Dec 02:08 | Keeper Security, Inc. Keeper Password Manager (64-bit) | windows | arm64, x64 | 18.6.6.0 | 18.7.0.0 |
-| 22 Dec 02:08 | Learnpulse Screenpresso | windows | arm64, x64 | 2.4.7.0 | 2.4.10.0 |
-| 22 Dec 02:08 | Microsoft Edge arm64 | windows | arm64 | 159.0.4402.72 | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge x64 | windows | x64 | 159.0.4402.72 | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge x86 | windows | x86 | 159.0.4402.72 | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) | windows | arm64, x64 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) | windows | x64, x86 | 16.0.20625.20254 | 16.0.20625.20262 |
-| 22 Dec 02:08 | Posit Software, PBC RStudio Desktop Pro | windows | x64 | 2026.12.0+298.pro14 | 2026.12.1+304.pro1 |
-| 22 Dec 02:08 | Posit Software, PBC RStudio | windows | x64 | 2026.12.0+298 | 2026.12.1+304 |
-| 22 Dec 02:08 | Ubiquiti WiFiman Desktop (x64) | windows | x64 | 1.3.0 | 1.3.3 |
 
 ## Other additions (previously seen products or supporting files)
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | — | 12.42.3 |
+| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | — | 12.42.3 |
+| 23 Dec 11:28 | Postman Postman | macos | x64 | — | 12.42.3 |
+| 23 Dec 11:28 | Postman Postman | macos | x64 | — | 12.42.3 |
 | 22 Dec 19:19 | Postman Postman (ARM) | macos | arm64 | — | 12.42.2 |
 | 22 Dec 19:19 | Postman Postman (ARM) | macos | arm64 | — | 12.42.2 |
 | 22 Dec 19:19 | Postman Postman | macos | x64 | — | 12.42.2 |
 | 22 Dec 19:19 | Postman Postman | macos | x64 | — | 12.42.2 |
-| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | — | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | — | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.78 |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | — | 159.0.4402.78 |
 
 ## Definition changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 11:28 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
+| 23 Dec 11:28 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 23 Dec 00:29 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 23 Dec 00:29 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 22 Dec 11:36 | software-package-maintenance.json | — | — | — | — |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20262 | 16.0.20625.20262 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20262 | 16.0.20625.20262 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-1) | windows | arm64, x64 | 16.0.20527.20296 | 16.0.20527.20296 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x64) (N-2) | windows | arm64, x64 | 16.0.20430.20348 | 16.0.20430.20348 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) (N-1) | windows | x64, x86 | 16.0.20527.20296 | 16.0.20527.20296 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Monthly Enterprise Channel (x86) (N-2) | windows | x64, x86 | 16.0.20430.20348 | 16.0.20430.20348 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2019 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.10417.20251 | 16.0.10417.20251 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2019 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.10417.20251 | 16.0.10417.20251 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2021 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.14334.21116 | 16.0.14334.21116 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2021 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.14334.21116 | 16.0.14334.21116 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.17932.21222 | 16.0.17932.21222 |
-| 22 Dec 02:08 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.17932.21222 | 16.0.17932.21222 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
+| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
+| 23 Dec 11:28 | Postman Postman | macos | x64 | 12.42.2 | — |
+| 23 Dec 11:28 | Postman Postman | macos | x64 | 12.42.2 | — |
 | 22 Dec 11:36 | Evernote Corporation Evernote | macos | arm64, x64 | 11.46.6 | — |
 | 22 Dec 11:36 | Postman Postman (ARM) | macos | arm64 | 12.42.1 | — |
 | 22 Dec 11:36 | Postman Postman (ARM) | macos | arm64 | 12.42.1 | — |
 | 22 Dec 11:36 | Postman Postman | macos | x64 | 12.42.1 | — |
 | 22 Dec 11:36 | Postman Postman | macos | x64 | 12.42.1 | — |
 | 22 Dec 11:36 | Foxit Software Inc PDF Reader | windows | arm64, x64, x86 | 2026.2.2.39862 | — |
-| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.72 | — |
-| 22 Dec 02:08 | Microsoft Edge WebView2 arm64 | windows | arm64 | 159.0.4402.72 | — |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.72 | — |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x64 | windows | x64 | 159.0.4402.72 | — |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.72 | — |
-| 22 Dec 02:08 | Microsoft Edge WebView2 x86 | windows | x86 | 159.0.4402.72 | — |
 
 ## Renamed files
 
