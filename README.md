@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 22 Dec 2026 19:19 UTC  
-**Observation window:** 21 Dec 2026 19:19 UTC to 22 Dec 2026 19:19 UTC
+**Last successful check:** 23 Dec 2026 00:29 UTC  
+**Observation window:** 22 Dec 2026 00:29 UTC to 23 Dec 2026 00:29 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 73 | 10 | 13 | 12 | 0 |
+| 0 | 85 | 10 | 15 | 12 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,18 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 00:29 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.11 | 3.35.19 |
+| 23 Dec 00:29 | Anysphere Grok Build x64 | macos | x64 | 3.35.11 | 3.35.19 |
+| 23 Dec 00:29 | Knollsoft Rectangle | macos | arm64, x64 | 2.0.6 | 2.0.7 |
+| 23 Dec 00:29 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.6.0 | 2.44.7.0 |
+| 23 Dec 00:29 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.35.11 | 3.35.19 |
+| 23 Dec 00:29 | Anysphere Grok Build arm64 | windows | arm64 | 3.35.11 | 3.35.19 |
+| 23 Dec 00:29 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.11 | 3.35.19 |
+| 23 Dec 00:29 | Anysphere Grok Build x64 | windows | x64 | 3.35.11 | 3.35.19 |
+| 23 Dec 00:29 | Microsoft Teams x86 (DoD) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 23 Dec 00:29 | Microsoft Teams x86 (GCC) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 23 Dec 00:29 | Microsoft Teams x86 (GCC High) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
+| 23 Dec 00:29 | Microsoft Teams x86 | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
 | 22 Dec 19:19 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.7 | 19.56994.1 |
 | 22 Dec 19:19 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.11.12 | 8.12.7 |
 | 22 Dec 19:19 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.101.67 | 1.101.68 |
@@ -115,6 +127,8 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 23 Dec 00:29 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
+| 23 Dec 00:29 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 22 Dec 11:36 | software-package-maintenance.json | — | — | — | — |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20262 | 16.0.20625.20262 |
 | 22 Dec 02:08 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20262 | 16.0.20625.20262 |
