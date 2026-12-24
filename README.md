@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 24 Dec 2026 11:28 UTC  
-**Observation window:** 23 Dec 2026 11:28 UTC to 24 Dec 2026 11:28 UTC
+**Last successful check:** 24 Dec 2026 18:44 UTC  
+**Observation window:** 23 Dec 2026 18:44 UTC to 24 Dec 2026 18:44 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 75 | 4 | 2 | 9 | 0 |
+| 0 | 36 | 0 | 1 | 7 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,12 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 24 Dec 18:44 | Anthropic PBC Claude | macos | arm64, x64 | 19.56994.1 | 20.3155.0 |
+| 24 Dec 18:44 | Anthropic PBC Claude arm64 | windows | arm64 | 19.56994.1.0 | 20.3155.0.0 |
+| 24 Dec 18:44 | Anthropic PBC Claude x64 | windows | x64 | 19.56994.1.0 | 20.3155.0.0 |
+| 24 Dec 18:44 | PostgreSQL Global Development Group psqlODBC (x86) | windows | x64, x86 | 18.00.0009 | 18.00.0010 |
+| 24 Dec 18:44 | PostgreSQL Global Development Group psqlODBC_arm64 | windows | arm64 | 18.00.0009 | 18.00.0010 |
+| 24 Dec 18:44 | PostgreSQL Global Development Group psqlODBC_x64 | windows | x64 | 18.00.0009 | 18.00.0010 |
 | 24 Dec 11:28 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.357 | 2.1.358 |
 | 24 Dec 11:28 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.357 | 2.1.358 |
 | 24 Dec 11:28 | Devolutions Inc. Remote Desktop Manager | windows | x64 | 2027.1.8.0 | 2027.1.9.0 |
@@ -52,81 +58,28 @@ None detected in this window.
 | 23 Dec 18:59 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.19 | 3.36.4 |
 | 23 Dec 18:59 | Anysphere Grok Build x64 | windows | x64 | 3.35.19 | 3.36.4 |
 | 23 Dec 18:59 | MongoDB, Inc. MongoDB Compass | windows | x64 | 1.54.1.0 | 1.55.0.0 |
-| 23 Dec 11:28 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.42203 | 26.1218.51550 |
-| 23 Dec 11:28 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.356 | 2.1.357 |
-| 23 Dec 11:28 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.356 | 2.1.357 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x64 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 1809 x86 - Phase3 - Upgrade | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 21H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x64 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase1 - Pre-Cache | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase2 - Re-Scan | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 10 Version 22H2 x86 - Phase3 - Upgrade | windows | x86 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 22H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 23H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Direct-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 24H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 25H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase1 - Pre-Cache | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase2 - Re-Scan | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Microsoft InPlace Upgrade to Windows 11 Version 26H2 - Phase3 - Upgrade | windows | x64 | 1.1.2 | 1.1.3 |
-| 23 Dec 11:28 | Postman Postman | windows | arm64, x64, x86 | 12.42.2.0 | 12.42.3.0 |
-| 23 Dec 11:28 | Viber Media S.a.r.l. Viber (Active User) | windows | arm64, x64 | 29.9.2.0 | 29.11.0.0 |
-| 23 Dec 11:28 | Zscaler Inc. Client Connector (64 bit) | windows | x64 | 5.0.0.1320 | 5.0.0.1405 |
 
 ## Other additions (previously seen products or supporting files)
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | — | 12.42.3 |
-| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | — | 12.42.3 |
-| 23 Dec 11:28 | Postman Postman | macos | x64 | — | 12.42.3 |
-| 23 Dec 11:28 | Postman Postman | macos | x64 | — | 12.42.3 |
+None detected in this window.
 
 ## Definition changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
-| 23 Dec 11:28 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 23 Dec 11:28 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
+| 24 Dec 18:44 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 24 Dec 18:44 | GN Audio Jabra Direct | macos | arm64, x64 | 8.5.32302 | — |
+| 24 Dec 18:44 | GN Audio Jabra Direct | windows | arm64, x64, x86 | 8.5.32302.0 | — |
 | 24 Dec 11:28 | Foxit Software Inc PDF Reader | macos | arm64, x64 | 2026.2.2.72127 | — |
 | 24 Dec 11:28 | Foxit Software Inc PDF Reader (x64) | windows | arm64, x64 | 2026.2.2.39862 | — |
 | 24 Dec 11:28 | Foxit Software Inc PDF Reader (x86) | windows | arm64, x64, x86 | 2026.2.2.39862 | — |
 | 23 Dec 18:59 | iterate GmbH Cyberduck | macos | arm64, x64 | 9.7.0 | — |
 | 23 Dec 18:59 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.7.0 | — |
-| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
-| 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
-| 23 Dec 11:28 | Postman Postman | macos | x64 | 12.42.2 | — |
-| 23 Dec 11:28 | Postman Postman | macos | x64 | 12.42.2 | — |
 
 ## Renamed files
 
