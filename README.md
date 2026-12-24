@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 23 Dec 2026 18:59 UTC  
-**Observation window:** 22 Dec 2026 18:59 UTC to 23 Dec 2026 18:59 UTC
+**Last successful check:** 24 Dec 2026 00:21 UTC  
+**Observation window:** 23 Dec 2026 00:21 UTC to 24 Dec 2026 00:21 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 97 | 8 | 4 | 6 | 0 |
+| 0 | 71 | 4 | 4 | 6 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,12 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 24 Dec 00:21 | Zen OSS Team Zen Browser | macos | arm64, x64 | 1.27.1 | 1.28 |
+| 24 Dec 00:21 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.7.0 | 2.44.8.0 |
+| 24 Dec 00:21 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1215.2850.0 | 26.1218.6710.0 |
+| 24 Dec 00:21 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1215.2850.0 | 26.1218.6710.0 |
+| 24 Dec 00:21 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | 1.27.1 | 1.28 |
+| 24 Dec 00:21 | Zen OSS Team Zen Browser (x64) | windows | x64 | 1.27.1 | 1.28 |
 | 23 Dec 18:59 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.19 | 3.36.4 |
 | 23 Dec 18:59 | Anysphere Grok Build x64 | macos | x64 | 3.35.19 | 3.36.4 |
 | 23 Dec 18:59 | MongoDB, Inc. MongoDB Compass | macos | arm64 | 1.54.1 | 1.55.0 |
@@ -87,38 +93,6 @@ None detected in this window.
 | 23 Dec 00:29 | Microsoft Teams x86 (GCC) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
 | 23 Dec 00:29 | Microsoft Teams x86 (GCC High) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
 | 23 Dec 00:29 | Microsoft Teams x86 | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 22 Dec 19:19 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.7 | 19.56994.1 |
-| 22 Dec 19:19 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.11.12 | 8.12.7 |
-| 22 Dec 19:19 | Brave Software, Inc Brave Browser | macos | arm64, x64 | 1.101.67 | 1.101.68 |
-| 22 Dec 19:19 | Lark Technologies Pte. Ltd. Lark | macos | arm64 | 8.11.11 | 8.12.7 |
-| 22 Dec 19:19 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1215.61830 | 26.1218.42203 |
-| 22 Dec 19:19 | TeamViewer Host | macos | arm64, x64 | 15.85.3 | 15.85.6 |
-| 22 Dec 19:19 | TeamViewer TeamViewer | macos | arm64, x64 | 15.85.3 | 15.85.6 |
-| 22 Dec 19:19 | The Document Foundation LibreOffice (ARM) | macos | arm64 | 26.8.3.1 | 26.8.4.1 |
-| 22 Dec 19:19 | The Document Foundation LibreOffice (Intel) | macos | x64 | 26.8.3.1 | 26.8.4.1 |
-| 22 Dec 19:19 | Zoom Zoom | macos | arm64, x64 | 7.2.5.90525 | 7.3.0.93366 |
-| 22 Dec 19:19 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.355 | 2.1.356 |
-| 22 Dec 19:19 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.355 | 2.1.356 |
-| 22 Dec 19:19 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.7.0 | 19.56994.1.0 |
-| 22 Dec 19:19 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.7.0 | 19.56994.1.0 |
-| 22 Dec 19:19 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | 8.11.12 | 8.12.7 |
-| 22 Dec 19:19 | Brave Software, Inc Brave Browser (Active User) (arm64) | windows | arm64 | 1.101.67 | 1.101.68 |
-| 22 Dec 19:19 | Brave Software, Inc Brave Browser (Active User) (x64) | windows | x64 | 1.101.67 | 1.101.68 |
-| 22 Dec 19:19 | Brave Software, Inc Brave Browser (Active User) (x86) | windows | x86 | 1.101.67 | 1.101.68 |
-| 22 Dec 19:19 | Lark Technologies Pte. Ltd. Lark (Active User) | windows | x64 | 8.11.11 | 8.12.7 |
-| 22 Dec 19:19 | Microsoft Teams (DoD) | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 22 Dec 19:19 | Microsoft Teams x64 (GCC) | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 22 Dec 19:19 | Microsoft Teams x64 (GCC High) | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 22 Dec 19:19 | Microsoft Teams x64 | windows | x64 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 22 Dec 19:19 | Microsoft Windows Terminal | windows | arm64, x64, x86 | 1.25.3521.0 | 1.25.3551.0 |
-| 22 Dec 19:19 | TeamViewer Host x64 | windows | arm64, x64 | 15.85.3.0 | 15.85.6.0 |
-| 22 Dec 19:19 | TeamViewer Host x86 | windows | arm64, x64, x86 | 15.85.3.0 | 15.85.6.0 |
-| 22 Dec 19:19 | TeamViewer TeamViewer x64 | windows | arm64, x64 | 15.84.8.0 | 15.85.6.0 |
-| 22 Dec 19:19 | TeamViewer TeamViewer x86 | windows | arm64, x64, x86 | 15.85.3.0 | 15.85.6.0 |
-| 22 Dec 19:19 | The Document Foundation LibreOffice (arm64) | windows | arm64 | 26.8.3.1 | 26.8.4.1 |
-| 22 Dec 19:19 | The Document Foundation LibreOffice (x64) | windows | x64 | 26.8.3.1 | 26.8.4.1 |
-| 22 Dec 19:19 | Zoom Zoom (64-bit) | windows | x64 | 7.2.5.51704 | 7.3.0.55624 |
-| 22 Dec 19:19 | Zoom Zoom Workplace (ARM) | windows | arm64 | 7.2.5.51704 | 7.3.0.55624 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -128,10 +102,6 @@ None detected in this window.
 | 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | — | 12.42.3 |
 | 23 Dec 11:28 | Postman Postman | macos | x64 | — | 12.42.3 |
 | 23 Dec 11:28 | Postman Postman | macos | x64 | — | 12.42.3 |
-| 22 Dec 19:19 | Postman Postman (ARM) | macos | arm64 | — | 12.42.2 |
-| 22 Dec 19:19 | Postman Postman (ARM) | macos | arm64 | — | 12.42.2 |
-| 22 Dec 19:19 | Postman Postman | macos | x64 | — | 12.42.2 |
-| 22 Dec 19:19 | Postman Postman | macos | x64 | — | 12.42.2 |
 
 ## Definition changes
 
