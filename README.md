@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 24 Dec 2026 00:21 UTC  
-**Observation window:** 23 Dec 2026 00:21 UTC to 24 Dec 2026 00:21 UTC
+**Last successful check:** 24 Dec 2026 11:28 UTC  
+**Observation window:** 23 Dec 2026 11:28 UTC to 24 Dec 2026 11:28 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 71 | 4 | 4 | 6 | 0 |
+| 0 | 75 | 4 | 2 | 9 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,22 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 24 Dec 11:28 | Anthropic PBC Claude CLI (arm64) | windows | arm64 | 2.1.357 | 2.1.358 |
+| 24 Dec 11:28 | Anthropic PBC Claude CLI (x64) | windows | x64 | 2.1.357 | 2.1.358 |
+| 24 Dec 11:28 | Devolutions Inc. Remote Desktop Manager | windows | x64 | 2027.1.8.0 | 2027.1.9.0 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Current Channel (x64) - Pre-Cache | windows | arm64, x64 | 16.0.20625.20262 | 16.0.20729.20116 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Current Channel (x64) | windows | arm64, x64 | 16.0.20625.20262 | 16.0.20729.20116 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Current Channel (x86) - Pre-Cache | windows | x64, x86 | 16.0.20625.20262 | 16.0.20729.20116 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Current Channel (x86) | windows | x64, x86 | 16.0.20625.20262 | 16.0.20729.20116 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) - Pre-Cache | windows | arm64, x64 | 16.0.17932.21222 | 16.0.17932.21236 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x64) | windows | arm64, x64 | 16.0.17932.21222 | 16.0.17932.21236 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) - Pre-Cache | windows | x64, x86 | 16.0.17932.21222 | 16.0.17932.21236 |
+| 24 Dec 11:28 | Microsoft Office Click-to-Run Office 2024 Perpetual Enterprise (x86) | windows | x64, x86 | 16.0.17932.21222 | 16.0.17932.21236 |
+| 24 Dec 11:28 | Vim Project Vim (arm64) | windows | arm64 | 9.2.1541 | 9.2.1584 |
+| 24 Dec 11:28 | Vim Project Vim (x64) | windows | x64 | 9.2.1541 | 9.2.1584 |
+| 24 Dec 11:28 | draw.io Ltd. draw.io (MSI) | windows | arm64, x64 | 33.0.6 | 33.0.9 |
+| 24 Dec 11:28 | draw.io Ltd. draw.io (arm64) | windows | arm64 | 33.0.6 | 33.0.9 |
+| 24 Dec 11:28 | draw.io Ltd. draw.io (x64) | windows | x64 | 33.0.6 | 33.0.9 |
 | 24 Dec 00:21 | Zen OSS Team Zen Browser | macos | arm64, x64 | 1.27.1 | 1.28 |
 | 24 Dec 00:21 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.7.0 | 2.44.8.0 |
 | 24 Dec 00:21 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1215.2850.0 | 26.1218.6710.0 |
@@ -81,18 +97,6 @@ None detected in this window.
 | 23 Dec 11:28 | Postman Postman | windows | arm64, x64, x86 | 12.42.2.0 | 12.42.3.0 |
 | 23 Dec 11:28 | Viber Media S.a.r.l. Viber (Active User) | windows | arm64, x64 | 29.9.2.0 | 29.11.0.0 |
 | 23 Dec 11:28 | Zscaler Inc. Client Connector (64 bit) | windows | x64 | 5.0.0.1320 | 5.0.0.1405 |
-| 23 Dec 00:29 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.11 | 3.35.19 |
-| 23 Dec 00:29 | Anysphere Grok Build x64 | macos | x64 | 3.35.11 | 3.35.19 |
-| 23 Dec 00:29 | Knollsoft Rectangle | macos | arm64, x64 | 2.0.6 | 2.0.7 |
-| 23 Dec 00:29 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.6.0 | 2.44.7.0 |
-| 23 Dec 00:29 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.35.11 | 3.35.19 |
-| 23 Dec 00:29 | Anysphere Grok Build arm64 | windows | arm64 | 3.35.11 | 3.35.19 |
-| 23 Dec 00:29 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.11 | 3.35.19 |
-| 23 Dec 00:29 | Anysphere Grok Build x64 | windows | x64 | 3.35.11 | 3.35.19 |
-| 23 Dec 00:29 | Microsoft Teams x86 (DoD) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 23 Dec 00:29 | Microsoft Teams x86 (GCC) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 23 Dec 00:29 | Microsoft Teams x86 (GCC High) | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
-| 23 Dec 00:29 | Microsoft Teams x86 | windows | x86 | 26334.1703.5459.7547 | 26334.1708.5530.6563 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -109,13 +113,14 @@ None detected in this window.
 |---|---|---|---|---|---|
 | 23 Dec 11:28 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 23 Dec 11:28 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 23 Dec 00:29 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 23 Dec 00:29 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 
 ## Removed packages
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 24 Dec 11:28 | Foxit Software Inc PDF Reader | macos | arm64, x64 | 2026.2.2.72127 | — |
+| 24 Dec 11:28 | Foxit Software Inc PDF Reader (x64) | windows | arm64, x64 | 2026.2.2.39862 | — |
+| 24 Dec 11:28 | Foxit Software Inc PDF Reader (x86) | windows | arm64, x64, x86 | 2026.2.2.39862 | — |
 | 23 Dec 18:59 | iterate GmbH Cyberduck | macos | arm64, x64 | 9.7.0 | — |
 | 23 Dec 18:59 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.7.0 | — |
 | 23 Dec 11:28 | Postman Postman (ARM) | macos | arm64 | 12.42.2 | — |
