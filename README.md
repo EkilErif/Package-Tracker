@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 25 Dec 2026 00:15 UTC  
-**Observation window:** 24 Dec 2026 00:15 UTC to 25 Dec 2026 00:15 UTC
+**Last successful check:** 25 Dec 2026 06:11 UTC  
+**Observation window:** 24 Dec 2026 06:11 UTC to 25 Dec 2026 06:11 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 35 | 0 | 1 | 25 | 0 |
+| 0 | 29 | 2 | 1 | 25 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -51,16 +51,13 @@ None detected in this window.
 | 24 Dec 11:28 | draw.io Ltd. draw.io (MSI) | windows | arm64, x64 | 33.0.6 | 33.0.9 |
 | 24 Dec 11:28 | draw.io Ltd. draw.io (arm64) | windows | arm64 | 33.0.6 | 33.0.9 |
 | 24 Dec 11:28 | draw.io Ltd. draw.io (x64) | windows | x64 | 33.0.6 | 33.0.9 |
-| 24 Dec 00:21 | Zen OSS Team Zen Browser | macos | arm64, x64 | 1.27.1 | 1.28 |
-| 24 Dec 00:21 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.7.0 | 2.44.8.0 |
-| 24 Dec 00:21 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1215.2850.0 | 26.1218.6710.0 |
-| 24 Dec 00:21 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1215.2850.0 | 26.1218.6710.0 |
-| 24 Dec 00:21 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | 1.27.1 | 1.28 |
-| 24 Dec 00:21 | Zen OSS Team Zen Browser (x64) | windows | x64 | 1.27.1 | 1.28 |
 
 ## Other additions (previously seen products or supporting files)
 
-None detected in this window.
+| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
+|---|---|---|---|---|---|
+| 25 Dec 06:11 | iterate GmbH Cyberduck | macos | arm64, x64 | — | 9.7.0 |
+| 25 Dec 06:11 | iterate GmbH Cyberduck | windows | arm64, x64 | — | 9.7.0 |
 
 ## Definition changes
 
