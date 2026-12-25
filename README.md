@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 24 Dec 2026 18:44 UTC  
-**Observation window:** 23 Dec 2026 18:44 UTC to 24 Dec 2026 18:44 UTC
+**Last successful check:** 25 Dec 2026 00:15 UTC  
+**Observation window:** 24 Dec 2026 00:15 UTC to 25 Dec 2026 00:15 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 36 | 0 | 1 | 7 | 0 |
+| 0 | 35 | 0 | 1 | 25 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,13 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 25 Dec 00:15 | Anthropic PBC Claude | macos | arm64, x64 | 20.3155.0 | 20.3155.1 |
+| 25 Dec 00:15 | JetBrains JetBrains Toolbox (ARM) | macos | arm64 | 3.10.1.90348 | 3.10.2.90612 |
+| 25 Dec 00:15 | JetBrains JetBrains Toolbox | macos | x64 | 3.10.1.90348 | 3.10.2.90612 |
+| 25 Dec 00:15 | Anthropic PBC Claude arm64 | windows | arm64 | 20.3155.0.0 | 20.3155.1.0 |
+| 25 Dec 00:15 | Anthropic PBC Claude x64 | windows | x64 | 20.3155.0.0 | 20.3155.1.0 |
+| 25 Dec 00:15 | JetBrains JetBrains Toolbox (arm64) | windows | arm64 | 3.10.1.90348 | 3.10.2.90612 |
+| 25 Dec 00:15 | JetBrains JetBrains Toolbox | windows | x64 | 3.10.1.90348 | 3.10.2.90612 |
 | 24 Dec 18:44 | Anthropic PBC Claude | macos | arm64, x64 | 19.56994.1 | 20.3155.0 |
 | 24 Dec 18:44 | Anthropic PBC Claude arm64 | windows | arm64 | 19.56994.1.0 | 20.3155.0.0 |
 | 24 Dec 18:44 | Anthropic PBC Claude x64 | windows | x64 | 19.56994.1.0 | 20.3155.0.0 |
@@ -50,14 +57,6 @@ None detected in this window.
 | 24 Dec 00:21 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1215.2850.0 | 26.1218.6710.0 |
 | 24 Dec 00:21 | Zen OSS Team Zen Browser (AArch64) | windows | arm64 | 1.27.1 | 1.28 |
 | 24 Dec 00:21 | Zen OSS Team Zen Browser (x64) | windows | x64 | 1.27.1 | 1.28 |
-| 23 Dec 18:59 | Anysphere Grok Build arm64 | macos | arm64 | 3.35.19 | 3.36.4 |
-| 23 Dec 18:59 | Anysphere Grok Build x64 | macos | x64 | 3.35.19 | 3.36.4 |
-| 23 Dec 18:59 | MongoDB, Inc. MongoDB Compass | macos | arm64 | 1.54.1 | 1.55.0 |
-| 23 Dec 18:59 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.35.19 | 3.36.4 |
-| 23 Dec 18:59 | Anysphere Grok Build arm64 | windows | arm64 | 3.35.19 | 3.36.4 |
-| 23 Dec 18:59 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.35.19 | 3.36.4 |
-| 23 Dec 18:59 | Anysphere Grok Build x64 | windows | x64 | 3.35.19 | 3.36.4 |
-| 23 Dec 18:59 | MongoDB, Inc. MongoDB Compass | windows | x64 | 1.54.1.0 | 1.55.0.0 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -73,13 +72,31 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 11.0.29.7 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JDK with Hotspot 64-bit | windows | x64 | 11.0.33.10001 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 11.0.29.7 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JRE with Hotspot 64-bit | windows | x64 | 11.0.33.10001 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 16 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 16.0.2.7 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 16 JDK with Hotspot 64-bit | windows | x64 | 16.0.2.7 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 17.0.17.10 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JDK with Hotspot 64-bit | windows | x64 | 17.0.21.10002 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 17.0.17.10 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JRE with Hotspot 64-bit | windows | x64 | 17.0.21.10002 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JDK with Hotspot 64-bit | windows | x64 | 21.0.13.10002 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JDK with Hotspot arm64 | windows | arm64 | 21.0.12.101 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JRE with Hotspot 64-bit | windows | x64 | 21.0.13.10002 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JRE with Hotspot arm64 | windows | arm64 | 21.0.12.101 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 25 JDK with Hotspot 64-bit | windows | x64 | 25.0.5.10002 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 25 JRE with Hotspot 64-bit | windows | x64 | 25.0.5.10002 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 8.0.472.8 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JDK with Hotspot 64-bit | windows | x64 | 8.0.514.1 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 8.0.472.8 | — |
+| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | 8.0.514.1 | — |
 | 24 Dec 18:44 | GN Audio Jabra Direct | macos | arm64, x64 | 8.5.32302 | — |
 | 24 Dec 18:44 | GN Audio Jabra Direct | windows | arm64, x64, x86 | 8.5.32302.0 | — |
 | 24 Dec 11:28 | Foxit Software Inc PDF Reader | macos | arm64, x64 | 2026.2.2.72127 | — |
 | 24 Dec 11:28 | Foxit Software Inc PDF Reader (x64) | windows | arm64, x64 | 2026.2.2.39862 | — |
 | 24 Dec 11:28 | Foxit Software Inc PDF Reader (x86) | windows | arm64, x64, x86 | 2026.2.2.39862 | — |
-| 23 Dec 18:59 | iterate GmbH Cyberduck | macos | arm64, x64 | 9.7.0 | — |
-| 23 Dec 18:59 | iterate GmbH Cyberduck | windows | arm64, x64 | 9.7.0 | — |
 
 ## Renamed files
 
