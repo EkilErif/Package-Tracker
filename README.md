@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 26 Dec 2026 14:54 UTC  
-**Observation window:** 25 Dec 2026 14:54 UTC to 26 Dec 2026 14:54 UTC
+**Last successful check:** 26 Dec 2026 20:07 UTC  
+**Observation window:** 25 Dec 2026 20:07 UTC to 26 Dec 2026 20:07 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 0 | 20 | 5 | 0 | 0 |
+| 0 | 0 | 0 | 10 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -24,33 +24,17 @@ None detected in this window.
 
 ## Other additions (previously seen products or supporting files)
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 11 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | — | 11.0.29.7 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 11 JDK with Hotspot 64-bit | windows | x64 | — | 11.0.33.10001 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 11 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | — | 11.0.29.7 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 11 JRE with Hotspot 64-bit | windows | x64 | — | 11.0.33.10001 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 16 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | — | 16.0.2.7 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 16 JDK with Hotspot 64-bit | windows | x64 | — | 16.0.2.7 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 17 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | — | 17.0.17.10 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 17 JDK with Hotspot 64-bit | windows | x64 | — | 17.0.21.10002 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 17 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | — | 17.0.17.10 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 17 JRE with Hotspot 64-bit | windows | x64 | — | 17.0.21.10002 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 21 JDK with Hotspot 64-bit | windows | x64 | — | 21.0.13.10002 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 21 JDK with Hotspot arm64 | windows | arm64 | — | 21.0.12.101 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 21 JRE with Hotspot 64-bit | windows | x64 | — | 21.0.13.10002 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 21 JRE with Hotspot arm64 | windows | arm64 | — | 21.0.12.101 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 25 JDK with Hotspot 64-bit | windows | x64 | — | 25.0.5.10002 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 25 JRE with Hotspot 64-bit | windows | x64 | — | 25.0.5.10002 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 8 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | — | 8.0.472.8 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 8 JDK with Hotspot 64-bit | windows | x64 | — | 8.0.514.1 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 8 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | — | 8.0.472.8 |
-| 25 Dec 15:43 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | — | 8.0.514.1 |
+None detected in this window.
 
 ## Definition changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 26 Dec 20:07 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
+| 26 Dec 20:07 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
+| 26 Dec 20:07 | KeePass KeePass 1 | windows | x64, x86 | 1.44 | 1.44 |
+| 26 Dec 20:07 | KeePass KeePass 2 | windows | x64, x86 | 2.62 | 2.62 |
+| 26 Dec 20:07 | TigerVNC Team TigerVNC | windows | arm64, x64 | 1.16.2 | 1.16.2 |
 | 26 Dec 14:54 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
 | 26 Dec 14:54 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
 | 26 Dec 14:54 | KeePass KeePass 1 | windows | x64, x86 | 1.44 | 1.44 |
