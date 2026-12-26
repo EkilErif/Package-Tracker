@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 25 Dec 2026 21:19 UTC  
-**Observation window:** 24 Dec 2026 21:19 UTC to 25 Dec 2026 21:19 UTC
+**Last successful check:** 26 Dec 2026 05:52 UTC  
+**Observation window:** 25 Dec 2026 05:52 UTC to 26 Dec 2026 05:52 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 7 | 22 | 0 | 20 | 0 |
+| 0 | 0 | 22 | 0 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -20,15 +20,7 @@ None detected in this window.
 
 ## Version changes
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 25 Dec 00:15 | Anthropic PBC Claude | macos | arm64, x64 | 20.3155.0 | 20.3155.1 |
-| 25 Dec 00:15 | JetBrains JetBrains Toolbox (ARM) | macos | arm64 | 3.10.1.90348 | 3.10.2.90612 |
-| 25 Dec 00:15 | JetBrains JetBrains Toolbox | macos | x64 | 3.10.1.90348 | 3.10.2.90612 |
-| 25 Dec 00:15 | Anthropic PBC Claude arm64 | windows | arm64 | 20.3155.0.0 | 20.3155.1.0 |
-| 25 Dec 00:15 | Anthropic PBC Claude x64 | windows | x64 | 20.3155.0.0 | 20.3155.1.0 |
-| 25 Dec 00:15 | JetBrains JetBrains Toolbox (arm64) | windows | arm64 | 3.10.1.90348 | 3.10.2.90612 |
-| 25 Dec 00:15 | JetBrains JetBrains Toolbox | windows | x64 | 3.10.1.90348 | 3.10.2.90612 |
+None detected in this window.
 
 ## Other additions (previously seen products or supporting files)
 
@@ -63,28 +55,7 @@ None detected in this window.
 
 ## Removed packages
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 11.0.29.7 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JDK with Hotspot 64-bit | windows | x64 | 11.0.33.10001 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 11.0.29.7 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 11 JRE with Hotspot 64-bit | windows | x64 | 11.0.33.10001 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 16 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 16.0.2.7 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 16 JDK with Hotspot 64-bit | windows | x64 | 16.0.2.7 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 17.0.17.10 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JDK with Hotspot 64-bit | windows | x64 | 17.0.21.10002 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 17.0.17.10 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 17 JRE with Hotspot 64-bit | windows | x64 | 17.0.21.10002 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JDK with Hotspot 64-bit | windows | x64 | 21.0.13.10002 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JDK with Hotspot arm64 | windows | arm64 | 21.0.12.101 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JRE with Hotspot 64-bit | windows | x64 | 21.0.13.10002 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 21 JRE with Hotspot arm64 | windows | arm64 | 21.0.12.101 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 25 JDK with Hotspot 64-bit | windows | x64 | 25.0.5.10002 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 25 JRE with Hotspot 64-bit | windows | x64 | 25.0.5.10002 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JDK with Hotspot 32-bit | windows | arm64, x64, x86 | 8.0.472.8 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JDK with Hotspot 64-bit | windows | x64 | 8.0.514.1 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JRE with Hotspot 32-bit | windows | arm64, x64, x86 | 8.0.472.8 | — |
-| 25 Dec 00:15 | Eclipse Adoptium Temurin 8 JRE with Hotspot 64-bit | windows | x64 | 8.0.514.1 | — |
+None detected in this window.
 
 ## Renamed files
 
