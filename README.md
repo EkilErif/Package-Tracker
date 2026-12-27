@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 27 Dec 2026 15:20 UTC  
-**Observation window:** 26 Dec 2026 15:20 UTC to 27 Dec 2026 15:20 UTC
+**Last successful check:** 27 Dec 2026 20:39 UTC  
+**Observation window:** 26 Dec 2026 20:39 UTC to 27 Dec 2026 20:39 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 1 | 2 | 5 | 0 | 0 |
+| 0 | 1 | 2 | 0 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -33,13 +33,7 @@ None detected in this window.
 
 ## Definition changes
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 26 Dec 20:07 | TigerVNC Team TigerVNC | macos | arm64 | 1.16.2 | 1.16.2 |
-| 26 Dec 20:07 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
-| 26 Dec 20:07 | KeePass KeePass 1 | windows | x64, x86 | 1.44 | 1.44 |
-| 26 Dec 20:07 | KeePass KeePass 2 | windows | x64, x86 | 2.62 | 2.62 |
-| 26 Dec 20:07 | TigerVNC Team TigerVNC | windows | arm64, x64 | 1.16.2 | 1.16.2 |
+None detected in this window.
 
 ## Removed packages
 
