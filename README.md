@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 26 Dec 2026 23:40 UTC  
-**Observation window:** 25 Dec 2026 23:40 UTC to 26 Dec 2026 23:40 UTC
+**Last successful check:** 27 Dec 2026 05:44 UTC  
+**Observation window:** 26 Dec 2026 05:44 UTC to 27 Dec 2026 05:44 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 0 | 0 | 10 | 0 | 0 |
+| 0 | 1 | 0 | 10 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -20,7 +20,9 @@ None detected in this window.
 
 ## Version changes
 
-None detected in this window.
+| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
+|---|---|---|---|---|---|
+| 27 Dec 05:44 | George Nachman iTerm2 | macos | arm64, x64 | 3.7.10 | 3.7.11 |
 
 ## Other additions (previously seen products or supporting files)
 
