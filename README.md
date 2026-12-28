@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 28 Dec 2026 06:31 UTC  
-**Observation window:** 27 Dec 2026 06:31 UTC to 28 Dec 2026 06:31 UTC
+**Last successful check:** 28 Dec 2026 19:00 UTC  
+**Observation window:** 27 Dec 2026 19:00 UTC to 28 Dec 2026 19:00 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 3 | 2 | 0 | 0 | 0 |
+| 0 | 16 | 0 | 0 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,16 +22,26 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 28 Dec 19:00 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.4 | 3.36.17 |
+| 28 Dec 19:00 | Anysphere Grok Build x64 | macos | x64 | 3.36.4 | 3.36.17 |
+| 28 Dec 19:00 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.51550 | 26.1218.102019 |
+| 28 Dec 19:00 | Zoom Zoom Rooms | macos | arm64, x64 | 7.2.7.14907 | 7.3.0.15088 |
+| 28 Dec 19:00 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.36.4 | 3.36.17 |
+| 28 Dec 19:00 | Anysphere Grok Build arm64 | windows | arm64 | 3.36.4 | 3.36.17 |
+| 28 Dec 19:00 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.36.4 | 3.36.17 |
+| 28 Dec 19:00 | Anysphere Grok Build x64 | windows | x64 | 3.36.4 | 3.36.17 |
+| 28 Dec 19:00 | Karakun AG OpenWebStart | windows | arm64, x64 | 1.14.1 | 1.15.0 |
+| 28 Dec 19:00 | PostgreSQL Global Development Group psqlODBC (x86) | windows | x64, x86 | 18.00.0010 | 18.00.0011 |
+| 28 Dec 19:00 | PostgreSQL Global Development Group psqlODBC_arm64 | windows | arm64 | 18.00.0010 | 18.00.0011 |
+| 28 Dec 19:00 | PostgreSQL Global Development Group psqlODBC_x64 | windows | x64 | 18.00.0010 | 18.00.0011 |
+| 28 Dec 19:00 | Zoom Zoom Rooms (64-bit) | windows | x64 | 7.2.7.8877 | 7.3.0.8998 |
 | 28 Dec 06:31 | Anthropic PBC Claude | macos | arm64, x64 | 20.3155.1 | 19.39161.8 |
 | 28 Dec 06:31 | Anthropic PBC Claude arm64 | windows | arm64 | 20.3155.1.0 | 19.39161.8.0 |
 | 28 Dec 06:31 | Anthropic PBC Claude x64 | windows | x64 | 20.3155.1.0 | 19.39161.8.0 |
 
 ## Other additions (previously seen products or supporting files)
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 27 Dec 15:20 | GN Audio Jabra Direct | macos | arm64, x64 | — | 8.5.32302 |
-| 27 Dec 15:20 | GN Audio Jabra Direct | windows | arm64, x64, x86 | — | 8.5.32302.0 |
+None detected in this window.
 
 ## Definition changes
 
