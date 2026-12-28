@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 27 Dec 2026 20:39 UTC  
-**Observation window:** 26 Dec 2026 20:39 UTC to 27 Dec 2026 20:39 UTC
+**Last successful check:** 28 Dec 2026 06:31 UTC  
+**Observation window:** 27 Dec 2026 06:31 UTC to 28 Dec 2026 06:31 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 1 | 2 | 0 | 0 | 0 |
+| 0 | 3 | 2 | 0 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,7 +22,9 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
-| 27 Dec 05:44 | George Nachman iTerm2 | macos | arm64, x64 | 3.7.10 | 3.7.11 |
+| 28 Dec 06:31 | Anthropic PBC Claude | macos | arm64, x64 | 20.3155.1 | 19.39161.8 |
+| 28 Dec 06:31 | Anthropic PBC Claude arm64 | windows | arm64 | 20.3155.1.0 | 19.39161.8.0 |
+| 28 Dec 06:31 | Anthropic PBC Claude x64 | windows | x64 | 20.3155.1.0 | 19.39161.8.0 |
 
 ## Other additions (previously seen products or supporting files)
 
