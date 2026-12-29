@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 28 Dec 2026 19:00 UTC  
-**Observation window:** 27 Dec 2026 19:00 UTC to 28 Dec 2026 19:00 UTC
+**Last successful check:** 29 Dec 2026 02:57 UTC  
+**Observation window:** 28 Dec 2026 02:57 UTC to 29 Dec 2026 02:57 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 16 | 0 | 0 | 0 | 0 |
+| 0 | 19 | 0 | 0 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,9 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 29 Dec 02:57 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.8.0 | 2.44.9.0 |
+| 29 Dec 02:57 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1218.6710.0 | 26.1218.14179.0 |
+| 29 Dec 02:57 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1218.6710.0 | 26.1218.14179.0 |
 | 28 Dec 19:00 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.4 | 3.36.17 |
 | 28 Dec 19:00 | Anysphere Grok Build x64 | macos | x64 | 3.36.4 | 3.36.17 |
 | 28 Dec 19:00 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.51550 | 26.1218.102019 |
