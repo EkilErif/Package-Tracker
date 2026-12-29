@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 29 Dec 2026 12:32 UTC  
-**Observation window:** 28 Dec 2026 12:32 UTC to 29 Dec 2026 12:32 UTC
+**Last successful check:** 29 Dec 2026 22:13 UTC  
+**Observation window:** 28 Dec 2026 22:13 UTC to 29 Dec 2026 22:13 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 29 | 0 | 1 | 4 | 0 |
+| 0 | 25 | 0 | 2 | 4 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,15 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 29 Dec 22:13 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.8 | 20.10192.0 |
+| 29 Dec 22:13 | Asana, Inc. Asana | macos | arm64, x64 | 2.12.1 | 2.13.0 |
+| 29 Dec 22:13 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.12.7 | 8.13.8 |
+| 29 Dec 22:13 | Lark Technologies Pte. Ltd. Lark | macos | arm64 | 8.12.7 | 8.13.8 |
+| 29 Dec 22:13 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.9.0 | 2.44.10.0 |
+| 29 Dec 22:13 | Anthropic PBC Claude arm64 | windows | arm64 | 19.39161.8.0 | 20.10192.0.0 |
+| 29 Dec 22:13 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.8.0 | 20.10192.0.0 |
+| 29 Dec 22:13 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | 8.12.7 | 8.13.8 |
+| 29 Dec 22:13 | Lark Technologies Pte. Ltd. Lark (Active User) | windows | x64 | 8.12.7 | 8.13.8 |
 | 29 Dec 12:32 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.17 | 3.36.19 |
 | 29 Dec 12:32 | Anysphere Grok Build x64 | macos | x64 | 3.36.17 | 3.36.19 |
 | 29 Dec 12:32 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.36.17 | 3.36.19 |
@@ -38,19 +47,6 @@ None detected in this window.
 | 29 Dec 02:57 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.8.0 | 2.44.9.0 |
 | 29 Dec 02:57 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1218.6710.0 | 26.1218.14179.0 |
 | 29 Dec 02:57 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1218.6710.0 | 26.1218.14179.0 |
-| 28 Dec 19:00 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.4 | 3.36.17 |
-| 28 Dec 19:00 | Anysphere Grok Build x64 | macos | x64 | 3.36.4 | 3.36.17 |
-| 28 Dec 19:00 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.51550 | 26.1218.102019 |
-| 28 Dec 19:00 | Zoom Zoom Rooms | macos | arm64, x64 | 7.2.7.14907 | 7.3.0.15088 |
-| 28 Dec 19:00 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.36.4 | 3.36.17 |
-| 28 Dec 19:00 | Anysphere Grok Build arm64 | windows | arm64 | 3.36.4 | 3.36.17 |
-| 28 Dec 19:00 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.36.4 | 3.36.17 |
-| 28 Dec 19:00 | Anysphere Grok Build x64 | windows | x64 | 3.36.4 | 3.36.17 |
-| 28 Dec 19:00 | Karakun AG OpenWebStart | windows | arm64, x64 | 1.14.1 | 1.15.0 |
-| 28 Dec 19:00 | PostgreSQL Global Development Group psqlODBC (x86) | windows | x64, x86 | 18.00.0010 | 18.00.0011 |
-| 28 Dec 19:00 | PostgreSQL Global Development Group psqlODBC_arm64 | windows | arm64 | 18.00.0010 | 18.00.0011 |
-| 28 Dec 19:00 | PostgreSQL Global Development Group psqlODBC_x64 | windows | x64 | 18.00.0010 | 18.00.0011 |
-| 28 Dec 19:00 | Zoom Zoom Rooms (64-bit) | windows | x64 | 7.2.7.8877 | 7.3.0.8998 |
 
 ## Other additions (previously seen products or supporting files)
 
@@ -60,6 +56,7 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 29 Dec 22:13 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
 | 29 Dec 12:32 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
 
 ## Removed packages
