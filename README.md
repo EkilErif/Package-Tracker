@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 30 Dec 2026 06:25 UTC  
-**Observation window:** 29 Dec 2026 06:25 UTC to 30 Dec 2026 06:25 UTC
+**Last successful check:** 30 Dec 2026 16:28 UTC  
+**Observation window:** 29 Dec 2026 16:28 UTC to 30 Dec 2026 16:28 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 25 | 0 | 2 | 4 | 0 |
+| 0 | 23 | 3 | 1 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,17 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 30 Dec 16:28 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.13.8 | 8.13.10 |
+| 30 Dec 16:28 | Vivaldi Technologies Vivaldi | macos | arm64, x64 | 8.3.4191.64 | 8.3.4191.69 |
+| 30 Dec 16:28 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | 8.13.8 | 8.13.10 |
+| 30 Dec 16:28 | Igor Pavlov 7-Zip (arm) | windows | arm64 | 26.06 | 26.07 |
+| 30 Dec 16:28 | Igor Pavlov 7-Zip (x64) | windows | arm64, x64 | 26.06.00.0 | 26.07.00.0 |
+| 30 Dec 16:28 | Igor Pavlov 7-Zip (x86) | windows | arm64, x64, x86 | 26.06.00.0 | 26.07.00.0 |
+| 30 Dec 16:28 | Stamps.com, Inc Stamps.com (x64) | windows | arm64, x64 | 20.27.2.10919 | 20.31.0.21022 |
+| 30 Dec 16:28 | Stamps.com, Inc Stamps.com (x86) | windows | arm64, x64, x86 | 20.27.2.10919 | 20.31.0.21022 |
+| 30 Dec 16:28 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.64 | 8.3.4191.69 |
+| 30 Dec 16:28 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.64 | 8.3.4191.69 |
+| 30 Dec 16:28 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.64 | 8.3.4191.69 |
 | 30 Dec 06:25 | Anthropic PBC Claude | macos | arm64, x64 | 20.10192.0 | 20.10192.1 |
 | 30 Dec 06:25 | Anthropic PBC Claude arm64 | windows | arm64 | 20.10192.0.0 | 20.10192.1.0 |
 | 30 Dec 06:25 | Anthropic PBC Claude x64 | windows | x64 | 20.10192.0.0 | 20.10192.1.0 |
@@ -34,39 +45,24 @@ None detected in this window.
 | 29 Dec 22:13 | Anthropic PBC Claude x64 | windows | x64 | 19.39161.8.0 | 20.10192.0.0 |
 | 29 Dec 22:13 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | 8.12.7 | 8.13.8 |
 | 29 Dec 22:13 | Lark Technologies Pte. Ltd. Lark (Active User) | windows | x64 | 8.12.7 | 8.13.8 |
-| 29 Dec 12:32 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.17 | 3.36.19 |
-| 29 Dec 12:32 | Anysphere Grok Build x64 | macos | x64 | 3.36.17 | 3.36.19 |
-| 29 Dec 12:32 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.36.17 | 3.36.19 |
-| 29 Dec 12:32 | Anysphere Grok Build arm64 | windows | arm64 | 3.36.17 | 3.36.19 |
-| 29 Dec 12:32 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.36.17 | 3.36.19 |
-| 29 Dec 12:32 | Anysphere Grok Build x64 | windows | x64 | 3.36.17 | 3.36.19 |
-| 29 Dec 12:32 | AutoHotkey Foundation LLC AutoHotkey (Active User) | windows | x64 | 2.0.35 | 2.0.36 |
-| 29 Dec 12:32 | AutoHotkey Foundation LLC AutoHotkey (All Users) | windows | x64 | 2.0.35 | 2.0.36 |
-| 29 Dec 12:32 | Evernote Corporation Evernote (Active User) | windows | arm64, x64, x86 | 11.48.3.55384 | 11.49.3.47113 |
-| 29 Dec 12:32 | Evernote Corporation Evernote (All Users) | windows | arm64, x64, x86 | 11.48.3.55384 | 11.49.3.47113 |
-| 29 Dec 12:32 | Microsoft PowerToys (arm64) | windows | arm64 | 0.103.3551 | 0.103.3622 |
-| 29 Dec 12:32 | Microsoft PowerToys (x64) | windows | x64 | 0.103.3551 | 0.103.3622 |
-| 29 Dec 12:32 | XMind Ltd. Xmind (Active User) (x64) | windows | x64 | 27.1.5089 | 27.2.4042 |
 
 ## Other additions (previously seen products or supporting files)
 
-None detected in this window.
+| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
+|---|---|---|---|---|---|
+| 30 Dec 16:28 | HP Inc. Poly Studio | macos | arm64 | — | 5.2.0 |
+| 30 Dec 16:28 | HP Inc. Poly Studio (arm64) | windows | arm64 | — | 5.2.0.741 |
+| 30 Dec 16:28 | HP Inc. Poly Studio (x64) | windows | x64 | — | 5.2.0.741 |
 
 ## Definition changes
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
 | 29 Dec 22:13 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
-| 29 Dec 12:32 | Corel Corporation WinZip | windows | x64 | 77.2.17241 | 77.2.17241 |
 
 ## Removed packages
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 29 Dec 12:32 | HP Inc. Poly Studio | macos | arm64 | 5.2.0 | — |
-| 29 Dec 12:32 | Beijing Sogou Technology Development Co., Ltd. Sogou Pinyin | windows | arm64, x64, x86 | 16.11.0.6387 | — |
-| 29 Dec 12:32 | HP Inc. Poly Studio (arm64) | windows | arm64 | 5.2.0.741 | — |
-| 29 Dec 12:32 | HP Inc. Poly Studio (x64) | windows | x64 | 5.2.0.741 | — |
+None detected in this window.
 
 ## Renamed files
 
