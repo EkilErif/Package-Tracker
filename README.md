@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 30 Dec 2026 16:28 UTC  
-**Observation window:** 29 Dec 2026 16:28 UTC to 30 Dec 2026 16:28 UTC
+**Last successful check:** 30 Dec 2026 22:05 UTC  
+**Observation window:** 29 Dec 2026 22:05 UTC to 30 Dec 2026 22:05 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 23 | 3 | 1 | 0 | 0 |
+| 0 | 34 | 3 | 1 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,17 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 30 Dec 22:05 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.19 | 3.37.9 |
+| 30 Dec 22:05 | Anysphere Grok Build x64 | macos | x64 | 3.36.19 | 3.37.9 |
+| 30 Dec 22:05 | Corporation for Digital Scholarship Zotero | macos | arm64, x64 | 11.0 | 11.0.1 |
+| 30 Dec 22:05 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.10.0 | 2.44.11.0 |
+| 30 Dec 22:05 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.36.19 | 3.37.9 |
+| 30 Dec 22:05 | Anysphere Grok Build arm64 | windows | arm64 | 3.36.19 | 3.37.9 |
+| 30 Dec 22:05 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.36.19 | 3.37.9 |
+| 30 Dec 22:05 | Anysphere Grok Build x64 | windows | x64 | 3.36.19 | 3.37.9 |
+| 30 Dec 22:05 | Corporation for Digital Scholarship Zotero (arm64) | windows | arm64 | 11.0 | 11.0.1 |
+| 30 Dec 22:05 | Corporation for Digital Scholarship Zotero (x64) | windows | x64 | 11.0 | 11.0.1 |
+| 30 Dec 22:05 | OBS Studio OBS Studio | windows | x64 | 33.0.3 | 33.1.0 |
 | 30 Dec 16:28 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.13.8 | 8.13.10 |
 | 30 Dec 16:28 | Vivaldi Technologies Vivaldi | macos | arm64, x64 | 8.3.4191.64 | 8.3.4191.69 |
 | 30 Dec 16:28 | Beijing Feishu Technology Co., Ltd. Feishu (Active User) | windows | x64 | 8.13.8 | 8.13.10 |
