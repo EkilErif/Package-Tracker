@@ -1,7 +1,7 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 29 Dec 2026 22:13 UTC  
-**Observation window:** 28 Dec 2026 22:13 UTC to 29 Dec 2026 22:13 UTC
+**Last successful check:** 30 Dec 2026 06:25 UTC  
+**Observation window:** 29 Dec 2026 06:25 UTC to 30 Dec 2026 06:25 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
@@ -22,6 +22,9 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 30 Dec 06:25 | Anthropic PBC Claude | macos | arm64, x64 | 20.10192.0 | 20.10192.1 |
+| 30 Dec 06:25 | Anthropic PBC Claude arm64 | windows | arm64 | 20.10192.0.0 | 20.10192.1.0 |
+| 30 Dec 06:25 | Anthropic PBC Claude x64 | windows | x64 | 20.10192.0.0 | 20.10192.1.0 |
 | 29 Dec 22:13 | Anthropic PBC Claude | macos | arm64, x64 | 19.39161.8 | 20.10192.0 |
 | 29 Dec 22:13 | Asana, Inc. Asana | macos | arm64, x64 | 2.12.1 | 2.13.0 |
 | 29 Dec 22:13 | Beijing Feishu Technology Co., Ltd. Feishu | macos | arm64 | 8.12.7 | 8.13.8 |
@@ -44,9 +47,6 @@ None detected in this window.
 | 29 Dec 12:32 | Microsoft PowerToys (arm64) | windows | arm64 | 0.103.3551 | 0.103.3622 |
 | 29 Dec 12:32 | Microsoft PowerToys (x64) | windows | x64 | 0.103.3551 | 0.103.3622 |
 | 29 Dec 12:32 | XMind Ltd. Xmind (Active User) (x64) | windows | x64 | 27.1.5089 | 27.2.4042 |
-| 29 Dec 02:57 | Amazon AWS Command Line Interface | windows | arm64, x64 | 2.44.8.0 | 2.44.9.0 |
-| 29 Dec 02:57 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1218.6710.0 | 26.1218.14179.0 |
-| 29 Dec 02:57 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1218.6710.0 | 26.1218.14179.0 |
 
 ## Other additions (previously seen products or supporting files)
 
