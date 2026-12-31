@@ -1,7 +1,7 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 31 Dec 2026 06:20 UTC  
-**Observation window:** 30 Dec 2026 06:20 UTC to 31 Dec 2026 06:20 UTC
+**Last successful check:** 31 Dec 2026 16:25 UTC  
+**Observation window:** 30 Dec 2026 16:25 UTC to 31 Dec 2026 16:25 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
@@ -22,6 +22,9 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 31 Dec 16:25 | Anthropic PBC Claude | macos | arm64, x64 | 20.10192.1 | 20.12914.0 |
+| 31 Dec 16:25 | Anthropic PBC Claude arm64 | windows | arm64 | 20.10192.1.0 | 20.12914.0.0 |
+| 31 Dec 16:25 | Anthropic PBC Claude x64 | windows | x64 | 20.10192.1.0 | 20.12914.0.0 |
 | 31 Dec 06:20 | OBS Studio OBS Studio (ARM) | macos | arm64 | 33.0.3 | 33.1.0 |
 | 31 Dec 06:20 | OBS Studio OBS Studio | macos | x64 | 33.0.3 | 33.1.0 |
 | 30 Dec 22:05 | Anysphere Grok Build arm64 | macos | arm64 | 3.36.19 | 3.37.9 |
@@ -46,9 +49,6 @@ None detected in this window.
 | 30 Dec 16:28 | Vivaldi Technologies Vivaldi (32-bit) | windows | x86 | 8.3.4191.64 | 8.3.4191.69 |
 | 30 Dec 16:28 | Vivaldi Technologies Vivaldi (64-bit) | windows | x64 | 8.3.4191.64 | 8.3.4191.69 |
 | 30 Dec 16:28 | Vivaldi Technologies Vivaldi (arm64) | windows | arm64 | 8.3.4191.64 | 8.3.4191.69 |
-| 30 Dec 06:25 | Anthropic PBC Claude | macos | arm64, x64 | 20.10192.0 | 20.10192.1 |
-| 30 Dec 06:25 | Anthropic PBC Claude arm64 | windows | arm64 | 20.10192.0.0 | 20.10192.1.0 |
-| 30 Dec 06:25 | Anthropic PBC Claude x64 | windows | x64 | 20.10192.0.0 | 20.10192.1.0 |
 
 ## Other additions (previously seen products or supporting files)
 
