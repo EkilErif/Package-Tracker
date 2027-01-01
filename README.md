@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 01 Jan 2027 12:49 UTC  
-**Observation window:** 31 Dec 2026 12:49 UTC to 01 Jan 2027 12:49 UTC
+**Last successful check:** 01 Jan 2027 22:15 UTC  
+**Observation window:** 31 Dec 2026 22:15 UTC to 01 Jan 2027 22:15 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 3 | 1 | 4 | 1 | 0 |
+| 0 | 9 | 1 | 4 | 1 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,9 +22,15 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
-| 31 Dec 16:25 | Anthropic PBC Claude | macos | arm64, x64 | 20.10192.1 | 20.12914.0 |
-| 31 Dec 16:25 | Anthropic PBC Claude arm64 | windows | arm64 | 20.10192.1.0 | 20.12914.0.0 |
-| 31 Dec 16:25 | Anthropic PBC Claude x64 | windows | x64 | 20.10192.1.0 | 20.12914.0.0 |
+| 01 Jan 22:15 | Anysphere Grok Build arm64 | macos | arm64 | 3.37.9 | 3.37.16 |
+| 01 Jan 22:15 | Anysphere Grok Build x64 | macos | x64 | 3.37.9 | 3.37.16 |
+| 01 Jan 22:15 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.37.9 | 3.37.16 |
+| 01 Jan 22:15 | Anysphere Grok Build arm64 | windows | arm64 | 3.37.9 | 3.37.16 |
+| 01 Jan 22:15 | Anysphere Grok Build x64 (Active User) | windows | x64 | 3.37.9 | 3.37.16 |
+| 01 Jan 22:15 | Anysphere Grok Build x64 | windows | x64 | 3.37.9 | 3.37.16 |
+| 01 Jan 22:15 | WinDirStat WinDirStat (MSIX) | windows | arm64, x64 | 2.9.3.0 | 2.10.9.0 |
+| 01 Jan 22:15 | WinDirStat WinDirStat (arm64) | windows | arm64 | 2.9.3 | 2.10.9 |
+| 01 Jan 22:15 | WinDirStat WinDirStat (x64) | windows | x64 | 2.9.3 | 2.10.9 |
 
 ## Other additions (previously seen products or supporting files)
 
