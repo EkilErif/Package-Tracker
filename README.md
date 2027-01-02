@@ -1,11 +1,11 @@
 # Package Gallery: last 24 hours
 
-**Last successful check:** 01 Jan 2027 22:15 UTC  
-**Observation window:** 31 Dec 2026 22:15 UTC to 01 Jan 2027 22:15 UTC
+**Last successful check:** 02 Jan 2027 06:12 UTC  
+**Observation window:** 01 Jan 2027 06:12 UTC to 02 Jan 2027 06:12 UTC
 
 | Completely new products | Version changes | Other additions | Definition changes | Removed | Renamed |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 9 | 1 | 4 | 1 | 0 |
+| 0 | 12 | 1 | 2 | 0 | 0 |
 
 Counts are change events, so a package can appear more than once. Times are when the monitor detected changes, not vendor release times. A version change may be an upgrade or a downgrade.
 
@@ -22,6 +22,9 @@ None detected in this window.
 
 | Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
 |---|---|---|---|---|---|
+| 02 Jan 06:12 | OpenAI OpCo, LLC ChatGPT Codex | macos | arm64 | 26.1218.102019 | 26.1218.151242 |
+| 02 Jan 06:12 | OpenAI OpCo, LLC ChatGPT Codex (arm64) | windows | arm64 | 26.1218.14179.0 | 26.1218.20922.0 |
+| 02 Jan 06:12 | OpenAI OpCo, LLC ChatGPT Codex (x64) | windows | x64 | 26.1218.14179.0 | 26.1218.20922.0 |
 | 01 Jan 22:15 | Anysphere Grok Build arm64 | macos | arm64 | 3.37.9 | 3.37.16 |
 | 01 Jan 22:15 | Anysphere Grok Build x64 | macos | x64 | 3.37.9 | 3.37.16 |
 | 01 Jan 22:15 | Anysphere Grok Build arm64 (Active User) | windows | arm64 | 3.37.9 | 3.37.16 |
@@ -44,14 +47,10 @@ None detected in this window.
 |---|---|---|---|---|---|
 | 01 Jan 12:49 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 | 01 Jan 12:49 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 01 Jan 01:23 | Microsoft Skype Desktop Client (x86) - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
-| 01 Jan 01:23 | Zoom Zoom - Active User - Remove Only | windows | arm64, x64, x86 | 1.0 | 1.0 |
 
 ## Removed packages
 
-| Detected (UTC) | Application / file | Platform | Architecture | Previous | Latest |
-|---|---|---|---|---|---|
-| 01 Jan 01:23 | Martin Prikryl WinSCP | windows | arm64, x64, x86 | 6.7.2.17955 | — |
+None detected in this window.
 
 ## Renamed files
 
